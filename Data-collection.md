@@ -1,0 +1,6 @@
+1. [[Chatbot]]
+2. [[Interviews and focus groups]]
+3. [[Mechanical Turk]]
+4. [[Email surveys]]
+5. [[Registry]]
+6. [[Trial]]
