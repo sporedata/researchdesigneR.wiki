@@ -9,7 +9,7 @@ Welcome to the researchdesigneR wiki! Below are the root research method categor
 7. [[Latent variable modeling]]
 8. [[Machine learning]]
 9. [[Natural language processing]]
-10. [[Image recognition]]
+10. [[Computer vision]]
 11. [[Meta-analysis]]
 12. [[Operations]] 
 13. [[Qualitative]] 
