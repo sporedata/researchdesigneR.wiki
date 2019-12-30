@@ -2,7 +2,7 @@ Welcome to the researchdesigneR wiki! Below are the root research method categor
 
 1. [[Association]] 
 2. [[Causation]] 
-3. [[Computer-based data collection]]
+3. [[Data collection]]
 4. [[Data linkage]]
 5. [[Diagnostics]]
 6. [[Health economics]]
