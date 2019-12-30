@@ -5,3 +5,9 @@
 5. [[Item response theory]]
 6. [[Latent class modeling]]
 7. [[Structural equation modeling]]
+
+
+<!-- @todo 
+use case cat/ema and cat/ema triggered by sensor (smartwatch) 
+check muthen - mixture models
+--> 
