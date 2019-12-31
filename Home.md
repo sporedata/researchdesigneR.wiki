@@ -14,7 +14,7 @@ Welcome to the researchdesigneR wiki! Below are the root research method categor
 [[12.Operations]]      
 [[13.Qualitative]]     
 [[14.Randomization]]    
-[[15.Sensor data analysis]]    
+[[15.Sensors]]    
 [[16.Social network analysis]]    
 [[17.Spatial analysis]]    
 [[18.Time series]]    
