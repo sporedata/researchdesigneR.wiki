@@ -1,6 +1,6 @@
 Welcome to the researchdesigneR wiki! Below are the root research method categories. All other methods and use cases (methods applied in a specific patient-centered design) are under these categories. They will also be the first ones showing up when you search through the researchdesigneR software.
 
-[[01.Association]]    
+[[#01.Association]]    
 [[02.Causal]]    
 [[03.Computer vision]]    
 [[04.Data collection]]    
