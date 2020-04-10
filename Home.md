@@ -1,4 +1,4 @@
-Welcome to the researchdesigneR wiki! Below are the root research method categories. All other methods and use cases (methods applied in a specific patient-centered design) are under these categories. They will also be the first ones showing up when you search through the researchdesigneR software.
+Welcome to the researchdesigneR wiki! Below are the root research method categories. All other methods and use cases (methods applied in a specific patient-centered design) are under these categories. They will also be the first ones showing up when you search through the researchdesigneR software. The goal of this week is to allow you to search for the best methods to blend your data and clinical research questions/use cases. A special emphasis is given to complementary methods that allow for the maximum extraction of clinical insights from your data, allowing you to focus on patients' needs.
 
 [[#01.Association]]    
 [[#02.Causal]]    
