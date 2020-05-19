@@ -2,7 +2,7 @@ Welcome to the researchdesigneR wiki! Below are the root research method categor
 
 [[#00.Datasets]]     
 [[#01.Association]]    
-[[#02.Causal]]    
+[[#02.Causation]]    
 [[#03.Computer vision]]    
 [[#04.Data collection]]    
 [[#05.Data linkage]]    
