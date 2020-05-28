@@ -6,4 +6,4 @@
 
 ## Related publications
 
-* [MBSAQIP web site](https://www.facs.org/quality-programs/mbsaqip)
+* [Metabolic and Bariatric Surgery Accreditation and Quality Improvement Program](https://www.facs.org/quality-programs/mbsaqip)
