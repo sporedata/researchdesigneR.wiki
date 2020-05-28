@@ -7,7 +7,7 @@
 ## Related publications
 
 * [NHANES web site](https://www.cdc.gov/nchs/nhanes/index.htm)
-* [Trial Background ](https://www.niehs.nih.gov/research/clinical/studies/nhanes/index.cfm)
+* [National Health & Nutrition Examination Survey (NHANES)](https://www.niehs.nih.gov/research/clinical/studies/nhanes/index.cfm)
 
 ## SporeData-specific
    * templates
