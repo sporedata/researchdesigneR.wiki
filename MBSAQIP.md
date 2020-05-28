@@ -6,4 +6,4 @@
 
 ## Related publications
 
-* [MBSAQIP web site](https://asmbs.org/about/mbsaqip)
+* [MBSAQIP web site](https://www.facs.org/quality-programs/mbsaqip)
