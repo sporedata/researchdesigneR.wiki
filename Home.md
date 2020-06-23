@@ -19,6 +19,8 @@ Welcome to the researchdesigneR wiki! Below are the root research method categor
 [[#16.Social network analysis]]    
 [[#17.Spatial analysis]]    
 [[#18.Time series]]    
+[[#19. Common literature for applied methods]]   
+
 
 <!-- 
 @todo add hidden markov https://cran.r-project.org/web/packages/mHMMbayes/
