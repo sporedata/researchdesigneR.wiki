@@ -1,5 +1,7 @@
 ## General description
 
+CMS manages Medicare, the U.S. health insurance program for older people, and those who qualify for Social Security Administration disability benefits. 
+
 ## Variable categories 
 
 ## Limitations
