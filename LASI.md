@@ -1,5 +1,7 @@
 ## General description
 
+The Longitudinal Aging Study in India (LASI) supplies data from India’s elderly population. It has data on the health, social support, and economic security of India’s growing elderly population.
+
 ## Variable categories 
 
 ## Limitations
