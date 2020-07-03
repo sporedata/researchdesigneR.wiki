@@ -1,6 +1,13 @@
 ## General description
+The National Health and Nutrition Examination Survey (NHANES) is a dataset combining data from interviews and physical examinations about the health and nutritional status of adults and children in the United States.
 
 ## Variable categories 
+
+* demographic and socioeconomic data
+* dietary data
+* health and medical data
+* dental data
+* physiological and laboratory data
 
 ## Limitations
 
