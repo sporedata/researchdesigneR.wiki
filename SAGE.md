@@ -1,5 +1,7 @@
 ## General description
 
+The SAGE is a dataset of individuals aged 50 years and older, and a smaller sample of adults aged 18–49 years,  both from China, Ghana, India, Mexico, Russian Federation, and South Africa.
+
 ## Variable categories 
 
 ## Limitations
