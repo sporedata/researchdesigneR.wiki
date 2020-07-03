@@ -1,6 +1,8 @@
 ## General description
+Health and Retirement Study (HRS) is a longitudinal dataset with a representative sample of approximately 20,000 people in America, supported by the National Institute on Aging and the Social Security Administration.
 
 ## Variable categories 
+* HRS provides multidisciplinary data that can be used to address questions about the challenges and opportunities of aging. 
 
 ## Limitations
 
