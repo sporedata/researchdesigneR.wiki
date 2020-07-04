@@ -12,4 +12,3 @@ This dataset has unique patient identifiers that allow for tracking of individua
 ## Related publications
 
 * [CRISP Web site](https://www.crisphealth.org/services/crisp-research-initiative/)
-

@@ -1,7 +1,8 @@
 ## General description
-
+PCORnet is a Distributed research network (DRNs) that incorporates electronic health record data from a diverse set of patients and institutions of multiple sites of the United States. Its dataset integrates nine large Clinical Research Networks, 2 Health Plan Research Networks, and a Coordinating Center. 
 
 ## Variable categories 
+* Before conducting analyses in a DRN, it is essential to assess the data's quality and characteristics.
 
 ## Limitations
 
