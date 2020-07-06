@@ -9,6 +9,10 @@ This dataset can be used to conduct studies on patterns of care for persons with
 
 * SEER-Medicare has clinical, demographic, and cause of death information for persons with cancer.
 
+## Questions to be explored
+
+* 
+
 ## Limitations
 
 * There are no hospital identifiers
