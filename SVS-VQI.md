@@ -2,7 +2,7 @@
 The Vascular Quality Initiative (VQI) is a dataset maintained by the Society for Vascular Surgery, including information from the patient’s initial hospitalization and a one-year follow-up. This database has multiple physician specialties and allows comparisons with regional and national institutions in the USA and Canada.
 
 ## Variable categories 
-The data is includes 
+The data includes: 
    * demographic;
    * clinical;
    * procedural and outcomes data from vascular procedures;
