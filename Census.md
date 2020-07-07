@@ -1,5 +1,9 @@
 ## General description
 
+IPUMS provides census and survey data from around the world integrated across time and space. It incorporates of area-level census data and electronic boundaries describing census geography from 1790 to the present. It includes almost a billion records of U.S. censuses and over a billion records from the international censuses of over 100 countries. 
+
+Currently, IPUMS is available free, and it integrates microdata describing 1.4 billion individuals drawn from over 750 censuses and surveys.
+
 ## Variable categories 
 
 ## Limitations
