@@ -14,4 +14,4 @@ Each sample has a unique research ID number that links the DNA samples to the de
 
 ## SporeData data dictionaries
 
-* [BIoVU data_dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/biovu_datadictionary.xlsx)
+* [BIoVU data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/biovu_datadictionary.xlsx)
