@@ -10,3 +10,8 @@
 
 * [Healthcare Cost and Utilization Project (HCUP)](https://www.hcup-us.ahrq.gov/)
 * [American Hospital Association (AHA)](https://www.hcup-us.ahrq.gov/db/state/ahalinkage/aha_linkage.jsp)
+
+
+## SporeData data dictionaries
+
+* [AHA data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/AHA%20DataDictionary.pdf)
