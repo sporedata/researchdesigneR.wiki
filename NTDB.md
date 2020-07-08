@@ -14,3 +14,8 @@ The National Trauma Data Bank (NTDB)  is a dataset deidentified from the U.S. tr
 
 * [NTDB web site](https://www.facs.org/quality-programs/trauma/tqp/center-programs/ntdb)
 * [NTDB practical guide](https://jamanetwork.com/journals/jamasurgery/article-abstract/2677718)
+
+
+## SporeData data dictionaries
+
+* [NTDB data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/NTDB_dictionary.csv)
