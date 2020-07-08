@@ -12,3 +12,7 @@ Currently, IPUMS is available free, and it integrates microdata describing 1.4 b
 
 * [IPUMS - census and survey data from around the world integrated across time and space](https://ipums.org/)
 * [ipumsr - access IPUMS through R](https://cran.r-project.org/web/packages/ipumsr/vignettes/ipums.html) 
+
+## SporeData data dictionaries
+
+* [Census data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/census_data_dictionary_2017.csv)
