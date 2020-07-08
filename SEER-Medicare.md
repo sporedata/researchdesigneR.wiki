@@ -23,3 +23,8 @@ This dataset can be used to conduct studies on patterns of care for persons with
 * [Brief Description of the SEER-Medicare Database](https://healthcaredelivery.cancer.gov/seermedicare/overview/)
 * [Medicare Practical guide](https://jamanetwork.com/journals/jamasurgery/article-abstract/2677720)
 
+## SporeData data dictionaries
+
+* [SEER-Medicare data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/SEER_Medicare_dictionary.csv)
+
+
