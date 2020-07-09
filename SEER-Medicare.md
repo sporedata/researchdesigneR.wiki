@@ -25,6 +25,6 @@ This dataset can be used to conduct studies on patterns of care for persons with
 
 ## SporeData data dictionaries
 
-* [SEER-Medicare data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/SEER_Medicare_dictionary.csv)
+* [SEER-Medicare data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/seer_medicare/)
 
 
