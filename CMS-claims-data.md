@@ -18,4 +18,4 @@ CMS manages Medicare, the US health insurance program for older people, and thos
 
 ## SporeData data dictionaries
 
-* [Medicare data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/medicare.csv)
+* [Medicare data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/CMS/)
