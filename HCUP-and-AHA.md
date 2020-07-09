@@ -14,4 +14,4 @@
 
 ## SporeData data dictionaries
 
-* [AHA data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/AHA%20DataDictionary.pdf)
+* [AHA data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/AHA/)
