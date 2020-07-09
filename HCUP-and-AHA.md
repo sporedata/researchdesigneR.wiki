@@ -13,5 +13,5 @@
 
 
 ## SporeData data dictionaries
-
+* [HCUP data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/HCUP/)
 * [AHA data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/AHA/)
