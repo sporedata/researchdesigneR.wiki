@@ -18,4 +18,4 @@ The National Trauma Data Bank (NTDB)  is a dataset deidentified from the U.S. tr
 
 ## SporeData data dictionaries
 
-* [NTDB data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/NHIS/)
+* [NTDB data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/NTDB/)
