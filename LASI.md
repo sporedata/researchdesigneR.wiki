@@ -1,10 +1,21 @@
 ## General description
 
-The Longitudinal Aging Study in India (LASI) supplies data from India’s elderly population. It has data on the health, social support, and economic security of India’s growing elderly population.
+The Longitudinal Aging Study in India (LASI) supplies data from India’s elderly population. It has data on the health, social support, and economic security of India’s growing elderly population. LASI is a dataset with information comparable to [HRS](https://github.com/sporedata/researchdesigneR/wiki/HRS).
 
 ## Variable categories 
+* Sociodemographic  and  economic
+* Physical function (activities of daily living - ADL)
+* Self-reported health and mental state
+* Overall self-report of health and mental state (self-reported health, cognition/memory, depression, sleep, loneliness);
+* Health examinations: measured blood pressure;
+* Physical and mental performance tests (normal-pace walking test, grip strength, cognition/memory tests);
+* Risk factors (body mass index - BMI, tobacco consumption, alcohol consumption, physical activity);
+* Chronic conditions (self-reported chronic conditions, disease treatment);
+
+This dataset was harmonized in [SAGE](https://github.com/sporedata/researchdesigneR/wiki/SAGE). See a variables list [here](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/SAGE/dyy227_supplementary_data.docx).
 
 ## Limitations
+
 
 ## Related publications
 
