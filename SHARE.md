@@ -2,6 +2,15 @@
 SHARE is a multidisciplinary and cross-national database of microdata on health, socioeconomic status, and social and family networks of individuals aged 50 or older, from 27 European countries and Israel.
 
 ## Variable categories 
+* Sociodemographic and economic;
+* Physical functioning (activities of Daily Living - ADL, Instrumental Activities of Daily Living - IADL, mobility);
+* Overall self-report of health and mental state (self-reported health, cognition/memory, depression, sleep, loneliness);
+* Health examinations: measured blood pressure;
+* Physical and mental performance tests (normal-pace walking test, grip strength, cognition/memory tests);
+* Risk factors (body mass index - BMI, tobacco consumption, alcohol consumption, physical activity);
+* Chronic conditions (self-reported chronic conditions, disease treatment);
+
+This dataset was harmonized in [SAGE](https://github.com/sporedata/researchdesigneR/wiki/SAGE). See a variables list [here](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/SAGE/dyy227_supplementary_data.docx).
 
 ## Limitations
 
