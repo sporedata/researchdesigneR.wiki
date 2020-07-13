@@ -13,8 +13,8 @@ CHARLS is a longitudinal dataset of persons in China aged 45 years or older and 
 This dataset was harmonized in [SAGE](https://github.com/sporedata/researchdesigneR/wiki/SAGE). See a variables list [here](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/SAGE/dyy227_supplementary_data.docx).
 
 ## Limitations
-* About physical function, CHARLS had  only  five  ADLs  (missing: walking across  a  room)  and  five  IADL  (missing:  using  a map to figure out how to get around in a strange place, and making telephone calls) variables; 
-* Regarding  the  mobility  section, CHARLS had seven out of the 10 mobility variables avail-able for harmonization; 
+* About physical function, CHARLS only has  five  ADLs  (missing: walking across  a  room)  and  five  IADL  (missing:  using  a map to figure out how to get around in a strange place, and making telephone calls) variables; 
+* Regarding  the  mobility  section, CHARLS has seven out of the 10 mobility variables avail-able for harmonization; 
 
 
 ## Related publications
