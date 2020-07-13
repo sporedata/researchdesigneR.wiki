@@ -1,12 +1,17 @@
 ## General description
-* The Healthcare Cost and Utilization Project (HCUP) is a group of healthcare databases and related software tools that includes the most extensive collection of longitudinal hospital care data in the United States, with information beginning in 1988. These databases enable research on the cost and quality of health services, medical practice patterns, access to healthcare programs, and outcomes of treatments at the national, state, and local market levels.
-   * This database is composed of data from:
-      * National (Nationwide) Inpatient Sample (NIS);
+* The Healthcare Cost and Utilization Project (HCUP) is a group of healthcare databases and related software tools that includes the most extensive collection of longitudinal hospital care data in the United States, with information beginning in 1988. These databases enable research on the cost and quality of health services, medical practice patterns, access to healthcare programs, and outcomes of treatments at the national, state, and local market levels. This database is composed of data from:
+   * Nationwide
+      * National Inpatient Sample (NIS);
       * Kids’ Inpatient Database (KID);
       * Nationwide Ambulatory Surgery Sample (NASS);
       * Nationwide Emergency Department Sample (NEDS);
       * Nationwide Readmissions Database (NRD).
-* The American Hospital Association (AHA) is a hospital-level dataset designed to supplement the data elements in the State Inpatient Databases (SID), State Ambulatory Surgery and Services Databases (SASD), and State Emergency Department Databases (SEDD) databases. 
+   * State-specific
+      * State Inpatient Databases (SID);
+      * State Ambulatory Surgery and Services Databases (SASD);
+      * State Emergency Department Databases (SEDD).
+
+* The American Hospital Association (AHA) is a hospital-level dataset designed to supplement the data elements in the SID, SASD, and SEDD databases. 
 
 ## Variable categories 
 * HCUP
@@ -17,7 +22,7 @@
    * Emergency department visits data, regardless of whether they result in admission. [Source](https://www.hcup-us.ahrq.gov/db/nation/neds/nedsdde.jsp).
 <!--Ricardo, I don't know if I can leave these data dictionaries in the SD, so I put them here. I think they're useful, but I don't know if they're in the right place.-->
 
-*AHA
+* AHA
 
 ## Limitations
 * HCUP 
