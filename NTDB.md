@@ -1,5 +1,5 @@
 ## General description
-The National Trauma Data Bank (NTDB)  is a dataset deidentified from the U.S. trauma registry, with over 7.5 million electronic records from more than900 trauma centers. These data cames from voluntary hospitals, submitted of shape standardized, following the National Trauma Data Standard.
+The National Trauma Data Bank (NTDB)  is a dataset de-identified from the U.S. trauma registry, with over 7.5 million electronic records from more than900 trauma centers. These data came from voluntary hospitals, submitted of shape standardized, following the National Trauma Data Standard.
 
 ## Variable categories 
 
