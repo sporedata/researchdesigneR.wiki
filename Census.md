@@ -1,5 +1,9 @@
 ## General description
 
+IPUMS provides data on censuses and surveys from multiple parts of the world, also integrating the data over time and space. It incorporates area-level census data and electronic boundaries describing census geography from 1790 to the present. It also includes almost a billion records of censuses and over a billion records from the international censuses of over 100 countries. 
+
+Currently, IPUMS is available free, and it integrates microdata describing 1.4 billion individuals drawn from over 750 censuses and surveys.
+
 ## Variable categories 
 
 ## Limitations
@@ -8,3 +12,7 @@
 
 * [IPUMS - census and survey data from around the world integrated across time and space](https://ipums.org/)
 * [ipumsr - access IPUMS through R](https://cran.r-project.org/web/packages/ipumsr/vignettes/ipums.html) 
+
+## SporeData data dictionaries
+
+* [Census data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/census_data_dictionary_2017.csv)
