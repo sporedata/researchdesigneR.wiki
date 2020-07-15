@@ -6,6 +6,8 @@ PCORnet is a Distributed research network (DRNs) that incorporates electronic he
 
 ## Limitations
 
+* PCORnet data don’t use a unique patient ID. So, it’s hard to track patients if they get care at a different place from where they had surgery. 
+* Medicare data were only available for patients over age 65.
 
 ## Related publications
 
