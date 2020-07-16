@@ -32,8 +32,7 @@
    * ICD-9 or ICD-10 procedure codes, the reporting of these codes. Although, since 2000, services from the outpatient bill have been captured from CPT/HCPCS codes and from the revenue centers. Definitions for revenue center codes may be obtained by contacting ResDAC or CMS directly.
 * Skilled Nursing Facility - SNF is included in the MEDPAR file. MEDPAR contains one summarized record per admission. Each record includes:
    * Up to 25 ICD-9 diagnoses and 25 ICD-9 procedures provided during the hospitalization.
-
-For more details [here](https://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/LimitedDataSets/StandardAnalyticalFiles).
+More details are available [here](https://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/LimitedDataSets/StandardAnalyticalFiles).
 
 ## Limitations
 * CMS data are collected for the purpose of making healthcare payments, and not for research, there are limitations to the data that you should consider when analyzing;
