@@ -1,4 +1,4 @@
-Welcome to the researchdesigneR wiki! Below are the root research method categories. 
+Welcome to the researchdesigneR wiki! Below are the main research method categories. 
 
 [[#00.Datasets]]     
 [[#01.Association]]    

@@ -5,10 +5,17 @@ The STS database is a voluntary clinical registry that combines four components,
 
 ## Variable categories 
 The data include:
-* specialty-specific complications, postoperative length of stay, and 30-day readmission;
-* demographic information;
-* granular specialty-specific covariates. For instance, information on functional status, pulmonary function test results, and variables describing the method to determine the clinical stage.
+* Demographic information;
+* Specialty-specific complications, postoperative length of stay, and 30-day readmission;
+* Short-term outcomes such as morbidity, mortality, and length of stay;
+* Granular specialty-specific covariates. For instance, information on functional status, pulmonary function test results, and variables describing the method to determine the clinical stage.
+
 ## Limitations
+* STS has a procedure-based (rather than disease-based) nature of the database; 
+* Absence of clinician-level characteristics;
+* Absence of long-term outcomes;
+* Absence of patient-reported outcomes; 
+* Possible limited generalizability.
 
 ## Related publications
 
