@@ -19,7 +19,7 @@ Welcome to the researchdesigneR wiki! Below are the main research method categor
 [[#16.Social network analysis]]    
 [[#17.Spatial analysis]]    
 [[#18.Time series]]    
-[[#19. Visualization]]     
+[[#19.Visualization]]     
 
 
 <!-- 
