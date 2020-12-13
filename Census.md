@@ -4,9 +4,23 @@ IPUMS provides data on censuses and surveys from multiple parts of the world, al
 
 Currently, IPUMS is available free, and it integrates microdata describing 1.4 billion individuals drawn from over 750 censuses and surveys.
 
+## Clinical areas of interest
+
+* Any 
+
 ## Variable categories 
 
+* Social determinants of health 
+
+<!-- @todo add from previous work -->
+
+## Linkage to other datasets
+
+* For the US census, linkages can be established for any dataset that might have a geolocation variable at the ZCT (ZIP Code Tabulation Areas) level or higher. 
+
 ## Limitations
+
+* The public dataset's most granular level is the ZCT
 
 ## Related publications
 
