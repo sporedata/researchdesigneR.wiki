@@ -3,7 +3,6 @@
 
 
 ## 2. Input: what kind of data does the method require?
-<!-- ## Pre-requisites -->
 
 
 ## 3. Algorithm: how does the method work?
@@ -34,3 +33,7 @@
 ### Templates
 
 ### Data science functions
+
+
+
+<!-- -->
