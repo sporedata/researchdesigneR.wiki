@@ -5,6 +5,8 @@
 ## 2. Input: what kind of data does the method require?
 
 
+<!-- @todo data requirements and examples of datasets that could be used with this method-->
+
 ## 3. Algorithm: how does the method work?
 
 ### Model mechanics <!-- motion graphics when available; @todo math using alcock and harvard4 principles -->
@@ -26,6 +28,8 @@
 ### Abstract examples
 
 ### Typical tables and plots
+
+### Associated concepts
 
 
 ## 5. SporeData-specific
@@ -54,4 +58,3 @@
 ## SporeData data dictionaries
 
 <!-- -->
-
