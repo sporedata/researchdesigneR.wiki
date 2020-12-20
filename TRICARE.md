@@ -1,6 +1,6 @@
 ## General description
 
-TRICARE is operated by the US Department of Defense (DoD), while the data are maintained by the Military Health System Data Repository (MDR). This dataset has clinician information linked over time, allowing for longitudinal analyses. It may also be used to calculate Charlson comorbidity indices via the International Statistical Classification of Diseases and Related Health Problems. 
+TRICARE is operated by the US Department of Defense (DoD), the data being maintained by the Military Health System Data Repository (MDR). This dataset has clinician information linked over time, allowing for longitudinal analyses. It may also be used to calculate the comorbidity indices via the International Statistical Classification of Diseases and Related Health Problems. 
 
 
 ## Variable categories 
@@ -13,7 +13,7 @@ TRICARE is operated by the US Department of Defense (DoD), while the data are ma
 
 ## Limitations
 
-* Tricare requires a proposal that is evaluated by the DoD.
+* Getting access to Tricare requires a proposal that is evaluated by the DoD.
 * Tricare claims may be prone to medication exposure misclassification if medications are purchased without using the insurance benefit.
 * Low-cost generic drug programs offered at major chain pharmacies can be a source of misclassification because these initiatives can incentivize individuals to purchase medications out of pocket.
 * As a result, a pharmacy claim may never be submitted. Also, the means by which Tricare pays for services in the Direct Care setting, in which lump sum payments are allocated over a fiscal period in a manner that cannot be correlated with fee-for-service, makes it difficult to accurately determine the costs of specific surgical episodes
@@ -23,3 +23,4 @@ TRICARE is operated by the US Department of Defense (DoD), while the data are ma
 
 * [TRICARE Encounter Data](https://www.health.mil/Military-Health-Topics/Technology/Claims-Processing/TRICARE-Encounter-Data)
 * [Military Health System Tricare Encounter Data (Practical Guide)](https://jamanetwork.com/journals/jamasurgery/article-abstract/2677717)
+
