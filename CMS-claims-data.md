@@ -1,8 +1,11 @@
 ## General description
+
 * CMS manages Medicare, the US health insurance program for older people, and those who qualify for Social Security Administration disability benefits. The CMS data can be linked to non-CMS data (US Census, cancer registries, Medicaid, the Social Security death index, and American Hospital Association data). 
 * The advantages of CMS data are that they are population-based, not subject to recall bias, and can be linked to [NCHS]() population health surveys to expand the analytic potential of both data sources. 
 
+
 ## Variable categories 
+
 * Carrier - Carries claims are non-institutional claims, however, this does not mean that they are outpatient claims. 
 * Durable Medical Equipment (DME) - DME contains final action claims data submitted to Durable Medical Equipment Regional Carriers (DMERCs). Some of the information contained in this file includes:
    * ICD-9 or ICD-10 diagnosis;
@@ -35,7 +38,9 @@
 
 More details are available [here](https://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/LimitedDataSets/StandardAnalyticalFiles).
 
+
 ## Limitations
+
 * CMS data are collected for the purpose of making healthcare payments, and not for research, there are limitations to the data that you should consider when analyzing;
 * Only includes a diagnosis documented via the International Classification of Diseases, Ninth Revision (ICD-9) or ICD-10codes, difficult to assess surgical complications;
 * There is no physiological or biochemical patient information, such as vital signs, laboratory test results, and pathology results;
