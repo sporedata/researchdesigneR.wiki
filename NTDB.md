@@ -1,23 +1,28 @@
 ## General description
-The National Trauma Data Bank (NTDB)  is a dataset de-identified from the U.S. trauma registry, with over 7.5 million electronic records from more than900 trauma centers. These data came from voluntary hospitals, submitted of shape standardized, following the National Trauma Data Standard.
+
+The National Trauma Data Bank (NTDB) is a de-identified dataset based on the U.S. trauma registry, with over 7.5 million electronic records from more than 900 trauma centers. Data are provided by voluntary hospitals, submitted in a standardized format following the National Trauma Data Standard.
+
 
 ## Variable categories 
-* Demografic informartion;
-* Pre-hospital informartion;
-* Injury informartion;
-* Emergency depatment informartion;
-* Hospital procedure informartion;
+
+* Demografic 
+* Pre-hospital 
+* Injury 
+* Emergency department 
+* Hospital procedure 
 * Pre-existing conditions;
-* Diagnosis informartion;
+* Diagnosis 
 * Hospital events;
-* Measures for process of care;
-* Surgeon specific reporting.
+* Measures of process of care;
+* Surgeon-specific reporting.
+
 
 ## Limitations
-* NTDB is not nationally representative, because its data are voluntarily submitted. However, all level I/II trauma centers now provide data to the NTDB, so the data can be considered nationally representative of those facilities.
+
+* NTDB is not nationally representative since its data are voluntarily submitted. However, all level I/II trauma centers now provide data to the NTDB, so the data can be considered nationally representative of those facilities.
 * The NTDB is an incident-based record, each incident is recorded independently of repeated injuries.
 * NTDB does not include data on costs, laboratory values, and long-term outcomes, including readmissions and functional outcomes.
-* Researchers should be mindful of distinct patient subpopulations that can alter their results. The selection bias referred to the differences between groups due to differences in inclusion, such as the differences in hospital-level addition of isolated hip fractures and transferred patients.
+* Researchers should be mindful of distinct patient subpopulations that can alter their results. This selection bias refers to the differences between groups due to differences in inclusion, such as the differences in hospital-level addition of isolated hip fractures and transferred patients.
 
 ## Related publications
 
