@@ -1,5 +1,6 @@
 ## General description
-The Corporate Data Warehouse (CDW) is a dataset of the Department of Veterans Affairs (VA), which provides a repeatable and large scale data warehouse from business management, clinical and administrative research, and healthcare system innovation.
+
+The Corporate Data Warehouse (CDW) is a dataset of the Department of Veterans Affairs (VA), which provides a repeatable and large scale data warehouse for business management, clinical and administrative research, and healthcare system innovation.
 
 ## Variable categories 
 
