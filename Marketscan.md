@@ -2,18 +2,23 @@
 
 MarketScan Research Databases is a suite of longitudinal databases of privately and publicly insured, de-identified patient data in the United States. These data reflect the real world of treatment patterns and costs by tracking millions of patients even as they switch health plans.
 
+
 ## Variable categories 
-* Standard demographic variables, such as patient age and gender, and race. 
+
+* Standard demographic variables, such as patient age, gender, and race. 
 * Inpatient data
 * Outpatient services and prescription drug claims
 * Information about long-term care and other medical care. 
 * Data on eligibility (by month)
 * Service and provider types are also included. 
 
+
 ## Limitations
+
 * The sample is not random, it may contain biases or fail to generalize well to other populations; 
 * Data come mostly from large employers. So medium and small firms may be underrepresented, although this Database includes a large amount o data contributed from health plans;
 * Accessing the data requires data management software or programmer support.
+
 
 ## Related publications
 
