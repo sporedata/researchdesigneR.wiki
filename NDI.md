@@ -1,6 +1,6 @@
 ## General description
 
-The National Death Index (NDI) is a centralized database of death record information in state statistics offices, maintained by the National Center for Health Statistics (NCHS). This database is available to investigators solely for statistical purposes in medical and health research. It helps health and medical investigators in determining whether persons in their studies have died. 
+The National Death Index (NDI) is a centralized database of death record information in state statistics offices, maintained by the National Center for Health Statistics (NCHS). It is available to investigators for statistical purposes in medical and health research. It helps health and medical investigators in determining whether persons in their studies have died. 
 
 
 ## Variable categories 
