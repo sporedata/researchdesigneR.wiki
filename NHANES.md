@@ -1,6 +1,6 @@
 ## General description
 
-* The National Health and Nutrition Examination Survey (NHANES) is a dataset combining information from interviews and physical exams focused on the health and nutritional status of adults and children in the United States.
+* The National Health and Nutrition Examination Survey (NHANES) combines information from interviews and physical exams focused on the health and nutritional status of adults and children in the United States.
 * NCHS can be linked to [CMS](https://github.com/sporedata/researchdesigneR/wiki/CMS-claims-data) population health surveys to expand the analytic potential of both data sources.  <!-- @todo add specifics --> 
    * One possible use of the NHANES-CMS linked data is to identify a study population with particular characteristics in NHANES and then to examine the health care utilization in CMS data. See [Important Analytic Considerations when using the NHANES-CMS Linked Data](https://www.cdc.gov/nchs/tutorials/NHANES-CMS/Limitations/Considerations/index.htm).
 

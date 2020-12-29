@@ -3,7 +3,7 @@ SEER-Medicare is a longitudinal dataset that combines two large population-based
 
 The data come from the Surveillance, Epidemiology, and End Results (SEER) External Web Site Policy program of cancer registries with cancer and the Medicare claims for covered health care services from the time of a person's Medicare eligibility until death.
 
-This dataset can be used to conduct studies on patterns of care for persons with cancer before a cancer diagnosis, throughout initial diagnosis and treatment, and during long-term follow-up. Also, it dataset allows examined the use of cancer tests and procedures and the costs of cancer treatment.
+This dataset can be used to conduct studies on patterns of care for persons with cancer before a cancer diagnosis, throughout initial diagnosis and treatment, and during long-term follow-up. In addition, it involves the use of cancer tests and procedures as well as the costs of cancer treatment.
 
 
 ## Variable categories 
