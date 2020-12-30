@@ -11,6 +11,14 @@
 
 ### Model mechanics <!-- motion graphics when available; @todo math using alcock and harvard4 principles -->
 
+#### Describing in words <!-- use one metaphor per description, e.g, ruler for a CAT -->  
+
+#### Describing in images <!-- reuse the metaphor in an infographic (characters, objects, environment) or motion graphic (video, animated gif, etc) -->  
+
+#### Describing with code <!-- Rmd with simulated data and toy model --> 
+
+#### Breaking down equations <!-- dissect equation or proof, use caracas package or coq -->  
+
 ### Reporting guidelines
 
 ### Data science packages
