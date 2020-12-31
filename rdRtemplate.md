@@ -9,7 +9,7 @@
 
 ## 3. Algorithm: how does the method work?
 
-### Model mechanics <!-- motion graphics when available; @todo math using alcock and harvard4 principles -->
+### Model mechanics 
 
 #### Describing in words <!-- use one metaphor per description, e.g, ruler for a CAT -->  
 
