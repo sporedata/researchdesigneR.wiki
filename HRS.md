@@ -1,24 +1,69 @@
 ## General description
 
-The Health and Retirement Study (HRS) is a longitudinal dataset with a representative sample of approximately 20,000 people in America, supported by the National Institute on Aging and the Social Security Administration.
+The Health and Retirement Study (HRS) surveys approximately 20,000 Americans over 50 years of age every two years. HRS is a longitudinal study that began in 1992 to provide nationally representative data on the changing health and economic circumstances associated with aging at individual and population levels. Apart from the “Core” HRS survey, physical health, biomarkers, genotyping, and psychosocial survey, the HRS [questionnaires](https://hrs.isr.umich.edu/documentation/questionnaires) also include:
 
+* Off-Year studies
+	* Consumption and Activities Mail Survey (CAMS)
+	* Disability Vignette Survey (DVS)
+	* Health Care Mail Survey (HCMS)
+	* Health Care and Nutrition Study (HCNS)
+	* Health Survey
+	* Human Capital and Educational Expenses Mail Survey (HUMS)
+	* Internet Survey
+	* Life History Mail Survey (LHMS)
+	* Mail Survey
+	* Veterans Mail Survey
+* Health studies
+	* Aging, Demographics and Memory Study (ADAMS)
+	* Diabetes Study
+	* Harmonized Cognitive Assessment Protocol (HCAP)
+	* Health and Well-Being Study (HWB)
+	* Prescription Drug Study (PDS)
 
-## Variable categories 
+## Variable categories
 
-* Sociodemographic and economic;
-* Physical functioning (activities of Daily Living - ADL, Instrumental Activities of Daily Living - IADL, mobility);
-* Overall self-report of health and mental state (self-reported health, cognition/memory, depression, sleep, loneliness);
-* Physical and mental performance tests (normal-pace walking test, grip strength, cognition/memory tests);
-* Risk factors (body mass index - BMI, tobacco consumption, alcohol consumption, physical activity);
-* Chronic conditions (self-reported chronic conditions, disease treatment).
+* Demographics (for example, education; family history; language; marital history; military history; race; religion; residence)
+* Assets and Income;
+* Work (for example, current job, last job, job history);
+* Pension plans;
+* Health insurance;
+* Disability (for example, activities of Daily Living - ADL, Instrumental Activities of Daily Living - IADL);
+* Physical health (for example, height, weight, waist circumference, and blood pressure) and functioning (for example, grip strength, timed walk, balance tests, and a pulmonary function test);
+* Cognitive functioning (proxy cognition; self cognition);
+* Health care expenditures;
+* Genomic (for example, candidate gene and single nucleotide polymorphisms files, Polygenic Score Data - PGS);
+* Blood-based biomarker (for example, cholesterol, C-reactive protein, and hemoglobin A1C);
+* Psychosocial data (for example, well-being, personality, experienced discrimination, job characteristics).
 
-This dataset was harmonized through [SAGE](https://github.com/sporedata/researchdesigneR/wiki/SAGE). Variable list: [here](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/SAGE/dyy227_supplementary_data.docx).
+## Linkage to other datasets
+
+The HRS can be linked to several complementary datasets:
+
+* Social Security earnings and benefits;
+* Medicare;
+* Veteran’s Administration;
+* National Death Index;
+* Employer-provided pension plan information;
+* Census Business Register.
+
+The HRS can also be linked to other data sources via subjects' geographic information to study or adjust for regional characteristics or practice variations:
+
+* US Census;
+* Dartmouth Atlas of Health Care;
+* American Hospital Association;
+* Centers for Disease Control;
+* RAND Center for Population Health and Health Disparities.
 
 ## Limitations
 
+* Some measures in HRS lack excellent psychometric properties such as high internal consistency reliability and construct validity. While a few of the measures in particular may lack some content validity and don’t capture the full construct.
+* HRS content has changed from wave to wave.
+* The HRS dataset is very large, complex, and can be difficult to navigate.
+
 ## Related publications
 
-* [Data Resource Profile: Cross-national and cross-study sociodemographic and health-related harmonized domains from SAGE plus CHARLS, ELSA, HRS, LASI, and SHARE (SAGE1 Wave 2)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6380306/pdf/dyy227.pdf)
+* [Health and Retirement Study (HRS)](https://hrs.isr.umich.edu/about)
+* [Overview of HRS Public Data Files for Cross-sectional and Longitudinal Analysis](https://hrs.isr.umich.edu/sites/default/files/biblio/OverviewofHRSPublicData.pdf)
+* [Overview of the Health and Retirement Study and Introduction to the Special Issue](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5798643/)
 
-## SporeData-specific
-   * templates
+## SporeData data dictionaries
