@@ -1,6 +1,6 @@
 ## General description
 
-SHARE is a multidisciplinary and cross-national database of microdata on health, socioeconomic status, and social and family networks of individuals aged 50 or older, from 27 European countries and Israel.
+SHARE is a multidisciplinary and cross-national database of microdata on health, socioeconomic status, social and family networks of individuals aged 50 or older from 27 European countries and Israel.
 
 
 ## Variable categories 
