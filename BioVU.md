@@ -1,7 +1,6 @@
 ## General description
 
-BioVU is Vanderbilt's dataset of DNA extracted from disposed of blood collected during routine clinical testing and linked to de-identified medical records in the Synthetic Derivative. It also contains information from the Vanderbilt University electronic health record. BioVU provides a resource for studies of genotype-phenotype associations, allowing the finding of links between gene changes and diseases. In addition, it helps figure out how gene changes affect how individuals respond to prescribed drugs.
-
+BioVU is Vanderbilt's DNA dataset extracted from disposed of blood collected during routine clinical testing and linked to de-identified medical records in the Synthetic Derivative. It also contains information from the Vanderbilt University electronic health record. BioVU provides a resource for genotype-phenotype associations studies, allowing the finding of links between gene changes and diseases. Also, it helps figure out how gene changes affect how individuals respond to prescribed drugs.
 
 ## Variable categories 
 
