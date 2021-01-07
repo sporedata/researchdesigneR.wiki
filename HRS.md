@@ -1,6 +1,6 @@
 ## General description
 
-The Health and Retirement Study (HRS) surveys approximately 20,000 Americans over 50 years of age every two years. HRS is a longitudinal study that began in 1992 to provide nationally representative data on the changing health and economic circumstances associated with aging at individual and population levels. Apart from the “Core” HRS survey, physical health, biomarkers, genotyping, and psychosocial survey, the HRS [questionnaires](https://hrs.isr.umich.edu/documentation/questionnaires) also include:
+The Health and Retirement Study (HRS) surveys approximately 20,000 Americans over 50 years of age every two years. HRS -  a longitudinal study that began in 1992 to provide nationally representative data on the health and economic circumstances related with aging at individual and population levels. Apart from the “Core” HRS survey, physical health, biomarkers, genotyping, and psychosocial survey, the HRS [questionnaires](https://hrs.isr.umich.edu/documentation/questionnaires) also include:
 
 * Off-Year studies
 	* Consumption and Activities Mail Survey (CAMS)
