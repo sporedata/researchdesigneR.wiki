@@ -2,7 +2,7 @@
 
 The Society of Thoracic Surgeons (STS) National Database is a database that encompasses specifically detailed, clinically relevant preoperative and intraoperative patient-level characteristics.
  
-The STS database is a voluntary clinical registry that combines four components, each focusing on a separate type of cardiothoracic surgery (adult cardiac surgery, congenital heart surgery, general thoracic surgery, and patients undergoing treatment advanced heart failure). The data are collected at each site from the medical record into a standardized data collection form, ensuring the reliability and validity of the data.
+The STS database is a voluntary clinical registry that combines four components, each focusing on a separate type of cardiothoracic surgery (adult cardiac surgery, congenital heart surgery, general thoracic surgery, and patients undergoing treatment for advanced heart failure). The data are collected at each site from the medical record into a standardized data collection form, ensuring the reliability and validity of the data.
 
 
 ## Variable categories 
