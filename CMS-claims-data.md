@@ -1,7 +1,7 @@
 ## General description
 
 * CMS manages Medicare, the US health insurance program for older people, and those who qualify for Social Security Administration disability benefits. It can be linked to non-CMS data (US Census, cancer registries, Medicaid, the Social Security death index, and American Hospital Association data). 
-* The advantages of CMS data are that they are population-based, not subject to recall bias, and can be linked to [NCHS]() population health surveys to expand the analytic potential of both data sources. 
+* The advantages of CMS data are that they are population-based, not subject to recall bias, and can be linked to [NCHS]() population health surveys to expand both data sources' analytic potential. 
 
 
 ## Variable categories 
@@ -32,12 +32,11 @@
    * Reimbursement amounts, 
    * Facility provider number;
    * Revenue center codes and beneficiary demographic information. 
-   * ICD-9 or ICD-10 procedure codes, the reporting of these codes. Although, since 2000, services from the outpatient bill have been captured from CPT/HCPCS codes and from the revenue centers. Definitions for revenue center codes may be obtained by contacting ResDAC or CMS directly.
+   * ICD-9 or ICD-10 procedure codes, the reporting of these codes. Since 2000, services from the outpatient bill have been captured from CPT/HCPCS codes and revenue centers. Definitions for revenue center codes may be obtained by contacting ResDAC or CMS directly.
 * Skilled Nursing Facility - SNF is included in the MEDPAR file. MEDPAR contains one summarized record per admission. Each record includes:
    * Up to 25 ICD-9 diagnoses and 25 ICD-9 procedures provided during the hospitalization.
 
 More details are available [here](https://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/LimitedDataSets/StandardAnalyticalFiles).
-
 
 ## Limitations
 

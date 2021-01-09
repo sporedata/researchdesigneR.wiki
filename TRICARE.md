@@ -1,6 +1,6 @@
 ## General description
 
-TRICARE is operated by the US Department of Defense (DoD), the data being maintained by the Military Health System Data Repository (MDR). This dataset has clinician information linked over time, allowing for longitudinal analyses. It may also be used to calculate the comorbidity indices via the International Statistical Classification of Diseases and Related Health Problems. 
+TRICARE is operated by the US Department of Defense (DoD), the data being maintained by the Military Health System Data Repository (MDR). This dataset has clinician information linked over time, allowing for longitudinal analyses. It is used to calculate the comorbidity indices via the International Statistical Classification of Diseases and Related Health Problems. 
 
 
 ## Variable categories 
