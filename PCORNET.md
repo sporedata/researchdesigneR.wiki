@@ -9,7 +9,7 @@ PCORnet is a Distributed research network (DRNs) that incorporates electronic he
    * Patient-reported outcomes;
    * Other key data sources.
 
-* CAPriCORN - The Chicago Area Patient-Centered Outcomes Research Network (CAPriCORN) has data from diverse groups of private, county, state, and federal health systems; a consortium of federally qualified health centers; and  many other partners. 
+* CAPriCORN - The Chicago Area Patient-Centered Outcomes Research Network (CAPriCORN) has data from diverse groups of private, county, state, and federal health systems; a consortium of federally qualified health centers; and many other partners. 
 * Coordinating Center for PCORnet - The PCORnet Commons is a PCORnet Common Data Model that bring the diverse PCORnet networks (institutions, and patients), and ensures data quality for the distributed research network, developing reusable analytic tools to efficiently obtain data from the network, and establishing guide principles and best practices for stakeholder engagement. 
 
 
