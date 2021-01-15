@@ -18,7 +18,7 @@ This dataset can be used to conduct studies on care patterns for persons with ca
 ## Limitations
 
 * There are no hospital identifiers
-* The data has to be restricted to the hospital setting (within the firewall), which limits its use in international research networks
+* The data has to be restricted to the hospital setting, which limits its use in international research networks
 
 
 ## Related publications
