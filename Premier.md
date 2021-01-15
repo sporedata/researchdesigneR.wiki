@@ -4,8 +4,7 @@ The Premier Healthcare Database is a dataset that includes real-world data witho
 
 ## Variable categories 
 
-The dataset includes clinical outcomes, disease states, epidemiological data, resource utilization, healthcare economics, and resource utilization. 
-
+The dataset includes clinical outcomes, disease states, epidemiological data, resource utilization, and healthcare economics.
 
 ## Limitations
 
