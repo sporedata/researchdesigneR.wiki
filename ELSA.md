@@ -1,6 +1,6 @@
 ## General description
 
-ELSA is a database of individuals aged over 50 from England, with information on health (physical and mental) and social care, retirement and pensions policy, and social and civic participation.
+ELSA is a database of individuals aged over 50 from England, with information on health (physical and mental) and social care, retirement and pension policy, and social and civic participation.
 
 ## Variable categories 
 

@@ -1,6 +1,6 @@
 ## General description
 
-MarketScan Research Databases is a suite of longitudinal databases of privately and publicly insured, de-identified patient data in the United States. These data reflect the real world of treatment patterns and costs by tracking millions of patients even as they switch health plans.
+MarketScan Research Databases is a group of longitudinal databases of privately and publicly insured, de-identified patient data in the United States. These data reflect the real world of treatment patterns and costs by tracking millions of patients even as they switch health plans.
 
 
 ## Variable categories 
@@ -16,7 +16,7 @@ MarketScan Research Databases is a suite of longitudinal databases of privately 
 ## Limitations
 
 * The sample is not random, it may contain biases or fail to generalize well to other populations; 
-* Data come mostly from large employers. So medium and small firms may be underrepresented, although this Database includes a large amount o data contributed from health plans;
+* Data come mostly from large employers. So medium and small firms may be underrepresented, although this Database includes a large amount of data contributed from health plans;
 * Accessing the data requires data management software or programmer support.
 
 

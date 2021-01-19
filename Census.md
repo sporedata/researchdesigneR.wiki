@@ -1,6 +1,6 @@
 ## General description
 
-IPUMS contains data on censuses and surveys from different parts of the world. It also integrates the data over time and space. It incorporates area-level census data and electronic boundaries describing census geography from 1790 to the present. It also includes almost a billion records of censuses and over a billion records from the international censuses of over 100 countries. 
+IPUMS contains data on censuses and surveys from different parts of the world. It integrates the data over time and space as well as incorporates area-level census data and electronic boundaries describing census geography from 1790 to the present. It also includes almost a billion records of censuses and over a billion records from the international censuses of over 100 countries. 
 
 Currently, IPUMS is available free, and it integrates microdata describing 1.4 billion individuals drawn from over 750 censuses and surveys.
 
@@ -20,7 +20,7 @@ Currently, IPUMS is available free, and it integrates microdata describing 1.4 b
 
 ## Limitations
 
-* The public dataset's most granular level is the ZCT
+* The public dataset's most granular level is the ZCT.
 
 ## Related publications
 

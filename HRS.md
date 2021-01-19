@@ -56,7 +56,7 @@ The HRS can also be linked to other data sources via subjects' geographic inform
 
 ## Limitations
 
-* Some measures in HRS lack excellent psychometric properties such as high internal consistency reliability and construct validity. While a few of the measures in particular may lack some content validity and don’t capture the full construct.
+* Some measures in HRS lack excellent psychometric properties such as high internal consistency, reliability, and construct validity. While a few of the measures may lack some content validity and don’t capture the full construct.
 * HRS content has changed from wave to wave.
 * The HRS dataset is very large, complex, and can be difficult to navigate.
 
