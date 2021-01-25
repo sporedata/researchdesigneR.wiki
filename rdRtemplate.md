@@ -2,12 +2,14 @@
 <!-- ### Potential applications to patient-centered research (use cases); @todo high impact publications -->
 
 
+
 ## 2. Input: what kind of data does the method require?
-
-
 <!-- @todo data requirements and examples of datasets that could be used with this method-->
 
+
+
 ## 3. Algorithm: how does the method work?
+
 
 ### Model mechanics 
 
@@ -15,20 +17,18 @@
 
 #### Describing in images <!-- reuse the metaphor in an infographic (characters, objects, environment) or motion graphic (video, animated gif, etc) -->  
 
-#### Describing with code <!-- Rmd with simulated data and toy model --> 
+#### Describing with code <!-- Rmd with simulated data and toy model, commonly used packages --> 
 
 #### Breaking down equations <!-- dissect equation or proof, use caracas package or coq -->  
 
-### Reporting guidelines
-
-### Data science packages
-
 ### Suggested companion methods
+
 
 ### Learning materials
 
 1. Books
 2. Articles
+
 
 
 ## 4. Output: how do I interpret this method's results? 
@@ -38,6 +38,9 @@
 ### Typical tables and plots
 
 ### Associated concepts
+
+### Reporting guidelines
+
 
 
 ## 5. SporeData-specific
