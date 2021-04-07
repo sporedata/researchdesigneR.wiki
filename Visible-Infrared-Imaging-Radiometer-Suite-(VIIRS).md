@@ -16,6 +16,5 @@ The second, shortcoming arises from the temporal sampling limitations of the VII
 
 ## Related publications
 
-* [Visible Infrared Imaging Radiometer Suite](https://link.springer.com/chapter/10.1007/978-3-540-37293-6_11)
 * [Visible Infrared Imaging Radiometer Suite](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2013JD020453)
 
