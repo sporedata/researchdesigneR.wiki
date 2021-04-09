@@ -35,308 +35,306 @@
 		* Reforestation
 
 	* Plant Commodities
-		Field Crop Products
+		* Field Crop Products
 
 	* Soils
-		Carbon
-		Electrical Conductivity
-		Nitrogen
-		Phosphorus
-		Soil Bulk Density
-		Soil Chemistry
-		Soil Classification
-		Soil Gas/Air
-		Soil Heat Budget
-		Soil Infiltration
-		Soil Moisture/Water Content
-		Soil Porosity
-		Soil Respiration
-		Soil Temperature
-		Soil Texture
-		Sulfur
+		* Carbon
+		* Electrical Conductivity
+		* Nitrogen
+		* Phosphorus
+		* Soil Bulk Density
+		* Soil Chemistry
+		* Soil Classification
+		* Soil Gas/Air
+		* Soil Heat Budget
+		* Soil Infiltration
+		* Soil Moisture/Water Content
+		* Soil Porosity
+		* Soil Respiration
+		* Soil Temperature
+		* Soil Texture
+		* Sulfur
 
 3. Atmosphere
 	* Aerosols
-		Aerosol Backscatter
-		Aerosol Extinction
-		Aerosol Forward Scatter
-		Aerosol Optical Depth/Thickness
-		Aerosol Particle Properties
-		Aerosol Radiance
-		Black Carbon
-		Carbonaceous Aerosols
-		Chemical Composition
-		Cloud Condensation Nuclei
-		Deposition
-		Dust/Ash/Smoke
-		Nitrate Particles
-		Organic Particles
-		Particle Images
-		Particulate Matter
-		Sea Salt
-		Sulfate Particles
+		* Aerosol Backscatter
+		* Aerosol Extinction
+		* Aerosol Forward Scatter
+		* Aerosol Optical Depth/Thickness
+		* Aerosol Particle Properties
+		* Aerosol Radiance
+		* Black Carbon
+		* Carbonaceous Aerosols
+		* Chemical Composition
+		* Cloud Condensation Nuclei
+		* Deposition
+		* Dust/Ash/Smoke
+		* Nitrate Particles
+		* Organic Particles
+		* Particle Images
+		* Particulate Matter
+		* Sea Salt
+		* Sulfate Particles
 
 	* Air Quality
-		Carbon Monoxide
-		Emissions
-		Nitrogen Oxides
-		Particulates
-		Smog
-		Sulfur Oxides
-		Tropospheric Ozone
-		Turbidity
-		Visibility
-		Volatile Organic Compoun
+		* Carbon Monoxide
+		* Emissions
+		* Nitrogen Oxides
+		* Particulates
+		* Smog
+		* Sulfur Oxides
+		* Tropospheric Ozone
+		* Turbidity
+		* Visibility
+		* Volatile Organic Compoun
 
 	* Altitude
-		Barometric Altitude
-		Geopotential Height
-		Planetary Boundary Layer Height
-		Tropopause
+		* Barometric Altitude
+		* Geopotential Height
+		* Planetary Boundary Layer Height
+		* Tropopause
 
 	* Atmospheric Chemistry
-		Carbon And Hydrocarbon Compounds
-		Halocarbons And Halogens
-		Hydrogen Compounds
-		Nitrogen Compounds
-		Oxygen Compounds
-		Photochemistry
-		Sulfur Compounds
-		Trace Elements/Trace Metals
-		Trace Gases/Trace Species
+		* Carbon And Hydrocarbon Compounds
+		* Halocarbons And Halogens
+		* Hydrogen Compounds
+		* Nitrogen Compounds
+		* Oxygen Compounds
+		* Photochemistry
+		* Sulfur Compounds
+		* Trace Elements/Trace Metals
+		* Trace Gases/Trace Species
 
 	* Atmospheric Chemistry/Carbon And Hydrocarbon Compounds
-		Non-Methane Hydrocarbons
+		* Non-Methane Hydrocarbons
 
 	* Atmospheric Electricity
-		Atmospheric Conductivity
-		Electric Field
-		Lightning
+		* Atmospheric Conductivity
+		* Electric Field
+		* Lightning
 
 	* Atmospheric Phenomena
-		Storms
+		* Storms
 
 	* Atmospheric Pressure
-		Air Mass/Density
-		Atmospheric Pressure Measurements
-		Differential Pressure
-		Oscillations
-		Planetary Boundary Layer Height
-		Pressure Tendency
-		Pressure Thickness
-		Sea Level Pressure
-		Static Pressure
-		Surface Pressure
+		* Air Mass/Density
+		* Atmospheric Pressure Measurements
+		* Differential Pressure
+		* Oscillations
+		* Planetary Boundary Layer Height
+		* Pressure Tendency
+		* Pressure Thickness
+		* Sea Level Pressure
+		* Static Pressure
+		* Surface Pressure
 
 	* Atmospheric Radiation
-		Absorption
-		Actinic Flux
-		Airglow
-		Albedo
-		Anisotropy
-		Atmospheric Emitted Radiation
-		Atmospheric Heating
-		Emissivity
-		Heat Flux
-		Incoming Solar Radiation
-		Longwave Radiation
-		Net Radiation
-		Optical Depth/Thickness
-		Outgoing Longwave Radiation
-		Radiative Flux
-		Radiative Forcing
-		Reflectance
-		Scattering
-		Shortwave Radiation
-		Solar Irradiance
-		Solar Radiation
-		Sunshine
-		Transmittance
-		Ultraviolet Radiation
+		* Absorption
+		* Actinic Flux
+		* Airglow
+		* Albedo
+		* Anisotropy
+		* Atmospheric Emitted Radiation
+		* Atmospheric Heating
+		* Emissivity
+		* Heat Flux
+		* Incoming Solar Radiation
+		* Longwave Radiation
+		* Net Radiation
+		* Optical Depth/Thickness
+		* Outgoing Longwave Radiation
+		* Radiative Flux
+		* Radiative Forcing
+		* Reflectance
+		* Scattering
+		* Shortwave Radiation
+		* Solar Irradiance
+		* Solar Radiation
+		* Sunshine
+		* Transmittance
+		* Ultraviolet Radiation
 
 	* Atmospheric Temperature
-		Air Temperature
-		Atmospheric Stability
-		Atmospheric Temperature Indices
-		Surface Temperature
-		Upper Air Temperature
+		* Air Temperature
+		* Atmospheric Stability
+		* Atmospheric Temperature Indices
+		* Surface Temperature
+		*  Air Temperature
 
 	* Atmospheric Water Vapor
-		Condensation
-		Dew Point Temperature
-		Humidity
-		Precipitable Water
-		Water Vapor
-		Water Vapor Indicators
-		Water Vapor Indices
-		Water Vapor Processes
-		Water Vapor Profiles
+		* Condensation
+		* Dew Point Temperature
+		* Humidity
+		* Precipitable Water
+		* Water Vapor
+		* Water Vapor Indicators
+		* Water Vapor Indices
+		* Water Vapor Processes
+		* Water Vapor Profiles
 
 	* Atmospheric Winds
-		Boundary Layer Winds
-		Flight Level Winds
-		Local Winds
-		Surface Winds
-		Upper Level Winds
-		Wind Dynamics
-		Wind Profiles
-		Wind Shear
+		* Boundary Layer Winds
+		* Flight Level Winds
+		* Local Winds
+		* Surface Winds
+		* Upper Level Winds
+		* Wind Dynamics
+		* Wind Profiles
+		* Wind Shear
 
 	* Cloud Properties
-		Clouds
+		* Clouds
 
 	* Clouds
-		Cloud Amount/Frequency
-		Cloud Condensation Nuclei
-		Cloud Droplet Distribution
-		Cloud Dynamics
-		Cloud Height
-		Cloud Liquid Water/Ice
-		Cloud Microphysics
-		Cloud Properties
-		Cloud Radiative Transfer
-		Cloud Types
-		Convective Clouds/Systems (Observed/Analyzed)
-		Droplet Concentration/Size
-		Stratospheric Clouds (Observed/Analyzed)
-		Tropospheric/High-Level Clouds (Observed/Analyzed)
-		Tropospheric/Low Level Clouds (Observed/Analyzed)
-		Tropospheric/Mid-Level Clou
+		* Cloud Amount/Frequency
+		* Cloud Condensation Nuclei
+		* Cloud Droplet Distribution
+		* Cloud Dynamics
+		* Cloud Height
+		* Cloud Liquid Water/Ice
+		* Cloud Microphysics
+		* Cloud Properties
+		* Cloud Radiative Transfer
+		* Cloud Types
+		* Convective Clouds/Systems (Observed/Analyzed)
+		* Droplet Concentration/Size
+		* Stratospheric Clouds (Observed/Analyzed)
+		* Tropospheric/High-Level Clouds (Observed/Analyzed)
+		* Tropospheric/Low Level Clouds (Observed/Analyzed)
+		* Tropospheric/Mid-Level Clou
 
 	* Humidity Indices
-		Humidity
+		* Humidity
 
 	* Ocean Winds
-		Surface Winds
+		* Surface Winds
 
 	* Precipitation
-		Accumulative Convective Precipitation
-		Atmospheric Precipitation Indices
-		Cloud Microphysics
-		Droplet Size
-		Hydrometeors
-		Liquid Precipitation
-		Liquid Water Equivalent
-		Precipitation Amount
-		Precipitation Anomalies
-		Precipitation Profiles
-		Precipitation Rate
-		Rain
-		Snow Water Equivalent
-		Solid Precipitation
-		Total Surface Precipitation Rate
+		* Accumulative Convective Precipitation
+		* Atmospheric Precipitation Indices
+		* Cloud Microphysics
+		* Droplet Size
+		* Hydrometeors
+		* Liquid Precipitation
+		* Liquid Water Equivalent
+		* Precipitation Amount
+		* Precipitation Anomalies
+		* Precipitation Profiles
+		* Precipitation Rate
+		* Rain
+		* Snow Water Equivalent
+		* Solid Precipitation
+		* Total Surface Precipitation Rate
 
 	* Radar
-		Radar Reflectivity
+		* Radar Reflectivity
 
 	* Spectral/Engineering
-		Airspeed/Ground Speed
-		Attitude Characteristics
+		* Airspeed/Ground Speed
+		* Attitude Characteristics
 
 	* Weather Events
-		Droughts
-		Fog
-		Freeze/Frost
-		Lightning
-		Rain Storms
-		Tropical Cyclones
-		Weather/Climate Advisories
+		* Droughts
+		* Fog
+		* Freeze/Frost
+		* Lightning
+		* Rain Storms
+		* Tropical Cyclones
+		* Weather/Climate Advisories
 
 4. Biological Classification
 	* Animals/Vertebrates
-		Amphibians
-		Mammals
-			Carnivores
-			Even-Toed Ungulates
+		* Amphibians
+		* Mammals
+			* Carnivores
+			* Even-Toed Ungulates
 
 	* Fungi
-		Lichens
+		* Lichens
 
 	* Plants
-	Angiosperms (Flowering Plants)
-	Mosses/Hornworts/Liverwor
+		* Angiosperms (Flowering Plants)
+		* Mosses/Hornworts/Liverwor
 
 	* Protists
-		Plankton
-			Phytoplankton
+		* Plankton
+			* Phytoplankton
 
 5. Biosphere
-
 	* Ecological Dynamics
+		* Community Dynamics
+			* Biodiversity Functions
+			* Community Structure
+			* Plant Succession
+			* Species Recruitment
 
-		Community Dynamics
-			Biodiversity Functions
-			Community Structure
-			Plant Succession
-			Species Recruitment
+		* Ecosystem Functions
+			* Biogeochemical Cycles
+			* Biomass Dynamics
+			* Carbon Sequestration
+			* Consumption Rates
+			* Decomposition
+			* Nutrient Cycling
+			* Photosynthesis
+			* Primary Production
+			* Respiration Rate
 
-		Ecosystem Functions
-			Biogeochemical Cycles
-			Biomass Dynamics
-			Carbon Sequestration
-			Consumption Rates
-			Decomposition
-			Nutrient Cycling
-			Photosynthesis
-			Primary Production
-			Respiration Rate
+		* Fire Ecology
+			* Fire Disturbance
+			* Fire Dynamics
+			* Fire Models
+			* Fire Occurrence
 
-		Fire Ecology
-			Fire Disturbance
-			Fire Dynamics
-			Fire Models
-			Fire Occurrence
-
-		Photosynthesis
-		Primary Production
-		Species/Population Interactions
-			Endangered Species
-			Grazing Dynamics/Plant Herbivory
-			Indigenous/Native Species
-			Population Dynamics
-			Range Changes
+		* Photosynthesis
+		* Primary Production
+		* Species/Population Interactions
+			* Endangered Species
+			* Grazing Dynamics/Plant Herbivory
+			* Indigenous/Native Species
+			* Population Dynamics
+			* Range Changes
 
 	* Ecosystems
-		Anthropogenic/Human Influenced Ecosystems
-			Agricultural Lands
-				Cropland
-				Pasture
-			Resource Development Site
-			Urban Lands
+		* Anthropogenic/Human Influenced Ecosystems
+			* Agricultural Lands
+				* Cropland
+				* Pasture
+			* Resource Development Site
+			* Urban Lands
 
-		Aquatic Ecosystems
-			Plankton
-			Wetlands
-				Marshes
-				Peatlands
-				Riparian Wetlands
+		* Aquatic Ecosystems
+			* Plankton
+			* Wetlands
+				* Marshes
+				* Peatlands
+				* Riparian Wetlands
 
-		Freshwater Ecosystems
-			Lake/Pond
-			Rivers/Stream
+		* Freshwater Ecosystems
+			* Lake/Pond
+			* Rivers/Stream
 
-		Marine Ecosystems
-			Coastal
-			Estuary
+		* Marine Ecosystems* 
+			* Coastal
+			* Estuary
 
-		Terrestrial Ecosystems
-			Alpine/Tundra
-			Deserts
-			Forests
-				Boreal Forest/Taiga
-			Grasslands
-			Savannas
-			Shrubland/Scrub
-			Wetlands
-				Marshes
-				Peatlands
-				Swamps
+		* Terrestrial Ecosystems
+			* Alpine/Tundra
+			* Deserts
+			* Forests
+				* Boreal Forest/Taiga
+			* Grasslands
+			* Savannas
+			* Shrubland/Scrub
+			* Wetlands
+				* Marshes
+				* Peatlands
+				* Swamps
 
 	* Terrestrial Ecosystems
 		Agricultural Lands
 		Alpine/Tundra
 		Beaches
-		Deserts
+* 		Deserts
 		Dunes
 		Forests
 		Grasslands
