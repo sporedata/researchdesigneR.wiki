@@ -2,21 +2,21 @@
 
 1. Aerosols
 	* Atmosphere
-		Aerosols
+		* Aerosols
 
 2. Agriculture
 	* Agricultural Chemicals
-		Fertilizers
-		Pesticides
+		* Fertilizers
+		* Pesticides
 
 	* Agricultural Plant Science
-		Crop/Plant Yields
-		Cropping Systems
-		Irrigation
-		Plant Diseases/Disorders/Pests
+		* Crop/Plant Yields
+		* Cropping Systems
+		* Irrigation
+		* Plant Diseases/Disorders/Pests
 
 	* Animal Commodities
-		Dairy Products
+		* Dairy Products
 
 	* Animal Science
 		Animal Ecology And Behavior
@@ -24,15 +24,15 @@
 		Animal Yields
 
 	* Forest Science
-		Afforestation/Reforestation
-		Forest Conservation
-		Forest Fire Science
-		Forest Harvesting And Engineering
-		Forest Management 
-		Forest Mensuration
-		Forest Protection
-		Forest Yields
-		Reforestation
+		* Afforestation/Reforestation
+		* Forest Conservation
+		* Forest Fire Science
+		* Forest Harvesting And Engineering
+		* Forest Management 
+		* Forest Mensuration
+		* Forest Protection
+		* Forest Yields
+		* Reforestation
 
 	* Plant Commodities
 		Field Crop Products
