@@ -1139,130 +1139,128 @@
 			* Radiance
 
 14. Sun-Earth Interactions
-		* Ionosphere/Magnetosphere Dynamics
-			* Magnetic Fields/Magnetic Currents
+	* Ionosphere/Magnetosphere Dynamics
+		* Magnetic Fields/Magnetic Currents
 
-		* Solar Activity
-			* Solar Irradiance
+	* Solar Activity
+		* Solar Irradiance
 
-		* Solar Energetic Particle Flux
-			* Electron Flux
-			* Proton Flux
-			* X-Ray Flux
+	* Solar Energetic Particle Flux
+		* Electron Flux
+		* Proton Flux
+		* X-Ray Flux
 
-		* Solar Energetic Particle Properties
-			* Energy Deposition
+	* Solar Energetic Particle Properties
+		* Energy Deposition
 
 15. Terrestrial Hydrosphere
-		* Glaciers/Ice Sheets
-			* Firn
-			* Glacier Elevation/Ice Sheet Elevation
-			* Glacier Motion/Ice Sheet Motion
-			* Glacier Topography/Ice Sheet Topography
-			* Glaciers
-				* Glacier Runoff
+	* Glaciers/Ice Sheets
+		* Firn
+		* Glacier Elevation/Ice Sheet Elevation
+		* Glacier Motion/Ice Sheet Motion
+		* Glacier Topography/Ice Sheet Topography
+		* Glaciers
+			* Glacier Runoff
 
-			* Ice Sheets
-			* Icebergs
+		* Ice Sheets
+		* Icebergs
 
-		* Ground Water
-			* Ground Water Chemistry
-			* Ground Water Features
-				* Aquifers
-				* Water Table
+	* Ground Water
+		* Ground Water Chemistry
+		* Ground Water Features
+			* Aquifers
+			* Water Table
 
-			* Ground Water Processes/Measurements
-				* Discharge
-				* Drainage
-				* Percolation
-				* Subsurface Flow
+		* Ground Water Processes/Measurements
+			* Discharge
+			* Drainage
+			* Percolation
+			* Subsurface Flow
 
-		* Snow/Ice
-			* Albedo
-			* Avalanche
-			* Freeze/Thaw
-			* Frost
-			* Ice Extent
-			* Ice Growth/Melt
-			* Ice Motion
-			* Ice Velocity
-			* Lake Ice
-			* Liquid Water Content
-			* Permafrost
-			* River Ice
+	* Snow/Ice
+		* Albedo
+		* Avalanche
+		* Freeze/Thaw
+		* Frost
+		* Ice Extent
+		* Ice Growth/Melt
+		* Ice Motion
+		* Ice Velocity
+		* Lake Ice
+		* Liquid Water Content
+		* Permafrost
+		* River Ice
+		* Snow Cover
+			* Fractional Snow Cover
 			* Snow Cover
-				* Fractional Snow Cover
-				* Snow Cover
 
-			* Snow Density
-			* Snow Depth
-			* Snow Melt
-			* Snow Stratigraphy
-			* Snow Water Equivalent
-			* Snow/Ice Temperature
+		* Snow Density
+		* Snow Depth
+		* Snow Melt
+		* Snow Stratigraphy
+		* Snow Water Equivalent
+		* Snow/Ice Temperature
 
-		* Surface Water
-			* Lakes
-			* Surface Water Chemistry
-			* Surface Water Features
-				* Drainage Basins
-				* Lakes/Reservoirs
-					* Elevation
-
+	* Surface Water
+		* Lakes
+		* Surface Water Chemistry
+		* Surface Water Features
+			* Drainage Basins
+			* Lakes/Reservoirs
+				* Elevation
 				* Rivers/Streams
-				* Water Channels
-				* Wetlands
-
-			* Surface Water Processes/Measurements
-				* Discharge/Flow
-					* Average Flow
-
-				* Drainage
-				* Floods
-				* Hydropattern
-				* Inundation
-				* Runoff
-					* Runoff Rate
-					* Total Runoff
-
-				* Stage Height
-				* Total Surface Water
-				* Water Depth
-
-			* Total Surface Water
-			* Watershed Characteristics
+			* Water Channels
 			* Wetlands
 
-		* Water Quality/Water Chemistry
-			* Gases
-				* Dissolved Carbon Dioxide
-				* Dissolved Gases
-				* Dissolved Oxygen
+		* Surface Water Processes/Measurements
+			* Discharge/Flow
+				* Average Flow
 
-			* Isotopes
-				* Radioisotopes
-				* Stable Isotopes
+			* Drainage
+			* Floods
+			* Hydropattern
+			* Inundation
+			* Runoff
+				* Runoff Rate
+				* Total Runoff
 
-			* Nutrients
-				* Nitrogen Compounds
+			* Stage Height
+			* Total Surface Water
+			* Water Depth
 
-			* Solids
-				* Sediments
-				* Suspended Solids
-				* Total Dissolved Solids
+		* Total Surface Water
+		* Watershed Characteristics
+		* Wetlands
 
-			* Water Characteristics
-				* Alkalinity
-				* Chlorophyll Concentrations
-				* Conductivity
-				* Nitrogen Compounds
-				* Organic Matter
-				* Ph
-				* Phosphorous Compounds
-				* Turbidity
-				* Water Ion Concentrations
-				* Water Temperature
+	* Water Quality/Water Chemistry
+		* Gases
+			* Dissolved Carbon Dioxide
+			* Dissolved Gases
+			* Dissolved Oxygen
 
+		* Isotopes
+			* Radioisotopes
+			* Stable Isotopes
+
+ 		* Nutrients
+			* Nitrogen Compounds
+
+		* Solids
+			* Sediments
+			* Suspended Solids
+			* Total Dissolved Solids
+
+		* Water Characteristics
+			* Alkalinity
+			* Chlorophyll Concentrations
+			* Conductivity
+			* Nitrogen Compounds
+			* Organic Matter
+			* Ph
+			* Phosphorous Compounds
+			* Turbidity
+			* Water Ion Concentrations
+			* Water Temperature
 
 
 
