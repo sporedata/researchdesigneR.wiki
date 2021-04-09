@@ -331,521 +331,521 @@
 				* Swamps
 
 	* Terrestrial Ecosystems
-		Agricultural Lands
-		Alpine/Tundra
-		Beaches
-* 		Deserts
-		Dunes
-		Forests
-		Grasslands
-		Islands
-		Urban Lands
-		Wetlands
+		* Agricultural Lands
+		* Alpine/Tundra
+		* Beaches
+		* Deserts
+		* Dunes
+		* Forests
+		* Grasslands
+		* Islands
+		* Urban Lands
+		* Wetlands
 
 	* Vegetation
-		Afforestation/Reforestation
-		Biomass
-			Crop Biomass
+		* Afforestation/Reforestation
+		* Biomass
+			* Crop Biomass
 
-		Canopy Characteristics
-		Canopy Transmittance
-		Carbon
-		Chlorophyll
-		Crown
-		Deciduous Vegetation
-		Dominant Species
-		Evergreen Vegetation
-		Forest Composition/Vegetation Structure
-		Herbivory
-		Leaf Characteristics
-			Leaf Area Index (Lai)
+		* Canopy Characteristics
+		* Canopy Transmittance
+		* Carbon
+		* Chlorophyll
+		* Crown
+		* Deciduous Vegetation
+		* Dominant Species
+		* Evergreen Vegetation
+		* Forest Composition/Vegetation Structure
+		* Herbivory
+		* Leaf Characteristics
+			* Leaf Area Index (Lai)
 
-		Litter Characteristics
-		Nitrogen
-		Nutrients
-		Phosphorus
-		Photosynthetically Active Radiation
-			Fraction Of Absorbed Photosynthetically Active Radiation (Fapar)
+		* Litter Characteristics
+		* Nitrogen
+		* Nutrients
+		* Phosphorus
+		* Photosynthetically Active Radiation
+			* Fraction Of Absorbed Photosynthetically Active Radiation (Fapar)
 
-		Pigments
-		Plant Characteristics
-			Crop Density
-			Crop Height
-			Leaf Area Index (Lai)
-			Vegetation Water Content
-			Xylem Dielectric Permittivity
+		* Pigments
+		* Plant Characteristics
+			* Crop Density
+			* Crop Height
+			* Leaf Area Index (Lai)
+			* Vegetation Water Content
+			* Xylem Dielectric Permittivity
 
-		Plant Phenology
-			Growth Stage
+		* Plant Phenology
+			* Growth Stage
 
-		Reclamation/Revegetation/Restoration
-		Reforestation
-		Solar Induced Fluorescence
-		Tree Rings
-		Vegetation Cover
-		Vegetation Index
-			Leaf Area Index (Lai)
-			Normalized Difference Vegetation Index (Ndvi)
+		* Reclamation/Revegetation/Restoration
+		* Reforestation
+		* Solar Induced Fluorescence
+		* Tree Rings
+		* Vegetation Cover
+		* Vegetation Index
+			* Leaf Area Index (Lai)
+			* Normalized Difference Vegetation Index (Ndvi)
 
-		Vegetation Optical Depth (Vod)
-		Vegetation Species
-		Vegetation Water Potential
+		* Vegetation Optical Depth (Vod)
+		* Vegetation Species
+		* Vegetation Water Potential
 
 6. Climate Indicators
 	* Atmospheric/Ocean Indicators
-		Extreme Weather
-			Extreme Drought
-			Extreme Precipitation
-			Heat/Cold Wave Frequency/Intensity
+		* Extreme Weather
+			* Extreme Drought
+			* Extreme Precipitation
+			* Heat/Cold Wave Frequency/Intensity
 
-		Fresh Water River Discharge
-		Precipitation Indicators
-		Precipitation Indices
-		Sea Level Rise
-			Inundation
+		* Fresh Water River Discharge
+		* Precipitation Indicators
+		* Precipitation Indices
+		* Sea Level Rise
+			* Inundation
 
-		Sea Surface Temperature Indices
-			Extreme Eastern Tropical Pacific Sst
-			Sea Surface Temperature
+		* Sea Surface Temperature Indices
+			* Extreme Eastern Tropical Pacific Sst
+			* Sea Surface Temperature
 
-		Teleconnections
-		Temperature Indicators
-		Temperature Indices
+		* Teleconnections
+		* Temperature Indicators
+		* Temperature Indices
 
 
 	* Biospheric Indicators
-		Phenological Changes
-		Range Changes
+		* Phenological Changes
+		* Range Changes
 
 	* Carbon Flux
 
 	* Cryospheric Indicators
-		Glacial Measurements
-			Glacier Elevation/Ice Sheet Elevation
-			Glacier/Ice Sheet Thickness
+		* Glacial Measurements
+			* Glacier Elevation/Ice Sheet Elevation
+			* Glacier/Ice Sheet Thickness
 
-		Ice Edges
-		River Ice Depth/Extent
-		Sea Ice Concentration
-		Sea Ice Elevation
-		Snow Cover
-		Snow Depth
-		Snow Melt
+		* Ice Edges
+		* River Ice Depth/Extent
+		* Sea Ice Concentration
+		* Sea Ice Elevation
+		* Snow Cover
+		* Snow Depth
+		* Snow Melt
 
 
 	* Environmental Vulnerability Index (Evi)
 
 	* Land Surface/Agriculture Indicators
-		Drought Indices
-		Fire Weather Index
-		Forest Fire Danger Index
-		Length Of Growing Season
-		Satellite Soil Moisture Index
-		Soil Moisture
-		Soil Temperature
-		Vegetation Cover
+		* Drought Indices
+		* Fire Weather Index
+		* Forest Fire Danger Index
+		* Length Of Growing Season
+		* Satellite Soil Moisture Index
+		* Soil Moisture
+		* Soil Temperature
+		* Vegetation Cover
 
 	* Paleoclimate Indicators
-		Ice Core Records
-			Carbon Dioxide
+		* Ice Core Records
+			* Carbon Dioxide
 
-		Paleoclimate Reconstructions
-		Permafrost/Methane Release
-		Volcanic Activity
+		* Paleoclimate Reconstructions
+		* Permafrost/Methane Release
+		* Volcanic Activity
 
 	* Sun-Earth Interactions
 
 	* Terrestrial Hydrosphere Indicators
-		Permafrost Melt
-		River/Lake Ice Breakup
-		River/Lake Ice Freeze
+		* Permafrost Melt
+		* River/Lake Ice Breakup
+		* River/Lake Ice Freeze
 
 7. Cryosphere
 
 	* Frozen Ground
-		Active Layer
-		Ground Ice
-		Periglacial Processes
-		Permafrost
-			Permafrost Temperature
+		* Active Layer
+		* Ground Ice
+		* Periglacial Processes
+		* Permafrost
+			* Permafrost Temperature
 
-		Rock Glaciers
-		Soil Temperature
+		* Rock Glaciers
+		* Soil Temperature
 
 
 	* Glaciers/Ice Sheets
-		Age At Ice-Thickness-Normalized Depths
-		Age Of Internal Reflections
-		Basins
-		Coastline
-		Depths At Specific Ages
-		Firn
-			Firn Air Content
-			Snow Grain Size
+		* Age At Ice-Thickness-Normalized Depths
+		* Age Of Internal Reflections
+		* Basins
+		* Coastline
+		* Depths At Specific Ages
+		* Firn
+			* Firn Air Content
+			* Snow Grain Size
 
-		Geometry Of Internal Reflections
-		Glacier Elevation/Ice Sheet Elevation
-		Glacier Mass Balance/Ice Sheet Mass Balance
-		Glacier Motion/Ice Sheet Motion
-		Glacier Thickness/Ice Sheet Thickness
-		Glacier Topography/Ice Sheet Topography
-		Glaciers
-			Debris Thickness
-			Glacial Lake Extent
-			Glacier Extent
-			Glacier Runoff
-			Grounding Line
-			Sub-Debris Melt Enhancement
+		* Geometry Of Internal Reflections
+		* Glacier Elevation/Ice Sheet Elevation
+		* Glacier Mass Balance/Ice Sheet Mass Balance
+		* Glacier Motion/Ice Sheet Motion
+		* Glacier Thickness/Ice Sheet Thickness
+		* Glacier Topography/Ice Sheet Topography
+		* Glaciers
+			* Debris Thickness
+			* Glacial Lake Extent
+			* Glacier Extent
+			* Glacier Runoff
+			* Grounding Line
+			* Sub-Debris Melt Enhancement
 
-		Ice Sheets
-			Surface Morphology
+		* Ice Sheets
+			* Surface Morphology
 
-		Ice Shelves
-		Icebergs
+		* Ice Shelves
+		* Icebergs
 
 	* Land Ice/Ocean Classification
 
 	* Sea Ice
-		Freeboard
-		Heat Flux
-		Ice Deformation
-		Ice Depth/Thickness
-		Ice Edges
-		Ice Extent
-			Ice Extent
+		* Freeboard
+		* Heat Flux
+		* Ice Deformation
+		* Ice Depth/Thickness
+		* Ice Edges
+		* Ice Extent
+			* Ice Extent
 
-		Ice Floes
-		Ice Growth/Melt
-		Ice Roughness
-		Ice Temperature
-			Ice Temperature
+		* Ice Floes
+		* Ice Growth/Melt
+		* Ice Roughness
+		* Ice Temperature
+			* Ice Temperature
 
-		Ice Types
-		Icebergs
-		Leads
-		Pack Ice
-		Polynyas
-		Reflectance
-		Sea Ice Age
-		Sea Ice Concentration
-			ice Fraction
-			Sea Ice Concentration
+		* Ice Types
+		* Icebergs
+		* Leads
+		* Pack Ice
+		* Polynyas
+		* Reflectance
+		* Sea Ice Age
+		* Sea Ice Concentration
+			* Sea ice Fraction
+			* Sea Ice Concentration
 
-		Sea Ice Elevation
-		Sea Ice Motion
-		Sea Ice/Ocean Classification
-		Snow Depth
-		Snow Melt
+		* Sea Ice Elevation
+		* Sea Ice Motion
+		* Sea Ice/Ocean Classification
+		* Snow Depth
+		* Snow Melt
 
 	* Snow/Ice
-		Albedo
-		Blowing Snow
-		Freeze/Thaw
-			Transition Direction
+		* Albedo
+		* Blowing Snow
+		* Freeze/Thaw
+			* Transition Direction
 
-		Ice Depth/Thickness
-			Ice Thickness
+		* Ice Depth/Thickness
+			* Ice Thickness
 
 		Ice Extent
-			Snow Extent
+			* Snow Extent
 
-		Ice Growth/Melt
-		Ice Motion
-		Ice Surface Temperature
-		Ice Velocity
-		Lake Ice
-			Fractional Snow Cover
+		* Ice Growth/Melt
+		* Ice Motion
+		* Ice Surface Temperature
+		* Ice Velocity
+		* Lake Ice
+			* Fractional Snow Cover
 
-		Permafrost
-		Reflectance
-			Bidirectional Reflectance Factor
+		* Permafrost
+		* Reflectance
+			* Bidirectional Reflectance Factor
 
-		River Ice
-		Snow Cover
-			Fractional Snow Cover
-			Snow Cover
+		* River Ice
+		* Snow Cover
+			* Fractional Snow Cover
+			* Snow Cover
 
-		Snow Density
-		Snow Depth
-		Snow Melt
-			Snow Wetness
+		* Snow Density
+		* Snow Depth
+		* Snow Melt
+			* Snow Wetness
 
-		Snow Microstructure
-			Specific Surface Area
+		* Snow Microstructure
+			* Specific Surface Area
 
-		Snow Stratigraphy
-		Snow Water Equivalent
-		Snow/Ice Temperature
-		Surface Melt
+		* Snow Stratigraphy
+		* Snow Water Equivalent
+		* Snow/Ice Temperature
+		* Surface Melt
 
 
 8. Environmental Advisories
 
 	* Marine Advisories
 	* Weather/Climate Advisories
-		Air Quality
-			Visibility
+		* Air Quality
+			* Visibility
 
-		Climate Advisories
-		Present Weather
-		Weather Forecast
+		* Climate Advisories
+		* Present Weather
+		* Weather Forecast
 
 
 9. Human Dimensions
 	
 	* Boundaries
-		Administrative Divisions
-		Boundary Surveys
-		Political Divisions
+		* Administrative Divisions
+		* Boundary Surveys
+		* Political Divisions
 
 	* Economic Resources
-		Agriculture Production
-		Energy Production/Use
-			Biomass Energy Production/Use
-			Methane Production/Use
-			Natural Gas Production/Use
-			Petroleum Production/Use
+		* Agriculture Production
+		* Energy Production/Use
+			* Biomass Energy Production/Use
+			* Methane Production/Use
+			* Natural Gas Production/Use
+			* Petroleum Production/Use
 
 	* Environmental Governance/Management
-		Environmental Assessments
-		Land Management
-			Land Use Classes
-			Land Use/Land Cover Classification
+		* Environmental Assessments
+		* Land Management
+			* Land Use Classes
+			* Land Use/Land Cover Classification
 
 	* Environmental Impacts
-		Acid Deposition
-		Agricultural Expansion
-		Biomass Burning
-		Conservation
-		Fossil Fuel Burning
-		Gas Flaring
-		Industrial Emissions
-		Nuclear Radiation Exposure
+		* Acid Deposition
+		* Agricultural Expansion
+		* Biomass Burning
+		* Conservation
+		* Fossil Fuel Burning
+		* Gas Flaring
+		* Industrial Emissions
+		* Nuclear Radiation Exposure
 
 	* Habitat Conversion/Fragmentation
-		Deforestation
-		Reforestation/Revegetation
-		Urbanization/Urban Sprawl
+		* Deforestation
+		* Reforestation/Revegetation
+		* Urbanization/Urban Sprawl
 
 	* Human Settlements
-		Rural Areas
-		Urban Areas
+		* Rural Areas
+		* Urban Areas
 
 	* Infrastructure
-		Buildings
-		Cultural Features
-		Electricity
-		Transportation
+		* Buildings
+		* Cultural Features
+		* Electricity
+		* Transportation
 
 	* Natural Hazards
-		Droughts
-		Earthquakes
-		Floods
-		Landslides
-		Tropical Cyclones
-			Cyclones
-			Hurricanes
-		Volcanic Eruptions
-		Wildfires
-			Burned Area
+		* Droughts
+		* Earthquakes
+		* Floods
+		* Landslides
+		* Tropical Cyclones
+			* Cyclones
+			* Hurricanes
+		* Volcanic Eruptions
+		* Wildfires
+			* Burned Area
 
 	* Population
-		Mortality
-		Population Density
-		Population Distribution
-		Population Estimates
-		Population Size
+		* Mortality
+		* Population Density
+		* Population Distribution
+		* Population Estimates
+		* Population Size
 
 	* Public Health
-		Malnutrition
-		Radiation Exposure
+		* Malnutrition
+		* Radiation Exposure
 
 	* Social Behavior
-		Consumer Behavior
-		Preservation
-		Vulnerability Levels/Index
+		* Consumer Behavior
+		* Preservation
+		* Vulnerability Levels/Index
 
 	* Socioeconomics
-		Household Income
-		Industrialization
-		Poverty Levels
+		* Household Income
+		* Industrialization
+		* Poverty Levels
 
 	* Sustainability
-		Environmental Sustainability
-		Sustainable Development
+		* Environmental Sustainability
+		* Sustainable Development
 
 10. Land Surface
 	
 	* Erosion/Sedimentation
-		Degradation
-		Erosion
-		Landslides
-		Sediment Chemistry
-		Sediment Composition
-		Sediment Transport
-		Sedimentation
-		Sediments
-		Stratigraphic Sequence
-		Suspended Solids
-		Weathering
+		* Degradation
+		* Erosion
+		* Landslides
+		* Sediment Chemistry
+		* Sediment Composition
+		* Sediment Transport
+		* Sedimentation
+		* Sediments
+		* Stratigraphic Sequence
+		* Suspended Solids
+		* Weathering
 
 	* Frozen Ground
-		Active Layer
-		Periglacial Processes
-		Permafrost
-		Seasonally Frozen Ground
-		Soil Temperature
+		* Active Layer
+		* Periglacial Processes
+		* Permafrost
+		* Seasonally Frozen Ground
+		* Soil Temperature
 
 	* Geomorphic Landforms/Processes
-		Aeolian Landforms
-			Dunes
+		* Aeolian Landforms
+			* Dunes
 
-		Coastal Landforms
-			Deltas
-			Estuaries
-			Salt Marsh
+		* Coastal Landforms
+			* Deltas
+			* Estuaries
+			* Salt Marsh
 
-		Coastal Processes
-			Sea Level Changes
-			Sedimentation
+		* Coastal Processes
+			* Sea Level Changes
+			* Sedimentation
 
-		Fluvial Landforms
-			Deltas
-			Flood Plain
-			Island
-			Pingo
+		* Fluvial Landforms
+			* Deltas
+			* Flood Plain
+			* Island
+			* Pingo
 
-		Glacial Landforms
-		Glacial Processes
-		Karst Landforms
-		Tectonic Landforms
-			Volcano
+		* Glacial Landforms
+	 	* Glacial Processes
+		* Karst Landforms
+		* Tectonic Landforms
+			* Volcano
 
-		Tectonic Processes
+		* Tectonic Processes
 
 	* Land Use/Land Cover
-		Land Cover
-		Land Productivity
-		Land Resources
-		Land Use Classes
-		Land Use/Land Cover Classification
-			Vegetation Index
+		* Land Cover
+		* Land Productivity
+		* Land Resources
+		* Land Use Classes
+		* Land Use/Land Cover Classification
+			* Vegetation Index
 
 	* Landscape
-		Canopy Height
-		Landscape Ecology
-		Landscape Patterns
-		Landscape Processes
-		Reclamation/Revegetation/Restoration
-		Reforestation
-		Terrain Elevation
+		* Canopy Height
+		* Landscape Ecology
+		* Landscape Patterns
+		* Landscape Processes
+		* Reclamation/Revegetation/Restoration
+		* Reforestation
+		* Terrain Elevation
 
 	* Soils
-		Calcium
-		Carbon
-			Net Ecosystem Co2 Exchange (Nee)
-			Soil Organic Carbon (Soc)
+		* Calcium
+		* Carbon
+			* Net Ecosystem Co2 Exchange (Nee)
+			* Soil Organic Carbon (Soc)
 
-		Cation Exchange Capacity
-		Denitrification Rate
-		Electrical Conductivity
-		Hydraulic Conductivity
-		Magnesium
-		Micronutrients/Trace Elements
-		Nitrogen
-		Organic Matter
-		Permafrost
-		Phosphorus
-		Potassium
-		Soil Bulk Density
-		Soil Chemistry
-		Soil Classification
-		Soil Color
-		Soil Compaction
-		Soil Consistence
-		Soil Depth
-		Soil Erosion
-		Soil Fertility
-		Soil Gas/Air
-		Soil Heat Budget
-		Soil Horizons/Profile
-		Soil Impedance
-		Soil Infiltration
-		Soil Moisture/Water Content
-			Root Zone Soil Moisture
-			Soil Moisture
-			Surface Soil Moisture
+		* Cation Exchange Capacity
+		* Denitrification Rate
+		* Electrical Conductivity
+		* Hydraulic Conductivity
+		* Magnesium
+		* Micronutrients/Trace Elements
+		* Nitrogen
+		* Organic Matter
+		* Permafrost
+		* Phosphorus
+		* Potassium
+		* Soil Bulk Density
+		* Soil Chemistry
+		* Soil Classification
+		* Soil Color
+		* Soil Compaction
+		* Soil Consistence
+		* Soil Depth
+		* Soil Erosion
+		* Soil Fertility
+		* Soil Gas/Air
+		* Soil Heat Budget
+		* Soil Horizons/Profile
+		* Soil Impedance
+		* Soil Infiltration
+		* Soil Moisture/Water Content
+			* Root Zone Soil Moisture
+			* Soil Moisture
+			* Surface Soil Moisture
 
-		Soil Ph
-		Soil Porosity
-		Soil Productivity
-			Gross Primary Production (Gpp)
+		* Soil Ph
+		* Soil Porosity
+		* Soil Productivity
+			* Gross Primary Production (Gpp)
 
-		Soil Respiration
-			Heterotrophic Respiration (Rh)
+		* Soil Respiration
+			* Heterotrophic Respiration (Rh)
 
-		Soil Rooting Depth
-		Soil Structure
-		Soil Temperature
-			Land Surface Temperature
+		* Soil Rooting Depth
+		* Soil Structure
+		* Soil Temperature
+			* Land Surface Temperature
 
-		Soil Texture
-		Soil Water Holding Capacity
-		Sulfur
-		Thermal Conductivity
+		* Soil Texture
+		* Soil Water Holding Capacity
+		* Sulfur
+		* Thermal Conductivity
 
 	* Surface Radiative Properties
-		Albedo
-		Anisotropy
-		Emissivity
-		Reflectance
-			Solar Irradiance
+		* Albedo
+		* Anisotropy
+		* Emissivity
+		* Reflectance
+		 	* Solar Irradiance
 
 	* Surface Thermal Properties
-		Land Surface Temperature
-		Skin Temperature
+		* Land Surface Temperature
+		* Skin Temperature
 
 	* Topography
-		Landforms
-		Surface Roughness
-		Terrain Elevation
-			Bed Elevation
-			Contour Maps
-			Digital Elevation/Terrain Model (Dem)
-			Surface Elevation
-			Surface Range
-			Terrain Elevation
-			Topographical Relief Maps
+		* Landforms
+		* Surface Roughness
+		* Terrain Elevation
+			* Bed Elevation
+			* Contour Maps
+			* Digital Elevation/Terrain Model (Dem)
+			* Surface Elevation
+			* Surface Range
+			* Terrain Elevation
+			* Topographical Relief Maps
 
-		Topographic Effects
-		Topographical Relief
+		* Topographic Effects
+		* Topographical Relief
 
 11. Oceans
 	* Aquatic Sciences
-		Fisheries
+		* Fisheries
 
 	* Bathymetry/Seafloor Topography
 	* Coastal Processes
-		Barrier Islands
-		Beaches
-		Coastal Elevation
-		Deltas
-		Dunes
-		Erosion
-		Estuaries
-		Fjords
-		Inlets
-		Intertidal Zone
-		Lagoons
-		Mangroves
-		Marshes
-		Rocky Coasts
-		Sea Level Rise
-		Sea Surface Height
-		Sediment Transport
-		Sedimentation
-		Shorelines
-		Tidal Height
+		* Barrier Islands
+		* Beaches
+		* Coastal Elevation
+		* Deltas
+		* Dunes
+		* Erosion
+		* Estuaries
+		* Fjords
+		* Inlets
+		* Intertidal Zone
+		* Lagoons
+		* Mangroves
+		* Marshes
+		* Rocky Coasts
+		* Sea Level Rise
+		* Sea Surface Height
+		* Sediment Transport
+		* Sedimentation
+		* Shorelines
+		* Tidal Height
 
 	* Humidity Indices
 	* Marine Environment Monitoring
@@ -853,202 +853,419 @@
 
 	* Marine Sediments
 	* Ocean Chemistry
-		Alkalinity
-		Ammonia
-		Biogeochemical Cycles
-		Carbon
-		Carbon Dioxide
-		Chlorophyll
-		Dissolved Gases
-		Dissolved Solids
-		Inorganic Carbon
-		Nitrate
-		Nutrients
-		Organic Carbon
-		Oxygen
-		Ph
-		Phosphate
-		Pigments
+		* Alkalinity
+		* Ammonia
+		* Biogeochemical Cycles
+		* Carbon
+		* Carbon Dioxide
+		* Chlorophyll
+		* Dissolved Gases
+		* Dissolved Solids
+		* Inorganic Carbon
+		* Nitrate
+		* Nutrients
+		* Organic Carbon
+		* Oxygen
+		* Ph
+		* Phosphate
+		* Pigments
 
 	* Ocean Circulation
-		Current Velocity
-		Fresh Water Flux
-		Ocean Currents
-		Ocean Mixed Layer
-		Turbulence
+		* Current Velocity
+		* Fresh Water Flux
+		* Ocean Currents
+		* Ocean Mixed Layer
+		* Turbulence
 
 	* Ocean Heat Budget
-		Conduction
-		Diffusion
-		Evaporation
-		Heat Flux
-			Latent Heat Flux
-			Sensible Heat Flux
+		* Conduction
+		* Diffusion
+		* Evaporation
+		* Heat Flux
+			* Latent Heat Flux
+			* Sensible Heat Flux
 
-		Longwave Radiation
-		Reflectance
-		Shortwave Radiation
+		* Longwave Radiation
+		* Reflectance
+		* Shortwave Radiation
 
 	* Ocean Optics
-		Absorption
-		Attenuation/Transmission
-		Chlorophyll
-		Extinction Coefficients
-		Fluorescence
-		Ocean Color
-		Optical Depth
-		Photosynthetically Active Radiation
-		Photosynthetically Available Radiation
-		Radiance
-		Reflectance
-		Turbidity
-		Water-Leaving Radiance
+		* Absorption
+		* Attenuation/Transmission
+		* Chlorophyll
+		* Extinction Coefficients
+		* Fluorescence
+		* Ocean Color
+		* Optical Depth
+		* Photosynthetically Active Radiation
+		* Photosynthetically Available Radiation
+		* Radiance
+		* Reflectance
+		* Turbidity
+		* Water-Leaving Radiance
 
 	* Ocean Pressure
-		Sea Level Pressure
-		Surface Pressure
-		Water Pressure
+		* Sea Level Pressure
+		* Surface Pressure
+		* Water Pressure
 
 	* Ocean Temperature
-		Ocean Mixed Layer
-		Potential Temperature
-		Sea Surface Temperature
-			Blended Sea Surface Temperature
-			Bulk Sea Surface Temperature
-			Sea Surface Skin Temperature
+		* Ocean Mixed Layer
+		* Potential Temperature
+		* Sea Surface Temperature
+			* Blended Sea Surface Temperature
+			* Bulk Sea Surface Temperature
+			* Sea Surface Skin Temperature
 
-		Sea Surface Temperature Reconstruction
-		Surface Air Temperature
-		Temperature Profiles
-		Water Temperature
+		* Sea Surface Temperature Reconstruction
+		* Surface Air Temperature
+		* Temperature Profiles
+		* Water Temperature
 
 	* Ocean Waves
-		Significant Wave Height
-		Wave Height
-		Wave Speed/Direction
-		Wind Waves
+		* Significant Wave Height
+		* Wave Height
+		* Wave Speed/Direction
+		* Wind Waves
 
 	* Ocean Waves Swells
 	* Ocean Waves Wave Fetch
 	* Ocean Waves Wave Spectra
 	* Ocean Waves Wind Waves
 	* Ocean Winds
-		Convergence/Divergence
-		Surface Winds
-		Turbulence
-		Vorticity
-		Wind Shear
-		Wind Stress
+		* Convergence/Divergence
+		* Surface Winds
+		* Turbulence
+		* Vorticity
+		* Wind Shear
+		* Wind Stress
 
 	* Ocean Winds Surface Winds
 	* Ocean Winds Turbulence
 	* Ocean Winds Wind Shear
 	* Precipitation
 	* Salinity/Density
-		Conductivity
-		Density
-		Salinity
-		Salt Transport
-		Spice
+		* Conductivity
+		* Density
+		* Salinity
+		* Salt Transport
+		* Spice
 
 	* Sea Ice
-		Heat Flux
-		Ice Deformation
-		Ice Depth/Thickness
-		Ice Edges
-		Ice Extent
-		Ice Floes
-		Ice Roughness
-		Ice Temperature
-		Ice Types
-		Icebergs
-		Leads
-		Pack Ice
-		Polynyas
-		Reflectance
-		Sea Ice Age
-		Sea Ice Concentration
-		Sea Ice Elevation
-		Sea Ice Motion
-		Sea Ice/Ocean Classification
-		Snow Depth
+		* Heat Flux
+		* Ice Deformation
+		* Ice Depth/Thickness
+		* Ice Edges
+		* Ice Extent
+		* Ice Floes
+		* Ice Roughness
+		* Ice Temperature
+		* Ice Types
+		* Icebergs
+		* Leads
+		* Pack Ice
+		* Polynyas
+		* Reflectance
+		* Sea Ice Age
+		* Sea Ice Concentration
+		* Sea Ice Elevation
+		* Sea Ice Motion
+		* Sea Ice/Ocean Classification
+		* Snow Depth
 
 	* Sea Surface Topography
-		Sea Surface Height
-		Sea Surface Slope
+		* Sea Surface Height
+		* Sea Surface Slope
 
 	* Water Quality
 
 
 12. Solid Earth
-
 	* Geochemistry
-		Biogeochemical Processes
-		Geochemical Properties
+		* Biogeochemical Processes
+		* Geochemical Properties
 
 	* Geodetics
-		Coordinate Reference System
-		Ellipsoid Characteristics
-		Geoid Characteristics
+		* Coordinate Reference System
+		* Ellipsoid Characteristics
+		* Geoid Characteristics
 
 	* Geomagnetism
-		Magnetic Field
+		* Magnetic Field
 
 	* Geomorphic Landforms/Processes
-		Coastal Landforms
-		Fluvial Landforms
-		Glacial Landforms
-		Glacial Processes
-		Tectonic Landforms
+		* Coastal Landforms
+		* Fluvial Landforms
+		* Glacial Landforms
+		* Glacial Processes
+		* Tectonic Landforms
 
 	* Geothermal Dynamics
-		Geothermal Temperature
+		* Geothermal Temperature
 
 	* Gravity/Gravitational Field
-		Control Surveys
-		Gravity
-			Accelerations
+		* Control Surveys
+		* Gravity
+			* Accelerations
 
-		Gravity Anomalies
-		Polar Motion
-			Annual Elliptical Component
-			Chandler Circular Component
+		* Gravity Anomalies
+		* Polar Motion
+			* Annual Elliptical Component
+			* Chandler Circular Component
 
-		Rotational Motion/Variations
-			Rotational Rate/Speed
+		* Rotational Motion/Variations
+			* Rotational Rate/Speed
 
-		Satellite Orbits/Revolution
-			Angle Of Elevation
-			Angle Of Inclination
-			Orbit Type
-			Orbit Velocity
-			Orbital Position
+		* Satellite Orbits/Revolution
+			* Angle Of Elevation
+			* Angle Of Inclination
+			* Orbit Type
+			* Orbit Velocity
+			* Orbital Position
 
 	* Rocks/Minerals/Crystals
-		Sedimentary Rocks
+		* Sedimentary Rocks
 
 	* Tectonics
-		Earthquakes
-			Earthquake Magnitude/Intensity
+		* Earthquakes
+			* Earthquake Magnitude/Intensity
 
-		Plate Tectonics
-			Crustal Motion
-			Fault Movement
-			Plate Boundaries
-			Strain
+		* Plate Tectonics
+			* Crustal Motion
+			* Fault Movement
+			* Plate Boundaries
+			* Strain
 
-		Volcanic Activity
-			Eruption Dynamics
-			Volcano Occurrences
+		* Volcanic Activity
+			* Eruption Dynamics
+			* Volcano Occurrences
 
 
 13. Spectral/Engineering
+	* Brightness Temperature
+	* Infrared Wavelengths
+			* Brightness Temperature
+		* Infrared Flux
+		* Infrared Imagery
+		* Infrared Radiance
+			* Radiance
 
+		* Reflected Infrared
+		* Sensor Counts
+			* Waveform
+
+		* Thermal Infrared
+
+	* Lidar
+		* Apparent Surface Reflectivity
+		* Engineering Telemetry Ancillary Data
+		* Lidar
+		* Lidar Backscatter
+		* Lidar Depolarization Ratio
+		* Lidar Waveform
+
+	* Microwave
+		* Antenna Temperature
+			* Brightness Temperature
+		* Brightness Temperature
+
+		* Incidence Angle
+		* Microwave Imagery
+		* Microwave Radiance
+		* Sensor Counts
+
+	* Platform Characteristics
+		* Airspeed/Ground Speed
+		* Attitude Characteristics
+		* Calibration
+		* Data Synchronization Time
+		* Flight Data Logs
+		* Orbital Characteristics
+		* Viewing Geometry
+
+	* Precipitation
+		* Precipitation Rate
+
+	* Radar
+		* Bed Elevation
+		* Doppler Velocity
+		* Precipitation Rate
+		* Radar Backscatter
+			* Common Midpoint Gather
+
+		* Radar Cross-Section
+			* Normalized Radar Cross Section
+
+		* Radar Imagery
+		* Radar Reflectivity
+			* Two-Way Travel Time
+
+		* Radial Velocity
+			* Mean Radial Velocity
+
+		* Return Power
+			* Phase And Amplitude
+
+		* Sensor Counts
+		* Sigma Naught
+		* Spectrum Width
+
+	* Radio Wave
+		* Radio Wave Flux
+
+	* Sensor Characteristics
+		* Geolocation
+		* Phase And Amplitude
+		* Sink Temperature
+		* Thermal Properties
+		* Total Pressure
+		* Total Temperature
+		* Ultraviolet Sensor Temperature
+		* Viewing Geometry
+
+	* Ultraviolet Wavelengths
+		* Sensor Counts
+		* Ultraviolet Flux
+		* Ultraviolet Radiance
+			* Radiance
+
+	* Visible Wavelengths
+		* Reflectance
+		* Reflective Band Radiance
+		* Sensor Counts
+		* Visible Flux
+		* Visible Imagery
+		* Visible Radiance
+			* Radiance
 
 14. Sun-Earth Interactions
+		* Ionosphere/Magnetosphere Dynamics
+			* Magnetic Fields/Magnetic Currents
 
+		* Solar Activity
+			* Solar Irradiance
+
+		* Solar Energetic Particle Flux
+			* Electron Flux
+			* Proton Flux
+			* X-Ray Flux
+
+		* Solar Energetic Particle Properties
+			* Energy Deposition
 
 15. Terrestrial Hydrosphere
+		* Glaciers/Ice Sheets
+			* Firn
+			* Glacier Elevation/Ice Sheet Elevation
+			* Glacier Motion/Ice Sheet Motion
+			* Glacier Topography/Ice Sheet Topography
+			* Glaciers
+				* Glacier Runoff
+
+			* Ice Sheets
+			* Icebergs
+
+		* Ground Water
+			* Ground Water Chemistry
+			* Ground Water Features
+				* Aquifers
+				* Water Table
+
+			* Ground Water Processes/Measurements
+				* Discharge
+				* Drainage
+				* Percolation
+				* Subsurface Flow
+
+		* Snow/Ice
+			* Albedo
+			* Avalanche
+			* Freeze/Thaw
+			* Frost
+			* Ice Extent
+			* Ice Growth/Melt
+			* Ice Motion
+			* Ice Velocity
+			* Lake Ice
+			* Liquid Water Content
+			* Permafrost
+			* River Ice
+			* Snow Cover
+				* Fractional Snow Cover
+				* Snow Cover
+
+			* Snow Density
+			* Snow Depth
+			* Snow Melt
+			* Snow Stratigraphy
+			* Snow Water Equivalent
+			* Snow/Ice Temperature
+
+		* Surface Water
+			* Lakes
+			* Surface Water Chemistry
+			* Surface Water Features
+				* Drainage Basins
+				* Lakes/Reservoirs
+					* Elevation
+
+				* Rivers/Streams
+				* Water Channels
+				* Wetlands
+
+			* Surface Water Processes/Measurements
+				* Discharge/Flow
+					* Average Flow
+
+				* Drainage
+				* Floods
+				* Hydropattern
+				* Inundation
+				* Runoff
+					* Runoff Rate
+					* Total Runoff
+
+				* Stage Height
+				* Total Surface Water
+				* Water Depth
+
+			* Total Surface Water
+			* Watershed Characteristics
+			* Wetlands
+
+		* Water Quality/Water Chemistry
+			* Gases
+				* Dissolved Carbon Dioxide
+				* Dissolved Gases
+				* Dissolved Oxygen
+
+			* Isotopes
+				* Radioisotopes
+				* Stable Isotopes
+
+			* Nutrients
+				* Nitrogen Compounds
+
+			* Solids
+				* Sediments
+				* Suspended Solids
+				* Total Dissolved Solids
+
+			* Water Characteristics
+				* Alkalinity
+				* Chlorophyll Concentrations
+				* Conductivity
+				* Nitrogen Compounds
+				* Organic Matter
+				* Ph
+				* Phosphorous Compounds
+				* Turbidity
+				* Water Ion Concentrations
+				* Water Temperature
+
+
+
+
 
 
 
