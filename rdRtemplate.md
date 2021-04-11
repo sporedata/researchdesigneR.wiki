@@ -37,8 +37,6 @@
 
 ## 4. Output: how do I interpret this method's results? 
 
-### Abstract examples
-
 ### Typical tables and plots and corresponding text description
 <!-- based on simulated data-->
 
