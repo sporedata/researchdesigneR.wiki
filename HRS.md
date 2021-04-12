@@ -1,6 +1,13 @@
 ## General description
 
-The Health and Retirement Study (HRS) surveys approximately 20,000 Americans over 50 years of age every two years. HRS -  a longitudinal study that began in 1992 to provide nationally representative data on the health and economic circumstances related with aging at individual and population levels. Apart from the “Core” HRS survey, physical health, biomarkers, genotyping, and psychosocial survey, the HRS [questionnaires](https://hrs.isr.umich.edu/documentation/questionnaires) also include:
+The Health and Retirement Study (HRS) surveys approximately 20,000 Americans over 50 years of age every two years. HRS - is a longitudinal study that began in 1992 to provide nationally representative data on the health and economic circumstances related to aging at individual and population levels. 
+37,000 individuals had responded to the questionnaires.
+22,000 had Medicare records.
+15,000 had genotyping profiles from the Illumina platform.
+
+Overall, 11,000 individuals have all data available.
+
+Apart from the “Core” HRS survey, physical health, biomarkers, genotyping, and psychosocial survey, the HRS [questionnaires](https://hrs.isr.umich.edu/documentation/questionnaires) also include:
 
 * Off-Year studies
 	* Consumption and Activities Mail Survey (CAMS)
@@ -65,5 +72,6 @@ The HRS can also be linked to other data sources via subjects' geographic inform
 * [Health and Retirement Study (HRS)](https://hrs.isr.umich.edu/about)
 * [Overview of HRS Public Data Files for Cross-sectional and Longitudinal Analysis](https://hrs.isr.umich.edu/sites/default/files/biblio/OverviewofHRSPublicData.pdf)
 * [Overview of the Health and Retirement Study and Introduction to the Special Issue](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5798643/)
+* [Cohort Profile: the Health and Retirement Study (HRS)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997380/)
 
 ## SporeData data dictionaries
