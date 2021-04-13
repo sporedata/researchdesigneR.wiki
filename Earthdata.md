@@ -1261,13 +1261,4 @@
 			* Turbidity
 			* Water Ion Concentrations
 			* Water Temperature
-
-
-
-
-
-
-
-
-
 		
