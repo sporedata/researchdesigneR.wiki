@@ -1,6 +1,6 @@
 ## General description
 
-The World Values Survey (WVS) includes data on socio-cultural and political change worldwide. Since 1981 a worldwide network of social scientists have conducted representative national surveys i over 90 countries.
+The World Values Survey (WVS) includes data on socio-cultural and political change worldwide. Since 1981 a worldwide network of social scientists have conducted representative national surveys in over 90 countries.
 
 ## Variable categories 
 
