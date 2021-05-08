@@ -34,7 +34,6 @@
 2. Articles
 
 
-
 ## 4. Output: how do I interpret this method's results? 
 
 ### Typical tables and plots and corresponding text description
