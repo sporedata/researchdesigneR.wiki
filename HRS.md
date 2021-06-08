@@ -1,6 +1,7 @@
 ## General description
 
-The Health and Retirement Study (HRS) surveys approximately 20,000 Americans over 50 years of age every two years. HRS - is a longitudinal study that began in 1992 to provide nationally representative data on the health and economic circumstances related to aging at individual and population levels. 
+The Health and Retirement Study (HRS) surveys approximately 20,000 Americans over 50 years of age every two years. HRS - is a longitudinal study that began in 1992 to provide nationally representative data on the health and economic circumstances related to aging at individual and population levels. Because HRS has data on ZIP codes, it is possible to link it to geographic data. This offers the possibility to investigate a wide range of questions, from environmental health, to health policy.
+
 37,000 individuals had responded to the questionnaires.
 22,000 had Medicare records.
 15,000 had genotyping profiles from the Illumina platform.
@@ -56,10 +57,21 @@ The HRS can be linked to several complementary datasets:
 The HRS can also be linked to other data sources via subjects' geographic information to study or adjust for regional characteristics or practice variations:
 
 * US Census;
-* Dartmouth Atlas of Health Care;
-* American Hospital Association;
-* Centers for Disease Control;
-* RAND Center for Population Health and Health Disparities.
+* Environmental variables:
+	* NO2 Land-Use Regression Model Estimate Data;
+	* PM 2.5 Fused Air Quality Surface Using Downscaling (FAQSD) Files;
+	* O3 Fused Air Quality Surface Using Downscaling (FAQSD) Files;
+* Health care policy and administration:
+	* Long-Term Care: Facts on Care in the US (LTCfocus)
+	* COVID-19 US State Policy Database;
+	* American Hospital Association;
+* Social determinants:
+	* Uniform Crime Reporting Program Data
+	* USDA Food Access Information;
+	* Dartmouth Atlas of Health Care;
+	* Centers for Disease Control;
+	* RAND Center for Population Health and Health Disparities;
+	* Decennial Census and American Community Survey (ACS);
 
 ## Limitations
 
