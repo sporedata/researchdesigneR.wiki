@@ -1,6 +1,6 @@
 ## General description
 
-The Brazilian Unified Health System (Sistema Único de Saúde) or SUS collects and makes data available through it's Department of Informatics, [DATASUSSUS](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sih/cnv/nruf.def). SUS has information on patient admissions in the public network of hospitals, and outpatient visits, among other demographic information. 
+The Brazilian Unified Health System (Sistema Único de Saúde) or SUS collects and makes data available through it's Department of Informatics, [DATASUS](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sih/cnv/nruf.def). SUS has information on patient admissions in the public network of hospitals, and outpatient visits, among other demographic information. 
 
 * [SUS databases](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6768004/table/T1/?report=objectonly)
 
