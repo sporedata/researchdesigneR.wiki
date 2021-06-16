@@ -16,7 +16,7 @@ The Brazilian Unified Health System (Sistema Único de Saúde) or SUS collects a
 * Birth control method
 * Number of children
 * High-risk pregnancy 
-* Geolocation
+* Geolocation. One could calculate distances between patients' home and the hospital where they got their care.
 * Occupation
 * Workers' comp
 
