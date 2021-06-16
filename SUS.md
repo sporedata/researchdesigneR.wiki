@@ -48,7 +48,7 @@ The Brazilian Unified Health System (Sistema Único de Saúde) or SUS collects a
 
 ## SporeData data dictionaries
 
-* [SUS data dictionary](https://docs.google.com/spreadsheets/d/1uIALbyvjvjLrFJTQv6p3GdQyAPcSRxGgzQUkm6KeGok/edit?usp=sharing)
+* [SUS data dictionary](https://bitbucket.org/SporeDataServices/sdblending/src/master/misc/metadata/coredatabase_dictionaries%2Bpdf/SUS_data_dictionary.csv)
 
 ## Data access
 
