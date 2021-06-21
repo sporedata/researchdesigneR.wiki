@@ -18,7 +18,7 @@ This claims dataset captures data from patients in Maryland and has unique patie
 
 ## Limitations
 
-* Dataset does not have information on medications or lab exams.
+* The dataset does not have information on medications or lab exams.
 * If patients go to a region outside of the CRISP area, patients will be lost to follow-up. This is of special concern in areas close to the DC area.
 
 
