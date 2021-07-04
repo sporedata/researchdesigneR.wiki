@@ -8,4 +8,4 @@ The dataset includes the following data: support for democracy, tolerance of for
 
 ## Related publications
 
-* [WVS Dataase](https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp)
+* [WVS Database](https://www.worldvaluessurvey.org/WVSDocumentationWV7.jsp)
