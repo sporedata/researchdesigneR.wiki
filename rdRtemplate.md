@@ -41,6 +41,8 @@
 
 ### Associated concepts
 
+<!-- add figures that can be used in patient-centered documents (multiple stakeholders) -->	
+
 ### Reporting guidelines
 
 
