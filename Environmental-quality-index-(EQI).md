@@ -9,3 +9,4 @@ Environmental quality index (EQI) presents data in five domains: air, water, lan
 ## Related publications
 
 * [Environmental quality index (EQI)](https://ofmpub.epa.gov/eims/eimscomm.getfile?p_download_id=542015)
+* [Environmental quality index (EQI)](https://www.epa.gov/healthresearch/environmental-quality-index-eqi#downloads)
