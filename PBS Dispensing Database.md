@@ -10,6 +10,10 @@ Medicines are PBS-listed according to one of three benefit categories:
 * Restricted benefits - Medicines available for the treatment of certain indications or patient groups. Prescribers are required to write private (unsubsidised) prescriptions if the medicine is prescribed outside the PBS-specified indication.
 * Authority required benefits - An authority prescription is required for certain restricted medicines and for cases where a higher dose or quantity of the medicine than the maximum approved on the PBS is required. Authority benefits fall into two categories: (a) Authority required prescriptions - require the prescriber to obtain written or telephone approval from DHS or Department of Veterans’ Affairs (DVA) before dispensing is permitted; and (b) Authority required (STREAMLINED) prescriptions - do not require prior approval from DHS or DVA, but a streamlined authority code on the prescription.
 
+## Limitations
+
+* Does not capture use of over-the-counter medicines, inpatient prescriptions in public hospitals  (covered by hospital budgets) or unsubsidized prescriptions dispensed privately in the community.
+
 ## Related publications
 
 * [Twenty‐five years of prescription opioid use in Australia: a whole‐of‐population analysis using pharmaceutical claims](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4917790/)
