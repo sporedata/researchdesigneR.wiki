@@ -63,3 +63,7 @@ The Japanese National Database of Health Insurance Claims and Specific Health Ch
 ## Data access
 
 * [SUS](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sih/cnv/nruf.def)
+
+
+1410 = 729
+x = 949
