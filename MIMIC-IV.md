@@ -11,7 +11,7 @@ The Medical Information Mart for Intensive Care (MIMIC)-IV database comprises co
 
 * Patient tracking information - patient demographics, a record for each hospitalization, and a record for each ward stay within a hospitalization.
 * Intravenous and fluid inputs, patient outputs, procedures, information documented as a date/time, and other charted information. 
-* Outpatient laboratory tests, laboratory measurements, microbiology cultures, provider orders, medication administration, medication prescription, hospital billing information, and service related information.
+* Outpatient laboratory tests, laboratory measurements, microbiology cultures, provider orders, medication administration, medication prescription, hospital billing information, and service-related information.
 
 ### Unique variables 
 
@@ -23,4 +23,4 @@ MIMIC-IV is an update to MIMIC-III, incorporates contemporary data, and improves
 
 ## Related publications
 
-* [MIMIC-IV - census and survey data from around the world integrated across time and space](https://physionet.org/content/mimiciv/1.0/)
+* [MIMIC-IV](https://physionet.org/content/mimiciv/1.0/)
