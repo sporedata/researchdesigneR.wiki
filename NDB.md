@@ -52,18 +52,8 @@ The Japanese National Database of Health Insurance Claims and Specific Health Ch
 
 ## Related publications
 
-* [Incidence of hospitalization and mortality due to stroke in young adults, residents of developed regions in Brazil, 2008-2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7668581/)
-* [Administrative Data Linkage in Brazil: Potentials for Health Technology Assessment](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6768004/)
-* [Characterization of Brazilian hospital admissions due to cardiovascular diseases: a longitudinal study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7325147/)
-
-## SporeData data dictionaries
-
-* [SUS data dictionary](https://bitbucket.org/SporeDataServices/sdblending/src/master/misc/metadata/coredatabase_dictionaries%2Bpdf/SUS_data_dictionary.csv)
+* [Enabling Patient Traceability Using Anonymized Personal Identifiers in Japanese Universal Health Insurance Claims Database](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6568060/)
 
 ## Data access
 
 * [SUS](http://tabnet.datasus.gov.br/cgi/deftohtm.exe?sih/cnv/nruf.def)
-
-
-1410 = 729
-x = 949
