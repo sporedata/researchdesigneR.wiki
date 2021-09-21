@@ -5,14 +5,14 @@ The Australian Pharmaceutical Benefits Scheme (PBS) Dispensing Database contains
 * [SUS databases](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6768004/table/T1/?report=objectonly)
 
 ## PBS benefit categories
-Medicines are PBS-listed according to one of three benefit categories:
+Medicines are PBS-listed per one of three benefit categories:
 * Unrestricted benefits - Medicines available for general use without limits on the subsidised indication for prescribing.
-* Restricted benefits - Medicines available for the treatment of certain indications or patient groups. Prescribers are required to write private (unsubsidised) prescriptions if the medicine is prescribed outside the PBS-specified indication.
-* Authority required benefits - An authority prescription is required for certain restricted medicines and for cases where a higher dose or quantity of the medicine than the maximum approved on the PBS is required. Authority benefits fall into two categories: (a) Authority required prescriptions - require the prescriber to obtain written or telephone approval from DHS or Department of Veterans’ Affairs (DVA) before dispensing is permitted; and (b) Authority required (STREAMLINED) prescriptions - do not require prior approval from DHS or DVA, but a streamlined authority code on the prescription.
+* Restricted benefits - Medicines available for the treatment of certain indications or patient groups. Prescribers are required to provide private (unsubsidised) prescriptions if the medicine is prescribed outside the PBS-specified indication.
+* Authority required benefits - Here, an authority prescription is indispensable for  cases where a higher dose or quantity of the medicine than the maximum approved on the PBS is required and for certain restricted medicines. Authority benefits can be categorized into: (a) Authority required prescriptions - require the prescriber requires written or telephone approval from DHS or DVA (Department of Veterans’ Affairs) before dispensing is permitted; and (b) Authority required (STREAMLINED) prescriptions - do not require prior approval from DHS or DVA, but a streamlined authority code on the prescription.
 
 ## Limitations
 
-* Does not capture use of over-the-counter medicines, inpatient prescriptions in public hospitals  (covered by hospital budgets) or unsubsidized prescriptions dispensed privately in the community.
+* Does not capture use of over-the-counter medicines, inpatient prescriptions in public hospitals (covered by hospital budgets) or unsubsidized prescriptions dispensed privately in the community.
 
 ## Related publications
 
@@ -21,6 +21,6 @@ Medicines are PBS-listed according to one of three benefit categories:
 
 ## Data access
 
-Publicly-available PBS data extracts can be freely accessed without a contract or ethical approval. Excerpts of the PBS data collection are available in a variety of formats and include Australian Statistics on Medicines, PBS Statistics online, PBS/RPBS under co-payment extract, and Section 85 extract (s85 dispensing records).
+Publicly-available PBS data extracts are freely accessible without need for a contract or ethical approval. Meanwhile, available excerpts of the PBS data collection come in a variety of formats and include Australian Statistics on Medicines, PBS Statistics online, PBS/RPBS under co-payment extract, and Section 85 extract (s85 dispensing records).
 
 * [PBS](http://www.pbs.gov.au/info/browse/statistics)
