@@ -20,7 +20,6 @@ State Vaccine Mandate through the Marshall Project, shows the number of adults l
 * [Polio](https://www.immunize.org/laws/polio.asp)
 
 
-
 ## Limitations
 
 
