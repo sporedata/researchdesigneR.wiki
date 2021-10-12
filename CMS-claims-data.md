@@ -48,7 +48,7 @@ More details are available [here](https://www.cms.gov/Research-Statistics-Data-a
 * The data are derived from billing data, allowing inconsistent documentation for comorbidity and severity;
 * Researchers using the Home Health Agency data need to be aware of changes over time in how CMS codes HHA services;
 * If the stay is long, there may be more than one claim per stay, resulting in more than a single MEDPAR record. This occurs most frequently for stays in SNFs as these often span several months;
-SNFs records often have no discharge date as persons remain in institutions beyond the period of Medicare coverage.
+* SNFs records often have no discharge date as persons remain in institutions beyond the period of Medicare coverage.
 
 ## Related publications
 
