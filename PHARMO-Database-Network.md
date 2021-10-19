@@ -1,6 +1,7 @@
 ## General description
 
-The PHARMO Database Network is a population-based system of electronic healthcare databases and merges anonymous data from separate primary and secondary healthcare settings in the Netherlands. It provides an unparalleled opportunity to gain insight into the complete patient journey and healthcare in the Netherlands.  
+The PHARMO Database Network is a population-based system of electronic healthcare databases and merges anonymous data from separate primary and secondary healthcare settings in the Netherlands. It provides an unparalleled opportunity to gain insight into the complete patient journey and healthcare in the Netherlands. 
+ 
 
 ## Variable categories 
 
@@ -13,9 +14,11 @@ The PHARMO Database Network is a population-based system of electronic healthcar
 * Laboratory test results;
 * Referrals to specialists and healthcare product/drug prescriptions.
 
+
 ## Related publications
 
 * [Existing Data Sources for Clinical Epidemiology: The PHARMO Database Network](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7196787/)
+
 
 ## Data access
 
