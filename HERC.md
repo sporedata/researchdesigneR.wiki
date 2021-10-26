@@ -1,34 +1,35 @@
 ## General description
 
-HERC Average Cost
-
+HERC Average Cost assists researchers in approximating the cost of all VA healthcare encounters (inpatient and outpatient care) by assessing cost-effectiveness and evaluating the efficiency of VA programs and providers.
 
 
 ## Variable categories 
 
-* Health-related quality of life
-
-
-## Linkage to other datasets
-
-SEER-MHOS is linked to Medicare Data through the collaborative effort of the National Cancer Institute (NCI), the SEER registries, and the Centers for Medicare and Medicaid Services (CMS).
-
-* Cancer Registry Data
-* Medicare Advantage Enrollment Data 
-* Part D Enrollment and Claims Data
+* Inpatient Medical/Surgical Care
+* Long-Term Care
+* Inpatient Non Medical/Surgical Care
+* Outpatient Pharmacy
+* Outpatient Visits
  
 
 ## Limitations
 
-* The SEER-MHOS data are obtained from a sample of beneficiaries in managed care; therefore, currently the data cannot be 
+* The HERC Average Cost data is limited in precision since all encounters sharing the same characteristics receive the same average cost estimate.
+* Also, three factors influence the accuracy of the average cost estimate:
+ - The accuracy of the aggregate cost data.
+ - The accuracy of the encounter level utilization data.
+ - The accuracy of the relative value weights.
 
 
 ## Related publications
 
-* [Brief Description of the SEER-MHOS Database](https://healthcaredelivery.cancer.gov/seer-mhos/overview/)
-* [Association of functional status and treatment choice among older men with prostate cancer in the Medicare Advantage population.](https://pubmed.ncbi.nlm.nih.gov/27379732/)	
-* [Depressive symptoms in older long-term colorectal cancer survivors: a population-based analysis using the SEER-Medicare healthcare outcomes survey.](https://pubmed.ncbi.nlm.nih.gov/27108264/)
+* [Using average cost methods to estimate encounter-level costs for medical-surgical stays in the VA](https://pubmed.ncbi.nlm.nih.gov/15095543/)
+* [Average cost of VA rehabilitation, mental health, and long-term hospital stays](https://pubmed.ncbi.nlm.nih.gov/15095545/)	
+* [Estimating the costs of VA ambulatory care](https://pubmed.ncbi.nlm.nih.gov/15095546/)
 
 
-## SporeData data dictionaries
+## Data access
 
+Access on VINCI is managed  on the VA Intranet, through DART (Data Access Request Tracker).
+
+[HERC Average Cost data](https://www.herc.research.va.gov/include/page.asp?id=average-cost)
