@@ -2,13 +2,14 @@
 
 The Clinical Practice Research Datalink (CPRD) is a real-world research service supporting retrospective and prospective public health and clinical studies. CPRD collects anonymised patient data from a network of GP practices across the UK. Primary care data are linked to a range of other health related data to provide a longitudinal, representative UK population health dataset. The data encompass 60 million patients, including 16 million currently registered patients.
 
-* [CPRD](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4521131/)
 
 ## Related publications
 
+* [CPRD](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4521131/)
 * [Data Resource Profile: Clinical Practice Research Datalink (CPRD)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4521131/)
 * [How Clinical Practice Research Datalink data are used to support pharmacovigilance](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6545638/)
 * [Data resource profile: Clinical Practice Research Datalink (CPRD) Aurum](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6929522/)
+
 
 ## Data access
 

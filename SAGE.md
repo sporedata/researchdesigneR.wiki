@@ -2,6 +2,7 @@
 
 SAGE is a dataset of individuals aged 50 years and older, with a smaller sample of adults aged 18–49. Participants are from China, Ghana, India, Mexico, Russian Federation, and South Africa.
 
+
 ## Variable categories 
 
 * Sociodemographic and economic (sex, age, marital status, living arrangements, educational level, occupation, age at retirement);
@@ -25,6 +26,7 @@ This dataset harmonized the following databases: [CHARLS](https://github.com/spo
 ## Related publications
 
 * [Data Resource Profile: Cross-national andcross-study sociodemographic andhealth-related harmonized domains fromSAGE plus CHARLS, ELSA, HRS, LASI andSHARE (SAGE1Wave 2)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6380306/pdf/dyy227.pdf)
+
 
 ## SporeData-specific
 
