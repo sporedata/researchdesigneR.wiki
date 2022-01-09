@@ -18,6 +18,12 @@ The National Health and Aging Trends Study (NHATS) contains information on a nat
 
 ## Related publications
 
+* [Frailty and cardiovascular outcomes in the National Health and Aging Trends Study](https://pubmed.ncbi.nlm.nih.gov/34324648/)
+* [Utilization of driving and other transportation rehabilitation in the National Health and Aging Trends Study](https://pubmed.ncbi.nlm.nih.gov/32111571/)
+* [Estimated Prevalence of Elder Orphans Using National Health and Aging Trends Study](https://pubmed.ncbi.nlm.nih.gov/32559117/)
+* [Measuring Activity Limitations Within the National Health and Aging Trends Study (NHATS)](https://pubmed.ncbi.nlm.nih.gov/30889237/)
+* [Cohort Profile: The National Health and Aging Trends Study (NHATS)](https://pubmed.ncbi.nlm.nih.gov/31237935/)
+* [Valued activities among individuals with and without functional impairments: Findings from the National Health and Aging Trends study (NHATS)](https://pubmed.ncbi.nlm.nih.gov/32362702/)
 
 ## Data Access
 

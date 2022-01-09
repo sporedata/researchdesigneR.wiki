@@ -5,11 +5,6 @@ The Scientific Registry of Transplant Recipients (SRTR) provides accurate, clear
 
 ## Variable categories 
 
-* Drug
-* Pharmacy
-* Drug Information
-* Pharmacoinformatics
-
 
 ## Limitations
 
