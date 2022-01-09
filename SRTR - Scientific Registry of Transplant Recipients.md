@@ -18,3 +18,4 @@ The Scientific Registry of Transplant Recipients (SRTR) provides accurate, clear
 ## Data access
 
 * [The SRTR Database](https://www.srtr.org/about-the-data/the-srtr-database/)
+* [SRTR Data Dictionary](https://www.srtr.org/requesting-srtr-data/saf-data-dictionary/)
