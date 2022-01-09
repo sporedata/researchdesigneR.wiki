@@ -19,6 +19,7 @@ The All-Payer Claims Databases (APCDs) comprise data from multiple payer sources
 * [Releasing APCD Data: How States Balance Privacy and Utility](https://www.apcdcouncil.org/publication/releasing-apcd-data-how-states-balance-privacy-and-utility)
 * [The Value of All-Payer Claims Databases for Employers](https://www.ncmedicaljournal.com/content/ncm/75/3/211.full.pdf)
 * [Model All-Payer Claims Database Legislation](https://scholars.unh.edu/cgi/viewcontent.cgi?article=1140&context=law_facpub)
+* [CIVHC publications](http://www.civhc.org/get-data/publications/)
 
 
 ## Data access
