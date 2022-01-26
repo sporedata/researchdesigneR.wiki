@@ -2,10 +2,8 @@
 <!-- ### Potential applications to patient-centered research (use cases); @todo high impact publications -->
 
 
-
 ## 2. Input: what kind of data does the method require?
 <!-- @todo data requirements and examples of datasets that could be used with this method-->
-
 
 
 ## 3. Algorithm: how does the method work?
@@ -27,7 +25,6 @@
 
 ### Suggested companion methods
 
-
 ### Learning materials
 
 1. Books
@@ -44,7 +41,6 @@
 <!-- add figures that can be used in patient-centered documents (multiple stakeholders) -->	
 
 ### Reporting guidelines
-
 
 
 ## 5. SporeData-specific
