@@ -2,7 +2,6 @@
 
 The Australian Pharmaceutical Benefits Scheme (PBS) Dispensing Database contains information on prescription medicines that qualify for a benefit under the National Health Act 1953 and for which a claim has been processed. The database comprises information about PBS scripts and payments, patients, prescribers and dispensing pharmacies. 
 
-* [SUS databases](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6768004/table/T1/?report=objectonly)
 
 ## PBS benefit categories
 Medicines are PBS-listed per one of three benefit categories:
