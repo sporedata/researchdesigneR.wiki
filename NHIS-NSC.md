@@ -23,12 +23,12 @@ The NHIS-NSC database is a representative population-based cohort data establish
 * [Cohort Profile: The National Health Insurance Service-National Sample Cohort (NHIS-NSC), South Korea](https://pubmed.ncbi.nlm.nih.gov/26822938/)
 * [Conversion of National Health Insurance Service-National Sample Cohort (NHIS-NSC) Database into Observational Medical Outcomes Partnership-Common Data Model (OMOP-CDM)](https://pubmed.ncbi.nlm.nih.gov/29295138/)
 * [Patterns of change in cardiovascular risks of Korean male workers: a 10-year cohort analysis using the National Health Insurance Service-National Sample Cohort (NHIS-NSC) 2.0 database](https://pubmed.ncbi.nlm.nih.gov/33154050/)
-* [Conversion of National Health Insurance Service-National Sample Cohort (NHIS-NSC) Database into Observational Medical Outcomes Partnership-Common Data Model (OMOP-CDM)](https://pubmed.ncbi.nlm.nih.gov/29295138/)
-* [Conversion of National Health Insurance Service-National Sample Cohort (NHIS-NSC) Database into Observational Medical Outcomes Partnership-Common Data Model (OMOP-CDM)](https://pubmed.ncbi.nlm.nih.gov/29295138/)
-* [Conversion of National Health Insurance Service-National Sample Cohort (NHIS-NSC) Database into Observational Medical Outcomes Partnership-Common Data Model (OMOP-CDM)](https://pubmed.ncbi.nlm.nih.gov/29295138/)
-* [Conversion of National Health Insurance Service-National Sample Cohort (NHIS-NSC) Database into Observational Medical Outcomes Partnership-Common Data Model (OMOP-CDM)](https://pubmed.ncbi.nlm.nih.gov/29295138/)
-* [Conversion of National Health Insurance Service-National Sample Cohort (NHIS-NSC) Database into Observational Medical Outcomes Partnership-Common Data Model (OMOP-CDM)](https://pubmed.ncbi.nlm.nih.gov/29295138/)
-* [Conversion of National Health Insurance Service-National Sample Cohort (NHIS-NSC) Database into Observational Medical Outcomes Partnership-Common Data Model (OMOP-CDM)](https://pubmed.ncbi.nlm.nih.gov/29295138/)
+* [The Estimated Prevalence and Incidence of Endometriosis With the Korean National Health Insurance Service-National Sample Cohort (NHIS-NSC): A National Population-Based Study](https://pubmed.ncbi.nlm.nih.gov/32863371/)
+* [Evaluating the prevalence, awareness, and control of hypertension, diabetes, and dyslipidemia in Korea using the NHIS-NSC database: A cross-sectional analysis](https://pubmed.ncbi.nlm.nih.gov/30572503/)
+* [Changing patterns of adult asthma incidence: results from the National Health Insurance Service-National Sample Cohort (NHIS-NSC) database in Korea](https://pubmed.ncbi.nlm.nih.gov/30302007/)
+* [Descriptive Study on the Korean Status of Percutaneous Coronary Intervention Using National Health Insurance Service-National Sample Cohort (NHIS-NSC) Database: Focused on Temporal Trend](https://pubmed.ncbi.nlm.nih.gov/31456371/)
+* [Long-term Survival of 10,116 Korean Live Liver Donors](https://pubmed.ncbi.nlm.nih.gov/31850982/)
+* [Incidence of cancer after asthma development: 2 independent population-based cohort studies](https://pubmed.ncbi.nlm.nih.gov/32417133/)
 
 
 ## SporeData data dictionaries
