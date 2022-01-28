@@ -32,7 +32,9 @@ The German Pharmacoepidemiological Research Database - GePaRD is an administrati
 
 ## Data access
 
-Per German data protection regulations, the use of personal data is protected by the Federal Data Protection Act. To access the GePaRD, researchers must apply to the statutory health insurance providers for a project-specific permit.
+Per German data protection regulations, the use of personal data is protected by the Federal Data Protection Act. To access the GePaRD, researchers must apply to the statutory health insurance providers for a project-specific permit. More information on data application and terms and conditions can be accessed at the website (https://www.bips-institut.de/en/research/research-infrastructures/gepard.html).
+
+* [GePaRD description](https://www.bips-institut.de/fileadmin/bips/images/gepard/GePaRD_description_V1.9.pdf)
 
 
 ## SporeData data dictionaries

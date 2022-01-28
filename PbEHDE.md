@@ -21,3 +21,6 @@ The Population-Based Electronic Health Data Environment (PbEHDE) in Taiwan colle
 Because the Health Insurance Review & Assessment Service (HIRA) database represents the Korean national health insurance claims database, the Taiwanese government owns all of this data. Access to the data can be granted via the Department of Statistics, Ministry of Health and Welfare.
 
 Also, all relevant data are within the paper and its Supporting Information files [PbEHDE](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4439115/)
+
+
+## SporeData data dictionaries
