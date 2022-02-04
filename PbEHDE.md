@@ -6,8 +6,8 @@ The Population-Based Electronic Health Data Environment (PbEHDE) in Taiwan colle
 ## Limitations
 
 * Out-of-pocket payment for certain expensive medical devices and drugs whose utilization records are not captured in NHI; 
-* Lag time between the worldwide introduction of new drugsand devices, and their availability in Taiwan may be over a year;
-* Lack of an approved process to reviewmedical records of those who may have experienced a medical event of interet.
+* Lag time between the worldwide introduction of new drugs and devices and their availability in Taiwan may be over a year;
+* Lack of an approved process to review medical records of those who may have experienced a medical event of interest.
 
 
 ## Related publications
