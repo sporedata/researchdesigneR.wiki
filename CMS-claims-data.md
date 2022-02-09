@@ -1,7 +1,6 @@
 ## General description
 
-* CMS manages Medicare, the US health insurance program for older people, and those who qualify for Social Security Administration disability benefits. It can be linked to non-CMS data (US Census, cancer registries, Medicaid, the Social Security death index, and American Hospital Association data). 
-* The advantages of CMS data are that they are population-based, not subject to recall bias, and can be linked to [NCHS] population health surveys to expand both data sources' analytic potential. 
+The Centers for Medicare & Medicaid Services (CMS) offers health coverage to over 100 million people through Medicaid, Medicare, the Children's Health Insurance Program (CHIP), and the Health Insurance Marketplace. Medicare is the US health insurance program for older people and those who qualify for Social Security Administration disability benefits. CMS data are population-based and can be linked to [NCHS] population health surveys to expand both data sources' analytic potential.
 
 
 ## Use cases and companion methods
