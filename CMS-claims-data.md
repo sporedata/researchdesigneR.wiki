@@ -4,6 +4,11 @@
 * The advantages of CMS data are that they are population-based, not subject to recall bias, and can be linked to [NCHS] population health surveys to expand both data sources' analytic potential. 
 
 
+## Use cases and companion methods
+
+CMS claims data can be used to describe patterns of morbidity and mortality, and burden of disease, compare the effectiveness of pharmacologic therapies, evaluate the effects of provider practices on the delivery of care and patient outcomes, examine the cost of care, and explore the effects of important Medicare policy changes on physician practices and patient outcomes.
+
+
 ## Variable categories 
 
 * Carrier - Carrier claims are non-institutional claims, however, this does not mean that they are outpatient claims. 
@@ -38,6 +43,7 @@
 
 More details are available [here](https://www.cms.gov/Research-Statistics-Data-and-Systems/Files-for-Order/LimitedDataSets/StandardAnalyticalFiles).
 
+
 ## Limitations
 
 * CMS data are collected for the purpose of making healthcare payments, and not for research, there are limitations to the data that you should consider when analyzing;
@@ -50,9 +56,13 @@ More details are available [here](https://www.cms.gov/Research-Statistics-Data-a
 * If the stay is long, there may be more than one claim per stay, resulting in more than a single MEDPAR record. This occurs most frequently for stays in SNFs as these often span several months;
 * SNFs records often have no discharge date as persons remain in institutions beyond the period of Medicare coverage.
 
+
 ## Related publications
 
 * [Practical Guide to Surgical Data Sets: Medicare Claims Data](https://jamanetwork.com/journals/jamasurgery/article-abstract/2677720)
+* [Use of the Medicare database in epidemiologic and health services research: a valuable source of real-world evidence on the older and disabled populations in the US](https://www.dovepress.com/getfile.php?fileID=36410)
+* [Identifying Cancer-Directed Surgeries in Medicare Claims: A Validation Study Using SEER-Medicare Data](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6648680/)
+
 
 ## SporeData data dictionaries
 
