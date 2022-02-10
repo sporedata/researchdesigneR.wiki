@@ -9,7 +9,7 @@ CMS claims data can be used to:
 * Describe patterns of morbidity [[1]](#1) and mortality [[2]](#2)
 * Describe the burden of disease [[3]](#3), [[4]](#4)
 * Compare the effectiveness of pharmacologic therapies [[5]](#5), [[6]](#6), [[7]](#7), [[8]](#8) 
-^ Evaluate the effects of provider practices on the delivery of care and patient outcomes
+* Evaluate the effects of provider practices on the delivery of care and patient outcomes
 * Examine the cost of care [[9]](#9), [[10]](#10), [[11]](#11), [[12]](#12), [[13]](#13), and 
 * Explore the effects of important Medicare policy changes on physician practices and patient outcomes [[14]](#14), [[15]](#15), [[16]](#16), [[17]](#17), [[18]](#18), [[19]](#19), [[20]](#20), [[21]](#21), [[22]](#22).
 
