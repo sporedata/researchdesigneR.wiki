@@ -13,9 +13,6 @@ CMS claims data can be used to:
 * Examine the cost of care [[9]](#9), [[10]](#10), [[11]](#11), [[12]](#12), [[13]](#13), and 
 * Explore the effects of important Medicare policy changes on physician practices and patient outcomes [[14]](#14), [[15]](#15), [[16]](#16), [[17]](#17), [[18]](#18), [[19]](#19), [[20]](#20), [[21]](#21), [[22]](#22).
 
-compare the effectiveness of pharmacologic therapies,(6–9) examine the cost of care,(10–13) evaluate the effects of provider practices on the delivery of care,(14–17) and explore the effects of important policy changes on physician practices and patient outcomes. (18–23)
-
-
 
 ## Variable categories 
 
