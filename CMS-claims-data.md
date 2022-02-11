@@ -1,6 +1,18 @@
 ## General description
 
-The Centers for Medicare & Medicaid Services (CMS) offers health coverage to over 100 million people through Medicaid, Medicare, the Children's Health Insurance Program (CHIP), and the Health Insurance Marketplace. Medicare is the US health insurance program for older people and those who qualify for Social Security Administration disability benefits. CMS data are population-based and can be linked to [NCHS] population health surveys to expand both data sources' analytic potential.
+The Centers for Medicare & Medicaid Services (CMS) offers health coverage to over 100 million people through Medicaid, Medicare, the Children's Health Insurance Program (CHIP), and the Health Insurance Marketplace. Medicare is the US health insurance program for older people and those who qualify for Social Security Administration disability benefits. CMS data are population-based and can be linked to [NCHS] population health surveys to expand both data sources' analytic potential.   
+
+There are four types of Medicare (Plans):
+* Part A (Hospital Insurance) covers home health care, hospice, lab tests, inpatient hospital care, skilled nursing facility (SNF), and surgery.   
+* Part B (Medical Insurance), which covers medically-necessary services like physicians' services and tests (diagnostic tests, injections, and procedures), outpatient care, durable medical equipment (oxygen tanks and wheelchairs), home health services, some preventive and other medical services.   
+
+Most Medicare beneficiaries are enrolled in Part A and/or B coverage. Together, Parts A and B comprise Original Medicare, which is a fee-for-service health plan. 
+
+* Part C or Medicare Advantage Plan offered by Medicare-approved private companies. The Medicare Advantage Plans include Health Maintenance Organizations (HMOs), Medicare Medical Savings Account Plans, Preferred Provider Organizations (PPO), Private Fee-for-Service Plans, and Special Needs Plans. These "bundled" plans include Medicare Parts A, B, and usually D. As of 2016, approximately 31% of Medicare beneficiaries were enrolled in Part C.   
+
+Because Medicare Plam C serves people who need additional coverage, it typically presents lower out-of-pocket costs than Original Medicare. It may offer extra benefits like dental, hearing, and vision services, Medicare prescription drug coverage, Medicare Supplement Insurance (Medigap), and outpatient coverage (durable medical equipment - wheelchairs and home oxygen equipment, emergency ambulance transportation, emergency room care, and laboratory testing - blood tests and urinalysis).   
+
+* Part D (Prescription Drug Coverage). Also known as Medicare Rx, Part D assists Medicare beneficiaries in paying for outpatient prescription drugs purchased at retail cost, mail order, home infusion, and long-term care pharmacies. As of 2014, approximately 70% of Medicare beneficiaries were enrolled in the Part D plan.   
 
 
 ## Use cases and companion methods
@@ -62,7 +74,7 @@ More details are available [here](https://www.cms.gov/Research-Statistics-Data-a
 * SNFs records often have no discharge date as persons remain in institutions beyond the period of Medicare coverage.
 
 
-## Related publications
+## Related publications / Literature
 
 * [Practical Guide to Surgical Data Sets: Medicare Claims Data](https://jamanetwork.com/journals/jamasurgery/article-abstract/2677720)
 * [Use of the Medicare database in epidemiologic and health services research: a valuable source of real-world evidence on the older and disabled populations in the US](https://www.dovepress.com/getfile.php?fileID=36410)
