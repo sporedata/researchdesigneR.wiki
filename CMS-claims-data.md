@@ -3,27 +3,27 @@
 The Centers for Medicare & Medicaid Services (CMS) offers health coverage to over 100 million people through Medicaid, Medicare, the Children's Health Insurance Program (CHIP), and the Health Insurance Marketplace. Medicare is the US health insurance program for older people and those who qualify for Social Security Administration disability benefits. CMS data are population-based and can be linked to [NCHS] population health surveys to expand both data sources' analytic potential.   
 
 There are four types of Medicare (Plans):
-* Part A (Hospital Insurance) covers home health care, hospice, lab tests, inpatient hospital care, skilled nursing facility (SNF), and surgery.   
-* Part B (Medical Insurance), which covers medically-necessary services like physicians' services and tests (diagnostic tests, injections, and procedures), outpatient care, durable medical equipment (oxygen tanks and wheelchairs), home health services, some preventive and other medical services.   
+* Part A (Hospital Insurance) covers home health care, hospice, lab tests, inpatient hospital care, skilled nursing facility (SNF), and surgery [[1]](#1).   
+* Part B (Medical Insurance), which covers medically-necessary services like physicians' services and tests (diagnostic tests, injections, and procedures), outpatient care, durable medical equipment (oxygen tanks and wheelchairs), home health services, some preventive and other medical services [[1]](#1).   
 
 Most Medicare beneficiaries are enrolled in Part A and/or B coverage. Together, Parts A and B comprise Original Medicare, which is a fee-for-service health plan. 
 
-* Part C or Medicare Advantage Plan offered by Medicare-approved private companies. The Medicare Advantage Plans include Health Maintenance Organizations (HMOs), Medicare Medical Savings Account Plans, Preferred Provider Organizations (PPO), Private Fee-for-Service Plans, and Special Needs Plans. These "bundled" plans include Medicare Parts A, B, and usually D. As of 2016, approximately 31% of Medicare beneficiaries were enrolled in Part C.   
+* Part C or Medicare Advantage Plan offered by Medicare-approved private companies. The Medicare Advantage Plans include Health Maintenance Organizations (HMOs), Medicare Medical Savings Account Plans, Preferred Provider Organizations (PPO), Private Fee-for-Service Plans, and Special Needs Plans. These "bundled" plans include Medicare Parts A, B, and usually D. As of 2016, approximately 31% of Medicare beneficiaries were enrolled in Part C [[1]](#1).   
 
 Because Medicare Plam C serves people who need additional coverage, it typically presents lower out-of-pocket costs than Original Medicare. It may offer extra benefits like dental, hearing, and vision services, Medicare prescription drug coverage, Medicare Supplement Insurance (Medigap), and outpatient coverage (durable medical equipment - wheelchairs and home oxygen equipment, emergency ambulance transportation, emergency room care, and laboratory testing - blood tests and urinalysis).   
 
-* Part D (Prescription Drug Coverage). Also known as Medicare Rx, Part D assists Medicare beneficiaries in paying for outpatient prescription drugs purchased at retail cost, mail order, home infusion, and long-term care pharmacies. As of 2014, approximately 70% of Medicare beneficiaries were enrolled in the Part D plan.   
+* Part D (Prescription Drug Coverage). Also known as Medicare Rx, Part D assists Medicare beneficiaries in paying for outpatient prescription drugs purchased at retail cost, mail order, home infusion, and long-term care pharmacies. As of 2014, approximately 70% of Medicare beneficiaries were enrolled in the Part D plan [[1]](#1).   
 
 
 ## Use cases and companion methods
 
 CMS claims data can be used to:
-* Describe patterns of morbidity [[1]](#1) and mortality [[2]](#2)
-* Describe the burden of disease [[3]](#3), [[4]](#4)
-* Compare the effectiveness of pharmacologic therapies [[5]](#5), [[6]](#6), [[7]](#7), [[8]](#8) 
+* Describe patterns of morbidity [[2]](#2) and mortality [[3]](#3)
+* Describe the burden of disease [[4]](#4), [[5]](#5)
+* Compare the effectiveness of pharmacologic therapies [[6]](#6), [[7]](#7), [[8]](#8), [[9]](#9) 
 * Evaluate the effects of provider practices on the delivery of care and patient outcomes
-* Examine the cost of care [[9]](#9), [[10]](#10), [[11]](#11), [[12]](#12), [[13]](#13), and 
-* Explore the effects of important Medicare policy changes on physician practices and patient outcomes [[14]](#14), [[15]](#15), [[16]](#16), [[17]](#17), [[18]](#18), [[19]](#19), [[20]](#20), [[21]](#21), [[22]](#22).
+* Examine the cost of care [[10]](#10), [[11]](#11), [[12]](#12), [[13]](#13), [[14]](#14), and 
+* Explore the effects of important Medicare policy changes on physician practices and patient outcomes [[15]](#15), [[16]](#16), [[17]](#17), [[18]](#18), [[19]](#19), [[20]](#20), [[21]](#21), [[22]](#22), [[23]](#23).
 
 
 ## Variable categories 
@@ -88,46 +88,49 @@ More details are available [here](https://www.cms.gov/Research-Statistics-Data-a
 
 ## References
 
-<a id="1">[1]</a> Jencks SF, Williams MV, Coleman EA. [Rehospitalizations among patients in the Medicare fee-for-service program](https://pubmed.ncbi.nlm.nih.gov/19339721/). New England Journal of Medicine. 2009 Apr 2;360(14):1418-28.
+<a id="1">[1]</a> Mues KE, Liede A, Liu J, Wetmore JB, Zaha R, Bradbury BD, Collins AJ, Gilbertson DT [Use of the Medicare database in epidemiologic and health services research: a valuable source of real-world evidence on the older and disabled populations in the US](https://www.dovepress.com/getfile.php?fileID=36410). Clinical epidemiology. 2017;9:267.   
 
-<a id="2">[2]</a> Gornick ME, Eggers PW, Reilly TW, Mentnech RM, Fitterman LK, Kucken LE, Vladeck BC. [Effects of race and income on mortality and use of services among Medicare beneficiaries](https://pubmed.ncbi.nlm.nih.gov/8703185/). New England journal of medicine. 1996 Sep 12;335(11):791-9.
+<a id="2">[2]</a> Jencks SF, Williams MV, Coleman EA. [Rehospitalizations among patients in the Medicare fee-for-service program](https://pubmed.ncbi.nlm.nih.gov/19339721/). New England Journal of Medicine. 2009 Apr 2;360(14):1418-28.
 
-<a id="">[3]</a> Schermerhorn ML, Buck DB, O’Malley AJ, Curran T, McCallum JC, Darling J, Landon BE. [Long-term outcomes of abdominal aortic aneurysm in the Medicare population](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4532303/). New england journal of medicine. 2015 Jul 23;373(4):328-38.
+<a id="3">[3]</a> Gornick ME, Eggers PW, Reilly TW, Mentnech RM, Fitterman LK, Kucken LE, Vladeck BC. [Effects of race and income on mortality and use of services among Medicare beneficiaries](https://pubmed.ncbi.nlm.nih.gov/8703185/). New England journal of medicine. 1996 Sep 12;335(11):791-9.
 
-<a id="4">[4]</a> Wetmore JB, Peng Y, Jackson S, Matlon TJ, Collins AJ, Gilbertson DT. [Patient characteristics, disease burden, and medication use in stage 4-5 chronic kidney disease patients](https://pubmed.ncbi.nlm.nih.gov/26636331/). Clinical nephrology. 2016 Feb 1;85(2):101-11.
+<a id="4">[4]</a> Schermerhorn ML, Buck DB, O’Malley AJ, Curran T, McCallum JC, Darling J, Landon BE. [Long-term outcomes of abdominal aortic aneurysm in the Medicare population](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4532303/). New england journal of medicine. 2015 Jul 23;373(4):328-38.
 
-<a id="5">[5]</a> Schneeweiss S, Solomon DH, Wang PS, Rassen J, Brookhart MA. [Simultaneous assessment of short‐term gastrointestinal benefits and cardiovascular risks of selective cyclooxygenase 2 inhibitors and nonselective nonsteroidal antiinflammatory drugs: an instrumental variable analysis](https://pubmed.ncbi.nlm.nih.gov/17075817/). Arthritis & Rheumatism: Official Journal of the American College of Rheumatology. 2006 Nov;54(11):3390-8.
+<a id="5">[5]</a> Wetmore JB, Peng Y, Jackson S, Matlon TJ, Collins AJ, Gilbertson DT. [Patient characteristics, disease burden, and medication use in stage 4-5 chronic kidney disease patients](https://pubmed.ncbi.nlm.nih.gov/26636331/). Clinical nephrology. 2016 Feb 1;85(2):101-11.
 
-<a id="6">[6]</a> Wang PS, Schneeweiss S, Avorn J, Fischer MA, Mogun H, Solomon DH, Brookhart MA. [Risk of death in elderly users of conventional vs. atypical antipsychotic medications](https://pubmed.ncbi.nlm.nih.gov/16319382/). New England Journal of Medicine. 2005 Dec 1;353(22):2335-41.
+<a id="6">[6]</a> Schneeweiss S, Solomon DH, Wang PS, Rassen J, Brookhart MA. [Simultaneous assessment of short‐term gastrointestinal benefits and cardiovascular risks of selective cyclooxygenase 2 inhibitors and nonselective nonsteroidal antiinflammatory drugs: an instrumental variable analysis](https://pubmed.ncbi.nlm.nih.gov/17075817/). Arthritis & Rheumatism: Official Journal of the American College of Rheumatology. 2006 Nov;54(11):3390-8.
 
-<a id="7">[7]</a> Izurieta HS, Thadani N, Shay DK, Lu Y, Maurer A, Foppa IM, Franks R, Pratt D, Forshee RA, MaCurdy T, Worrall C. [Comparative effectiveness of high-dose versus standard-dose influenza vaccines in US residents aged 65 years and older from 2012 to 2013 using Medicare data: a retrospective cohort analysis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4834448/). The Lancet Infectious diseases. 2015 Mar 1;15(3):293-300.
+<a id="7">[7]</a> Wang PS, Schneeweiss S, Avorn J, Fischer MA, Mogun H, Solomon DH, Brookhart MA. [Risk of death in elderly users of conventional vs. atypical antipsychotic medications](https://pubmed.ncbi.nlm.nih.gov/16319382/). New England Journal of Medicine. 2005 Dec 1;353(22):2335-41.
 
-<a id="8">[8]</a> Yun H, Delzell E, Saag KG, Kilgore ML, Morrisey MA, Muntner P, Matthews R, Guo L, Wright N, Smith W, Colón-Emeric C. [Fractures and mortality in relation to different osteoporosis treatments](https://pubmed.ncbi.nlm.nih.gov/25068266/). Clinical and experimental rheumatology. 2015 May;33(3):302.
+<a id="8">[8]</a> Izurieta HS, Thadani N, Shay DK, Lu Y, Maurer A, Foppa IM, Franks R, Pratt D, Forshee RA, MaCurdy T, Worrall C. [Comparative effectiveness of high-dose versus standard-dose influenza vaccines in US residents aged 65 years and older from 2012 to 2013 using Medicare data: a retrospective cohort analysis](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4834448/). The Lancet Infectious diseases. 2015 Mar 1;15(3):293-300.
 
-<a id="9">[9]</a> Gilden DM, Kubisiak JM, Pohl GM, Ball DE, Gilden DE, John WJ, Wetmore S, Winfree KB. [Treatment patterns and costeffectiveness of first line treatment of advanced non-squamous non-small cell lung cancer in Medicare patients](https://pubmed.ncbi.nlm.nih.gov/27574722/). Journal of Medical Economics. 2017 Feb 1;20(2):151-61.
+<a id="9">[9]</a> Yun H, Delzell E, Saag KG, Kilgore ML, Morrisey MA, Muntner P, Matthews R, Guo L, Wright N, Smith W, Colón-Emeric C. [Fractures and mortality in relation to different osteoporosis treatments](https://pubmed.ncbi.nlm.nih.gov/25068266/). Clinical and experimental rheumatology. 2015 May;33(3):302.
 
-<a id="10">[10]</a> Gozalo P, Plotzke M, Mor V, Miller SC, Teno JM. [Changes in Medicare costs with the growth of hospice care in nursing homes](https://pubmed.ncbi.nlm.nih.gov/25946281/). New England Journal of Medicine. 2015 May 7;372(19):1823-31.
+<a id="10">[10]</a> Gilden DM, Kubisiak JM, Pohl GM, Ball DE, Gilden DE, John WJ, Wetmore S, Winfree KB. [Treatment patterns and costeffectiveness of first line treatment of advanced non-squamous non-small cell lung cancer in Medicare patients](https://pubmed.ncbi.nlm.nih.gov/27574722/). Journal of Medical Economics. 2017 Feb 1;20(2):151-61.
 
-<a id="11">[11]</a> Padegimas EM, Verma K, Zmistowski B, Rothman RH, Purtill JJ, Howley M. [Medicare reimbursement for total joint arthroplasty: the driving forces](https://pubmed.ncbi.nlm.nih.gov/27307361/). JBJS. 2016 Jun 15;98(12):1007-13.
+<a id="11">[11]</a> Gozalo P, Plotzke M, Mor V, Miller SC, Teno JM. [Changes in Medicare costs with the growth of hospice care in nursing homes](https://pubmed.ncbi.nlm.nih.gov/25946281/). New England Journal of Medicine. 2015 May 7;372(19):1823-31.
 
-<a id="12">[12]</a> Lairson DR, Parikh RC, Cormier JN, Chan W, Du XL. [Cost–Utility Analysis of Chemotherapy Regimens in Elderly Patients with Stage III Colon Cancer](https://pubmed.ncbi.nlm.nih.gov/24920195/). Pharmacoeconomics. 2014 Oct;32(10):1005-13.
+<a id="12">[12]</a> Padegimas EM, Verma K, Zmistowski B, Rothman RH, Purtill JJ, Howley M. [Medicare reimbursement for total joint arthroplasty: the driving forces](https://pubmed.ncbi.nlm.nih.gov/27307361/). JBJS. 2016 Jun 15;98(12):1007-13.
 
-<a id="13">[13]</a> Boero IJ, Gillespie EF, Hou J, Paravati AJ, Kim E, Einck JP, Yashar C, Mell LK, Murphy JD. [The impact of radiation oncologists on the early adoption of hypofractionated radiation therapy for early-stage breast cancer](https://pubmed.ncbi.nlm.nih.gov/28126306/). International Journal of Radiation Oncology, Biology, Physics. 2017 Mar 1;97(3):571-80.
+<a id="13">[13]</a> Lairson DR, Parikh RC, Cormier JN, Chan W, Du XL. [Cost–Utility Analysis of Chemotherapy Regimens in Elderly Patients with Stage III Colon Cancer](https://pubmed.ncbi.nlm.nih.gov/24920195/). Pharmacoeconomics. 2014 Oct;32(10):1005-13.
 
-<a id="14">[14]</a> O'Malley AS, Reschovsky JD, Saiontz-Martinez C. [Interspecialty communication supported by health information technology associated with lower hospitalization rates for ambulatory care–sensitive conditions](https://pubmed.ncbi.nlm.nih.gov/25957373/). The Journal of the American Board of Family Medicine. 2015 May 1;28(3):404-17.
+<a id="14">[14]</a> Boero IJ, Gillespie EF, Hou J, Paravati AJ, Kim E, Einck JP, Yashar C, Mell LK, Murphy JD. [The impact of radiation oncologists on the early adoption of hypofractionated radiation therapy for early-stage breast cancer](https://pubmed.ncbi.nlm.nih.gov/28126306/). International Journal of Radiation Oncology, Biology, Physics. 2017 Mar 1;97(3):571-80.
 
-<a id="15">[15]</a> Ko CW, Dominitz JA, Green P, Kreuter W, Baldwin LM. [Specialty differences in polyp detection, removal, and biopsy during colonoscopy](https://pubmed.ncbi.nlm.nih.gov/20569759/). The American journal of medicine. 2010 Jun 1;123(6):528-35.
+<a id="15">[15]</a> O'Malley AS, Reschovsky JD, Saiontz-Martinez C. [Interspecialty communication supported by health information technology associated with lower hospitalization rates for ambulatory care–sensitive conditions](https://pubmed.ncbi.nlm.nih.gov/25957373/). The Journal of the American Board of Family Medicine. 2015 May 1;28(3):404-17.
 
-<a id="16">[16]</a> Hirth RA, Turenne MN, Wheeler JR, Pan Q, Ma Y, Messana JM. [Provider Monitoring and Pay‐for‐Performance When Multiple Providers Affect Outcomes: An Application to Renal Dialysis](https://pubmed.ncbi.nlm.nih.gov/19555398/). Health Services Research. 2009 Oct;44(5p1):1585-602.
+<a id="16">[16]</a> Ko CW, Dominitz JA, Green P, Kreuter W, Baldwin LM. [Specialty differences in polyp detection, removal, and biopsy during colonoscopy](https://pubmed.ncbi.nlm.nih.gov/20569759/). The American journal of medicine. 2010 Jun 1;123(6):528-35.
 
-<a id="17">[17]</a> Arneson TJ, Li S, Gilbertson DT, Bridges KR, Acquavella JF, Collins AJ. [Impact of Centers for Medicare & Medicaid Services national coverage determination on erythropoiesis‐stimulating agent and transfusion use in chemotherapy‐treated cancer patients.](https://pubmed.ncbi.nlm.nih.gov/22450901/). Pharmacoepidemiology and drug safety. 2012 Aug;21(8):857-64.
+<a id="17">[17]</a> Hirth RA, Turenne MN, Wheeler JR, Pan Q, Ma Y, Messana JM. [Provider Monitoring and Pay‐for‐Performance When Multiple Providers Affect Outcomes: An Application to Renal Dialysis](https://pubmed.ncbi.nlm.nih.gov/19555398/). Health Services Research. 2009 Oct;44(5p1):1585-602.
 
-<a id="18">[18]</a> Zuckerman RB, Sheingold SH, Orav EJ, Ruhter J, Epstein AM. [Readmissions, Observation, and the Hospital Readmissions Reduction Program](https://pubmed.ncbi.nlm.nih.gov/26910198/). New England Journal of Medicine. 2016 Apr 21;374(16):1543-51.
+<a id="18">[18]</a> Arneson TJ, Li S, Gilbertson DT, Bridges KR, Acquavella JF, Collins AJ. [Impact of Centers for Medicare & Medicaid Services national coverage determination on erythropoiesis‐stimulating agent and transfusion use in chemotherapy‐treated cancer patients.](https://pubmed.ncbi.nlm.nih.gov/22450901/). Pharmacoepidemiology and drug safety. 2012 Aug;21(8):857-64.
 
-<a id="19">[19]</a> Barr CD, Diez DM, Wang Y, Dominici F, Samet JM. [Comprehensive smoking bans and acute myocardial infarction among Medicare enrollees in 387 US counties: 1999-2008](https://pubmed.ncbi.nlm.nih.gov/22986145/). American journal of epidemiology. 2012 Oct 1;176(7):642-8.
+<a id="19">[19]</a> Zuckerman RB, Sheingold SH, Orav EJ, Ruhter J, Epstein AM. [Readmissions, Observation, and the Hospital Readmissions Reduction Program](https://pubmed.ncbi.nlm.nih.gov/26910198/). New England Journal of Medicine. 2016 Apr 21;374(16):1543-51.
 
-<a id="20">[20]</a> Shahinian VB, Kuo YF, Gilbert SM. [Reimbursement policy and androgen-deprivation therapy for prostate cancer](https://pubmed.ncbi.nlm.nih.gov/21047226/). New England Journal of Medicine. 2010 Nov 4;363(19):1822-32.
+<a id="20">[20]</a> Barr CD, Diez DM, Wang Y, Dominici F, Samet JM. [Comprehensive smoking bans and acute myocardial infarction among Medicare enrollees in 387 US counties: 1999-2008](https://pubmed.ncbi.nlm.nih.gov/22986145/). American journal of epidemiology. 2012 Oct 1;176(7):642-8.
+
+<a id="21">[21]</a> Shahinian VB, Kuo YF, Gilbert SM. [Reimbursement policy and androgen-deprivation therapy for prostate cancer](https://pubmed.ncbi.nlm.nih.gov/21047226/). New England Journal of Medicine. 2010 Nov 4;363(19):1822-32.
  
-<a id="21">[21]</a> Chertow GM, Liu J, Monda KL, Gilbertson DT, Brookhart MA, Beaubrun AC, Winkelmayer WC, Pollock A, Herzog CA, Ashfaq A, Sturmer T. [Epoetin alfa and outcomes in dialysis amid regulatory and payment reform](https://pubmed.ncbi.nlm.nih.gov/26917691/). Journal of the American Society of Nephrology. 2016 Oct 1;27(10):3129-38.
+<a id="22">[22]</a> Chertow GM, Liu J, Monda KL, Gilbertson DT, Brookhart MA, Beaubrun AC, Winkelmayer WC, Pollock A, Herzog CA, Ashfaq A, Sturmer T. [Epoetin alfa and outcomes in dialysis amid regulatory and payment reform](https://pubmed.ncbi.nlm.nih.gov/26917691/). Journal of the American Society of Nephrology. 2016 Oct 1;27(10):3129-38.
 
-<a id="22">[22]</a> Wang C, Kane R, Levenson M, Kelman J, Wernecke M, Lee JY, Kozlowski S, Dekmezian C, Zhang Z, Thompson A, Smith K. [Association between changes in CMS reimbursement policy and drug labels for erythrocyte-stimulating agents with outcomes for older patients undergoing hemodialysis covered by fee-for-service Medicare](https://pubmed.ncbi.nlm.nih.gov/27775769/). JAMA internal medicine. 2016 Dec 1;176(12):1818-25.
+<a id="23">[23]</a> Wang C, Kane R, Levenson M, Kelman J, Wernecke M, Lee JY, Kozlowski S, Dekmezian C, Zhang Z, Thompson A, Smith K. [Association between changes in CMS reimbursement policy and drug labels for erythrocyte-stimulating agents with outcomes for older patients undergoing hemodialysis covered by fee-for-service Medicare](https://pubmed.ncbi.nlm.nih.gov/27775769/). JAMA internal medicine. 2016 Dec 1;176(12):1818-25.
+
