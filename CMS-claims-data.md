@@ -25,6 +25,14 @@ CMS claims data can be used to:
 * Examine the cost of care [[10]](#10), [[11]](#11), [[12]](#12), [[13]](#13), [[14]](#14), and 
 * Explore the effects of important Medicare policy changes on physician practices and patient outcomes [[15]](#15), [[16]](#16), [[17]](#17), [[18]](#18), [[19]](#19), [[20]](#20), [[21]](#21), [[22]](#22), [[23]](#23).
 
+<!-- 
+* Describe patterns of morbidity and mortality - Qualitative, Causation, and Association
+* Describe the burden of disease - Association and Spatial analysis
+* Compare the effectiveness of pharmacologic therapies - Health economics
+* Evaluate the effects of provider practices on the delivery of care and patient outcomes
+* Examine the cost of care - Health economics
+* Explore the effects of important Medicare policy changes on physician practices and patient outcomes - 
+-->
 
 ## Variable categories 
 
