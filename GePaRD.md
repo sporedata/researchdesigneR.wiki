@@ -1,6 +1,6 @@
 ## General description
 
-The German Pharmacoepidemiological Research Database - GePaRD is an administrative database based on German claims data from statutory health insurance providers. The GePaRD serves multiple roles like in the utilization of screening tests and for researching the utilization and safety of drugs and vaccines.
+The German Pharmacoepidemiological Research Database, GePaRD, is an administrative database based on German claims data from statutory health insurance providers. The GePaRD serves multiple roles like in the utilization of screening tests and for researching the utilization and safety of drugs and vaccines.
 
 
 ## Variable categories 

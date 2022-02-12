@@ -1,9 +1,9 @@
 ## General description
 
-Medical Abbreviation and Acronym database maps 104,000+ medical abbreviations and acronyms to 170,000+ different meanings.
+The Medical Abbreviation and Acronym database maps 104,000+ medical abbreviations and acronyms to 170,000+ different meanings.
+
 
 ## Variable categories 
-
 
 
 ## Related publications

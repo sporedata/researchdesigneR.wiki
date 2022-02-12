@@ -1,6 +1,6 @@
 ## General description
 
-Environmental quality index (EQI) presents data in five domains: air, water, land, built, and sociodemographic environments to provide a county-by-county snapshot of overall environmental quality across the entire U.S.
+The Environmental quality index (EQI) presents data in five domains: air, water, land, built, and sociodemographic environments to provide a county-by-county snapshot of overall environmental quality across the entire U.S.
 
 ## Variable categories 
 
