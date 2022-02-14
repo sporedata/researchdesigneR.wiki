@@ -17,10 +17,10 @@ Because Medicare Plam C serves people who need additional coverage, it typically
 
 ### Factors to consider when using Medicare data for research
 
-* Number and position of diagnosis code fields
+* Number and position of diagnosis code fields   
    High specificity is attained by restricting entry criteria based on ICD-9/10 diagnosis code(s) to the primary diagnosis field. As a result, when the diagnosis is present in, say, any of the first five positions on the claim, a research design might be altered by defining the condition of interest as being present [[1]](#1).
 
-* Completeness of inpatient claims at the end of each calendar year
+* Completeness of inpatient claims at the end of each calendar year   
    Approximately two percent (2%) of claims for inpatient services at the end of each calendar year are omitted from the standard analytic files (SAF) provided to researchers. This can be explained by the fact that CMS extracts inpatient claims based on the discharge date ("through date"), and a percentage of patients admitted into the hospital in one calendar year are only discharged the following year [[1]](#1).
 
 * The influence of CMS policy on data collection and coding
