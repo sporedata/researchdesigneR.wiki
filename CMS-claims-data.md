@@ -23,8 +23,8 @@ Because Medicare Plam C serves people who need additional coverage, it typically
 * Completeness of inpatient claims at the end of each calendar year   
    Approximately two percent (2%) of claims for inpatient services at the end of each calendar year are omitted from the standard analytic files (SAF) provided to researchers. This can be explained by the fact that CMS extracts inpatient claims based on the discharge date ("through date"), and a percentage of patients admitted into the hospital in one calendar year are only discharged the following year [[1]](#1).
 
-* The influence of CMS policy on data collection and coding
-
+* The influence of CMS policy on data collection and coding   
+   
 
 
 ## Use cases and companion methods

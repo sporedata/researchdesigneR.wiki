@@ -14,16 +14,20 @@
 #### Describing in words 
 <!-- use one metaphor per description, e.g, ruler for a CAT; main principle and assumptions-->  
 
+
 #### Describing in images 
 <!-- reuse the metaphor in an infographic (characters, objects, environment) or motion graphic (video, animated gif, etc) -->  
 
 #### Describing with code 
 <!-- Rmd with simulated data and toy model, commonly used packages --> 
 
+
 #### Breaking down equations 
 <!-- dissect equation or proof, use caracas package or coq -->  
 
+
 ### Suggested companion methods
+
 
 ### Learning materials
 
