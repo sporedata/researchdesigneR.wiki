@@ -30,20 +30,20 @@ Because Medicare Plam C serves people who need additional coverage, it typically
 ## Use cases and companion methods
 
 CMS claims data can be used to:
-* Describe patterns of morbidity [[2]](#2) and mortality [[3]](#3)
-* Describe the burden of disease [[4]](#4), [[5]](#5)
-* Compare the effectiveness of pharmacologic therapies [[6]](#6), [[7]](#7), [[8]](#8), [[9]](#9) 
-* Evaluate the effects of provider practices on the delivery of care and patient outcomes
-* Examine the cost of care [[10]](#10), [[11]](#11), [[12]](#12), [[13]](#13), [[14]](#14), and 
-* Explore the effects of important Medicare policy changes on physician practices and patient outcomes [[15]](#15), [[16]](#16), [[17]](#17), [[18]](#18), [[19]](#19), [[20]](#20), [[21]](#21), [[22]](#22), [[23]](#23).
+* Describe patterns of morbidity [[2]](#2) and mortality [[3]](#3) - [ Time to Event Models ](https://github.com/sporedata/researchdesigneR/wiki/01.Association05.Time-to-event)
+* Describe the burden of disease [[4]](#4), [[5]](#5)  - [Exploratory Analyses ](https://github.com/sporedata/researchdesigneR/wiki/01.Association01.Exploratory-analysis), [Time Series ](https://github.com/sporedata/researchdesigneR/wiki/%2318.Time-series), [Spatial Analyses](https://github.com/sporedata/researchdesigneR/wiki/%2317.Spatial-analysis)
+* Compare the effectiveness of pharmacologic therapies [[6]](#6), [[7]](#7), [[8]](#8), [[9]](#9)  - [Propensity Scores](https://github.com/sporedata/researchdesigneR/wiki/02.Causation05.Propensity-scores), [ Randomized Trial](https://github.com/sporedata/researchdesigneR/wiki/%2314.Randomization)
+* Evaluate the effects of provider practices on the delivery of care and patient outcomes  - [Mixed Models](https://github.com/sporedata/researchdesigneR/wiki/01.Association04.Models-with-grouped-outcomes)
+* Examine the cost of care [[10]](#10), [[11]](#11), [[12]](#12), [[13]](#13), [[14]](#14)  - [Cost-effectiveness](https://github.com/sporedata/researchdesigneR/wiki/07.Health-economics01.Cost-utility-analysis), and 
+* Explore the effects of important Medicare policy changes on physician practices and patient outcomes [[15]](#15), [[16]](#16), [[17]](#17), [[18]](#18), [[19]](#19), [[20]](#20), [[21]](#21), [[22]](#22), [[23]](#23) - [Implementation Science](https://github.com/sporedata/researchdesigneR/wiki/13.Qualitative02.Implementation-science).
 
 <!-- 
-* Describe patterns of morbidity and mortality - Qualitative, Causation, and Association
-* Describe the burden of disease - Association and Spatial analysis
-* Compare the effectiveness of pharmacologic therapies - Health economics
-* Evaluate the effects of provider practices on the delivery of care and patient outcomes
-* Examine the cost of care - Health economics
-* Explore the effects of important Medicare policy changes on physician practices and patient outcomes - 
+* Describe patterns of morbidity and mortality - https://github.com/sporedata/researchdesigneR/wiki/01.Association05.Time-to-event
+* Describe the burden of disease - https://github.com/sporedata/researchdesigneR/wiki/01.Association01.Exploratory-analysis, https://github.com/sporedata/researchdesigneR/wiki/%2318.Time-series, https://github.com/sporedata/researchdesigneR/wiki/%2317.Spatial-analysis
+* Compare the effectiveness of pharmacologic therapies - https://github.com/sporedata/researchdesigneR/wiki/02.Causation05.Propensity-scores, https://github.com/sporedata/researchdesigneR/wiki/%2314.Randomization (if you can collect data)
+* Evaluate the effects of provider practices on the delivery of care and patient outcomes - https://github.com/sporedata/researchdesigneR/wiki/01.Association04.Models-with-grouped-outcomes
+* Examine the cost of care - https://github.com/sporedata/researchdesigneR/wiki/07.Health-economics01.Cost-utility-analysis
+* Explore the effects of important Medicare policy changes on physician practices and patient outcomes - https://github.com/sporedata/researchdesigneR/wiki/13.Qualitative02.Implementation-science
 -->
 
 ## Variable categories 
