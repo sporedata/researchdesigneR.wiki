@@ -1,7 +1,7 @@
 ## General description
    
 
-### Factors to consider when using Medicare data for research
+### Factors to consider when using database (for research)
 
 
 ## Use cases and companion methods
