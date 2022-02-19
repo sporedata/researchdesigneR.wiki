@@ -3,7 +3,8 @@
 The Centers for Medicare & Medicaid Services (CMS) offers health coverage to over 100 million people through Medicaid, Medicare, the Children's Health Insurance Program (CHIP), and the Health Insurance Marketplace. Medicare is the US health insurance program for older people and those who qualify for Social Security Administration disability benefits. CMS data are population-based and can be linked to [NCHS] population health surveys to expand both data sources' analytic potential.   
 
 There are four types of Medicare (Plans):
-* Part A (Hospital Insurance) covers home health care, hospice, lab tests, inpatient hospital care, skilled nursing facility (SNF), and surgery [[1]](#1).   
+* Part A (Hospital Insurance) covers home health care, hospice, lab tests, inpatient hospital care, skilled nursing facility (SNF), and surgery [[1]](#1).  
+
 * Part B (Medical Insurance), which covers medically-necessary services like physicians' services and tests (diagnostic tests, injections, and procedures), outpatient care, durable medical equipment (oxygen tanks and wheelchairs), home health services, some preventive and other medical services [[1]](#1).   
 
 Most Medicare beneficiaries are enrolled in Part A and/or B coverage. Together, Parts A and B comprise Original Medicare, which is a fee-for-service health plan. 
@@ -18,13 +19,18 @@ Because Medicare Plam C serves people who need additional coverage, it typically
 ### Factors to consider when using Medicare data for research
 
 * Number and position of diagnosis code fields   
-   High specificity is attained by restricting entry criteria based on ICD-9/10 diagnosis code(s) to the primary diagnosis field. As a result, when the diagnosis is present in, say, any of the first five positions on the claim, a research design might be altered by defining the condition of interest as being present [[1]](#1).
+   - High specificity is attained by restricting entry criteria based on ICD-9/10 diagnosis code(s) to the primary diagnosis field. The diagnosis code in the primary position does not always represent why a patient was admitted. Rather, it may be a condition with a relatively high reimbursement rate. As a result, when the diagnosis is present in, say, any of the first five positions on the claim, a research design might be altered by defining the condition of interest as being present [[1]](#1).   
+   - Although the expansion of the number of ICD-9/10 diagnosis and procedure code fields on a claim from 9 and 6 to 25 did not noticeably affect the resulting data in the SAFs until 2011, it could result in an artificial increase in the estimates of disease burden, mainly if more sensitive definitions of disease are used [[1]](#1). 
 
 * Completeness of inpatient claims at the end of each calendar year   
-   Approximately two percent (2%) of claims for inpatient services at the end of each calendar year are omitted from the standard analytic files (SAF) provided to researchers. This can be explained by the fact that CMS extracts inpatient claims based on the discharge date ("through date"), and a percentage of patients admitted into the hospital in one calendar year are only discharged the following year [[1]](#1).
+   - Approximately two percent (2%) of claims for inpatient services at the end of each calendar year are omitted from the standard analytic files (SAF) provided to researchers. This can be explained by the fact that CMS extracts inpatient claims based on the discharge date, and a percentage of patients admitted into the hospital in one calendar year are only discharged the following year [[1]](#1). 
+   - This omission can be problematic when studying major clinical events resulting in lengthy hospitalizations, such as serious infections or stroke. Culminated, these claims, together with those that are reprocessed or processed late, can affect up to 20% of December hospital admissions, resulting in spuriously low event rates at the end of a calendar year [[1]](#1).
 
 * The influence of CMS policy on data collection and coding   
-   
+   - CMS reimbursement policies may affect how hospitals and health care providers code the provision of health care. As such, researchers working with Medicare data should stay abreast of CMS policy decisions and consider how these decisions may impact trends in disease and treatment utilization patterns in the data [[1]](#1).  
+   - The Diagnosis-Related Group (DRG) determines how much CMS reimburses the hospital for the inpatient stay. The DRG system helps manage the costs of hospitalizations and can also influence the coding of disease within hospitalizations - DRG is assigned based on the principal diagnosis and procedure codes. For example, acute myocardial infarction (AMI) may be selected as the principal diagnosis instead of another disease condition because the DRG for AMI has a substantially higher reimbursement payment. Patients classified per a specific DRG are expected to use the same amount of hospital resources despite the intensity of the actual service provided [[1]](#1).   
+   - As part of the Affordable Care Act (ACA), the Hospital Readmissions Reduction Program was implemented by CMS and aims at reducing costs associated with hospital readmissions within 30 days after discharge by penalizing hospitals with higher than expected 30-day readmission rates for many selected conditions [[1]](#1).  
+   - Despite the drop in hospital readmission rates since the program's implementation, there are concerns that the increased use of observation unit stays may still increase hospital readmission rates [[1]](#1).  
 
 
 ## Use cases and companion methods
