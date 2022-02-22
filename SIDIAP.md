@@ -1,13 +1,13 @@
 ## General description
-The SIDIAP databse was created in 2010 under the auspices of the Catalan Institute of Health (ICS) and the IDIAP Jordi Gol. Its main aims is to promote the development of research based on data from primary care electronic medical records and other complementary databases.
+In 2010, the Catalan Institute of Health (ICS) and the IDIAP Jordi Gol collaborated to build the SIDIAP database. Its major goal is to advance research using data from primary care electronic medical records and other related databases.
 
-SIDIAP was designed to provide a valid and reliable database of selected information from clinical records of patients registered in primary care centres for use in biomedical research. SIDIAP contains data of anonymized patients' healthcare records for nearly six million people (approximately 80% of the Catalan population) registered in 287 primary care practices throughout Catalonia since 2005.
+SIDIAP was created to offer a legitimate and trustworthy database of chosen data from primary care patient records for use in biomedical research. SIDIAP comprises anonymised patient health records for about six million persons (around 80% of the Catalan population) who have been registered in 287 primary care practices across Catalonia since 2005.
 
 ## Variable categories 
 
 
 ## Limitations
-The SIDIAP is a primary care database, certain cancer types are harder to be detected.
+Because the SIDIAP is a primary care database, some cancer forms are more difficult to identify.
 
 
 
