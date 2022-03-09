@@ -1,19 +1,26 @@
 ## General description
-IQVIA Medical Research Data (IMRD) are non-identified electronic patient health records collected from UK General Practitioner (GP) clinical systems. The IQVIA Medical Research Data currently incorporates data supplied from The Health Improvement Network (THIN), a Cegedim database, which is licensed by IQVIA and data supplied by practices using Egton Medical Information System (EMIS) Health and contributing to IQVIA’s Medical Research Extraction Scheme. The data are generated from the daily record keeping of GPs and other staff within the practice.
+IQVIA Medical Research Data (IMRD) are anonymized electronic patient health records gathered from UK GP clinical systems. Data from The Health Improvement Network (THIN), a Cegedim database licensed by IQVIA, and data from practices utilizing Egton Medical Information System (EMIS) Health are presently included in the IQVIA Medical Research Data and contributing to IQVIA's Medical Research Extraction Scheme. The information is gathered from GPs and other members of the practice's staff who keep daily records[[1]](#1).
 
 
 ## Variable categories 
 
-* It covers information on each medical contact, as well as on prescription medicines, medical devices and benefits for incapacity to work.
-
-*  diagnoses, symptoms, procedures, and other relevant health information are recorded using the Read Code clinical classification system, drug prescribing using Gemscript codes.
 
 ## Limitations
 
-*  The main limitation of the EHIF database is the validity of its data. Accuracy can only be guaranteed only upto a certain level. For example, documented indication(diagnosis codes) may occasionaly be incorrect.
-
-
 
 ## Related publications
+* [Can We Rely on Results From IQVIA Medical Research Data UK Converted to the Observational Medical Outcome Partnership Common Data Model?: A Validation Study Based on Prescribing Codeine in Children.](https://pubmed.ncbi.nlm.nih.gov/31956997/)
+* [Knee osteonecrosis incidence from two real-world data sources.](https://pubmed.ncbi.nlm.nih.gov/33959724/)
+* [Bipolar disorder prevalence and psychotropic medication utilisation in Hong Kong and the United Kingdom](https://pubmed.ncbi.nlm.nih.gov/34180569/)
+* [Time trends in contraceptive prescribing in UK primary care 2000-2018: a repeated cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/34782337/)
+* [Post-bariatric surgery nutritional follow-up in primary care: a population-based cohort study.](https://pubmed.ncbi.nlm.nih.gov/33824163/)
 
-* [National Death Index web site](https://www.cdc.gov/nchs/ndi/index.htm)
+
+## References
+
+<a id="1">[1]</a> Melissa MylandCaroline, O’LearyBassam Bafadhal, Mustafa Dungarwalla, Harshvinder Bhullar, Louise Pinder, James Philpott [IQVIA Medical Research Data (IMRD)](https://link.springer.com/chapter/10.1007/978-3-030-51455-6_4).   
+
+
+## Data Access
+
+* [IQVIA](https://www.iqvia.com/)
