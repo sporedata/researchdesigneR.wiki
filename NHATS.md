@@ -1,6 +1,6 @@
 ## General description
 
-The National Health and Aging Trends Study (NHATS) contains information on a nationally representative sample of Medicare beneficiaries aged 65 and older. In-person interviews collect detailed information on the disablement process and the consequences. Linkages to Medicare records are also available, and the sample is periodically refreshed, enabling researchers to study national-level disability trends as well as individual trajectories.
+The National Health and Aging Trends Study (NHATS) contains information on a nationally representative sample of Medicare beneficiaries aged 65 and older. In-person interviews collect detailed information on the disablement process and the consequences. Linkages to Medicare records are also available, and the sample is periodically refreshed, enabling researchers to study national-level disability trends as well as individual trajectories0 -- read [NHATS full description](https://github.com/sporedata/researchdesigneR/wiki/NHATS-full-description).
 
 ## Variable categories 
 
