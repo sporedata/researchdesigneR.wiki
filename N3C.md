@@ -51,14 +51,16 @@ The National COVID Cohort Collaborative (N3C) is a large national data repositor
 
 ### Institutions
 
-An Institutional Data Use Agreement (DUA) with the National Center for Advancing Translational Sciences (NCATS) is required to get institutional access to N3C data^[The DUA is available at <https://ncats.nih.gov/files/NCATS_N3C_Data_Use_Agreement.pdf>]. Of importance, DUAs need to be signed by Authorized Institutional Officials who have the authority to bind all users at their institution to the terms of the DUA. 
+An Institutional Data Use Agreement (DUA) with the National Center for Advancing Translational Sciences (NCATS) is required to get institutional access to N3C data <https://ncats.nih.gov/files/NCATS_N3C_Data_Use_Agreement.pdf>. Of importance, DUAs need to be signed by Authorized Institutional Officials who have the authority to bind all users at their institution to the terms of the DUA. 
 
 
 ### Researchers
 
-For researchers to request access to N3C data, their home institutions must have an Institutional Data Use Agreement (DUA) in place with the National Center for Advancing Translational Sciences (NCATS).^[The list of institutions with active DUAs is available at <https://covid.cd2h.org/duas>]. Once a DUA is in place, researchers must register with N3C^[Registration can be performed at: <https://labs.cd2h.org/registration/>]. Of importance, researchers must register using the same email address used for their DUA. Upon approval, researchers will receive an email with directions for signing into their N3C Data Enclave account.
+For researchers to request access to N3C data, their home institutions must have an Institutional Data Use Agreement (DUA) in place with the National Center for Advancing Translational Sciences (NCATS) [See <https://covid.cd2h.org/duas> for the list of institutions with active DUAs]. Once a DUA is in place, researchers must register with N3C at <https://labs.cd2h.org/registration/>. Of importance, researchers must register using the same email address used for their DUA. Upon approval, researchers will receive an email with directions for signing into their N3C Data Enclave account.
 
-To access N3C data, researchers will need to complete the required training, including a course titled “Information Security, Counterintelligence, Privacy Awareness, Records Management Refresher, Emergency Preparedness Refresher” before submitting a Data Use Request (DUR)^[The course can be accessed at: <https://irtsectraining.nih.gov/public.aspx>]. Also, researchers who request access to de-identified data or the Limited Data Set (LDS) must have completed their institution’s recommended training requirements on human subjects research. Upon completing the training requirements, researchers must fill out and submit a DUR through the N3C Data Enclave.
+To access N3C data, researchers will need to complete the required training, including a course titled “Information Security, Counterintelligence, Privacy Awareness, Records Management Refresher, Emergency Preparedness Refresher” before submitting a Data Use Request (DUR) [See <https://irtsectraining.nih.gov/public.aspx>]. Also, researchers who request access to de-identified data or the Limited Data Set (LDS) must have completed their institution’s recommended training requirements on human subjects research. Upon completing the training requirements, researchers must fill out and submit a DUR through the N3C Data Enclave.
+
+For more information, visit <https://ncats.nih.gov/n3c> or <https://covid.cd2h.org/>
 
 
 ## SporeData data dictionaries
