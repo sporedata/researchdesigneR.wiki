@@ -4,13 +4,13 @@ The Medical Expenditure Panel Survey (MEPS) is a national data source that provi
 
 MEPS comprises two major components: 
  - Household Component (MEPS-HC) - a nationally representative survey of the civilian non-institutionalized population based on questionnaires fielded to individual household members and their medical providers; and
- - Insurance Component (MEPS-IC) - collects data from a survey of employers on health insurance plan information (costs and types and of workplace health insurance). 
+ - Insurance Component (MEPS-IC) - collects data from a survey of employers on health insurance plan information (costs and types of workplace health insurance). 
 
 Two additional components are:
- - Medical Provider Component (MEPS-MPC) - designed to replace or supplement information received from MEPS-HC respondents by collecting data from medical care providers and facilities reported as providing care to persons interviewed in the Household Component. 
+ - Medical Provider Component (MEPS-MPC) is designed to replace or supplement information received from MEPS-HC respondents by collecting data from medical care providers and facilities reported as providing care to persons interviewed in the Household Component. 
  - Nursing Home Component (MEPS-NHC)
 
-### Factors to consider when using database (for research)
+### Factors to consider when using the database (for research)
 
 
 ## Use cases and companion methods
@@ -52,9 +52,9 @@ National Estimates From the Medical Expenditure Panel Survey](https://pubmed.ncb
 
 ## Data access
 
-Only MEPS' Household Component (MEPS-HC) is available for public use. Other supplemental programming examples using MEPS data files can be found at its repository on AHRQ's GitHub page: https://github.com/HHS-AHRQ/MEPS. For the other components,
+Only MEPS' Household Component (MEPS-HC) is available for public use. You can find other supplemental programming examples using MEPS data files at its repository on [AHRQ's GitHub page] (https://github.com/HHS-AHRQ/MEPS). For the other components,
   * MEPS-NHC data files are only available through the [AHRQ Data Center or at one of the Federal Statistical Research Data Centers] (https://www.meps.ahrq.gov/mepsweb/data_stats/onsite_datacenter.jsp)
-  * MEPS-IC data files are only available online (in tabular form only) and at the Federal Statistical Research Data Centers (for researchers with approved projects).
+  * MEPS-IC data files are available online (in tabular form only) and at the Federal Statistical Research Data Centers (for researchers with approved projects).
   * MEPS-MPC data files are only available at [AHRQ Data Center] (https://www.meps.ahrq.gov/mepsweb/data_stats/onsite_datacenter.jsp)
 
 For more information on the cost and use of health care and health insurance coverage in the United States, visit [MEPS website] (https://meps.ahrq.gov/mepsweb/).
