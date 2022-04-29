@@ -35,7 +35,6 @@
 * AHA can theoretically be linked to any dataset where the hospital name and city are mentioned, although that linkage might require the use of NLP and manual checking
 
 
-
 ## Limitations
 * HCUP 
    * Not all data elements are available from every State, and not in all the years. 
@@ -44,6 +43,7 @@
 * AHA
    * The linkage files are available for only a subset of HCUP Partners because not all of them release AHA identifiers. 
 
+
 ## Related publications
 
 * [Healthcare Cost and Utilization Project (HCUP)](https://www.hcup-us.ahrq.gov/)
@@ -51,5 +51,6 @@
 
 
 ## SporeData data dictionaries
+
 * [HCUP data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/HCUP/)
 * [AHA data dictionary](https://bitbucket.org/SporeDataServices/sddatadictionaries/src/master/AHA/)
