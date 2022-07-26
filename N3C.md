@@ -62,6 +62,17 @@ To access N3C data, researchers will need to complete the required training, inc
 
 For more information, visit <https://ncats.nih.gov/n3c> or <https://covid.cd2h.org/>
 
+### Logic Liaison templates
+
+ECMO_during_covid_hospitalization_indicator, integer: Value of 1 if patient had observation, procedure, device_exposure, or condition related to "Kostka - ECMO" between [first_COVID_hospitalization_start_date and first_COVID_hospitalization_end_date](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Funite.nih.gov%2Fworkspace%2Fmodule%2Fview%2Flatest%2Fri.workshop.main.module.452c6c44-36d0-49d5-b96f-b8bcefab9d67%3Fview%3Dfocus%26id%3Df98b477c-5729-490f-878e-9d318097ff04&data=05%7C01%7Cjeffrey.ammons%40hsc.wvu.edu%7C75921a36afbb47d0459008da6e7d0cbc%7Ca2d1f95f851044248ae15c596bdbd578%7C0%7C0%7C637943780625808445%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=kKKffbOcU6mYEm6LxDw8JdB6VASd9erJG%2FR%2BgUp4Y4c%3D&reserved=0)
+
+in the data dictionary section and where the start and end dates of hospitalization are based on the definition
+
+first COVID associated hospitalization: patient was hospitalized in the day prior to 16 days following the index event AND a COVID-19 diagnosis "N3C Covid Diagnosis" charted in the day prior to 16 days following the index event. This time frame is aligned with the windows used by the CDC.
+
+The hospitalization timeframe can be adjusted using the template parameters in the visits_of_interest node or modified more in-detail by altering the code of that node itself. If you wish to find ECMO regardless of the hospitalization timeframes while still only looking after the Covid index date, you could modify the LL_concept_set_fusion_SNOMED dataset to be “during, post” or just “post” in the 4th (pre_during_post) column instead of just “during”.
+
+The num_day_after_index is speaking to the number of days in which a hospitalization must start and the covid diagnosis must appear after the index event to qualify as a covid associated hospitalization only. The visits_of_interest node does not put a time limit for occurrence on any of the comorbidities as it is only looking at ED and hosp visits. Each flag for the comorbidity is created any time it is mentioned in the EHR and only split into occurrence before or post the covid index date.
 
 ## SporeData data dictionaries
 
