@@ -2,6 +2,8 @@
 
 The National COVID Cohort Collaborative (N3C) is a large national data repository designed to analyze patient-level data from multiple clinical centers to reveal patterns in COVID-19 patients. N3C aggregates electronic health record (EHR) data for all patients who tested for COVID-19 (positive, negative, and uncertain) from multiple health systems across the US, making it the largest COVID database in the United States and one of the largest in the world. As of October of 2021, N3C has data on over 2.6 million individuals, made available as an EHR-based limited data set of COVID-19 with information on patients and controls.
 
+* Video [Athena Search](https://www.youtube.com/watch?v=9Fw4ey4YBrU) 
+
 ### Logic Liaison templates
 
 ECMO_during_covid_hospitalization_indicator, integer: Value of 1 if patient had observation, procedure, device_exposure, or condition related to "Kostka - ECMO" between [first_COVID_hospitalization_start_date and first_COVID_hospitalization_end_date](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Funite.nih.gov%2Fworkspace%2Fmodule%2Fview%2Flatest%2Fri.workshop.main.module.452c6c44-36d0-49d5-b96f-b8bcefab9d67%3Fview%3Dfocus%26id%3Df98b477c-5729-490f-878e-9d318097ff04&data=05%7C01%7Cjeffrey.ammons%40hsc.wvu.edu%7C75921a36afbb47d0459008da6e7d0cbc%7Ca2d1f95f851044248ae15c596bdbd578%7C0%7C0%7C637943780625808445%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=kKKffbOcU6mYEm6LxDw8JdB6VASd9erJG%2FR%2BgUp4Y4c%3D&reserved=0)
