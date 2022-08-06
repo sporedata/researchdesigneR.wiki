@@ -21,6 +21,7 @@ The Corporate Data Warehouse (CDW) is a dataset of the Department of Veterans Af
 
 ## Related publications / Literature
 
+* [CDW Documentation (va.gov)](http://vaww.virec.research.va.gov/CDW/Documentation.htm)
 * [Corporate Data Warehouse (CDW)](https://www.hsrd.research.va.gov/for_researchers/vinci/cdw.cfm)
 * [Citations Database Search Results](https://www.hsrd.research.va.gov/research/citations/single_citation.cfm)
 * [Dimensions for Veterans Affairs](https://gcc01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fva.dimensions.ai%2Fdiscover%2Fpublication&data=04%7C01%7C%7Cc41a4e30c3444e0eb3a208d8ef90f29d%7Ce95f1b23abaf45ee821db7ab251ab3bf%7C0%7C0%7C637522753107334392%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C1000&sdata=qc6ZSHp1RwLV7tjbZdCctl%2BIfAObEuHh7PazQ0pDqH0%3D&reserved=0)
@@ -42,6 +43,9 @@ The Corporate Data Warehouse (CDW) is a dataset of the Department of Veterans Af
 * [Search (va.gov)](http://vharamp.vssc.med.va.gov/Pages/default.aspx) – ramp, reports/measures (operational mostly)
 * [National Artificial Intelligence Institute (NAII) (va.gov)](https://www.research.va.gov/naii/default.cfm)
 * [VHA - ARC (va.gov)](http://vaww.arc.med.va.gov/)
+* [How to Use the Library - VA Phenomics Library](https://vhacdwdwhweb100.vha.med.va.gov/phenotype/index.php/How_to_Use_the_Library)
+* [Centralized Interactive Phenomics Resource (CIPHER): Overview of the VA Phenomics Library](https://www.hsrd.research.va.gov/for_researchers/cyber_seminars/archives/video_archive.cfm?SessionID=4092&Seriesid=22)
+* [VINCI:Medications SOP, VINCI - VA Phenomics Library](https://vhacdwdwhweb100.vha.med.va.gov/phenotype/index.php/VINCI:Medications_SOP,_VINCI)
 
 ## Data access
 
