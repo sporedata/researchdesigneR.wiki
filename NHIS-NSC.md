@@ -31,6 +31,11 @@ NHIS-NSC data comes from numerous medical facilities and healthcare organization
 * [Descriptive Study on the Korean Status of Percutaneous Coronary Intervention Using National Health Insurance Service-National Sample Cohort (NHIS-NSC) Database: Focused on Temporal Trend](https://pubmed.ncbi.nlm.nih.gov/31456371/)
 * [Long-term Survival of 10,116 Korean Live Liver Donors](https://pubmed.ncbi.nlm.nih.gov/31850982/)
 * [Incidence of cancer after asthma development: 2 independent population-based cohort studies](https://pubmed.ncbi.nlm.nih.gov/32417133/)
+* [Sample Research DB](https://nhiss.nhis.or.kr/bd/ab/bdaba021eng.do)
+* [Effectiveness and safety of non-vitamin K direct oral anticoagulants in atrial fibrillation patients with bioprosthetic valve](https://pubmed.ncbi.nlm.nih.gov/35700183/)
+* [Impact of Propofol-based Total Intravenous Anesthesia Versus Inhalation Anesthesia on Long-term Survival after Cancer Surgery in a Nationwide Cohort](https://pubmed.ncbi.nlm.nih.gov/35837948/)
+* [Association between outdoor temperature and achilles tendon repair: A 14-years nationwide population-based cohort study](https://pubmed.ncbi.nlm.nih.gov/35302994/)
+* [Effects of changes in regular physical activity status on hip fracture: A nationwide population-based cohort study in Korea](https://pubmed.ncbi.nlm.nih.gov/33831083/)
 
 
 ## SporeData data dictionaries
