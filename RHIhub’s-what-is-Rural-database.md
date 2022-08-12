@@ -22,6 +22,7 @@ The Am I Rural? service can be used to help determine whether a specific locatio
 
 ## Data access
 
+[RHIhub](https://www.ruralhealthinfo.org/am-i-rural/help#classification)
 
 ## SporeData data dictionaries
 
