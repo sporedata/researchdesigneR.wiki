@@ -1,8 +1,10 @@
 ## General description
 
-The National COVID Cohort Collaborative (N3C) is a large national data repository designed to analyze patient-level data from multiple clinical centers to reveal patterns in COVID-19 patients. N3C aggregates electronic health record (EHR) data for all patients who tested for COVID-19 (positive, negative, and uncertain) from multiple health systems across the US, making it the largest COVID database in the United States and one of the largest in the world. As of October of 2021, N3C has data on over 2.6 million individuals, made available as an EHR-based limited data set of COVID-19 with information on patients and controls.
+The National COVID Cohort Collaborative (N3C) is a large national data repository designed to analyze patient-level data from multiple clinical centers to reveal patterns in COVID-19 patients. N3C aggregates electronic health record (EHR) data for all patients who tested for COVID-19 (positive, negative, and uncertain) from multiple health systems across the US, making it the largest COVID database in the United States and one of the largest in the world. As of August of 2022, N3C has data on over 12.5 million individuals, made available as an EHR-based limited data set of COVID-19 with information on patients and controls.
 
 N3C data comes from numerous medical facilities and healthcare organizations and thus presents a risk of lack of consistency in its collection. To mitigate this human error, the OMPO-CDM is used for data collection. The OMOP-CDM (Observational Medical Outcomes Partnership Common Data Model) is a data standard designed to standardize the content and structure of observational data. It enables efficient analyses through the standard capture (same way across all participating institutions) of information for reliable evidence. In essence, OMOP-CDM ensures consistency in data collection across multiple institutions.
+
+N3C can be used in simulating Bayesian adaptive trial planning, causal analyses, predictive models (with regular updates) - decision support, searching for sites based on estimated case volume, pharmacovigilance, and spatio-temporal analyses.
 
 * Video [Athena Search](https://www.youtube.com/watch?v=9Fw4ey4YBrU) 
 
