@@ -6,6 +6,8 @@ The AHRQ develops the knowledge, tools, and data necessary to improve health sys
 
 [AHRQ data tools](https://datatools.ahrq.gov/) focus on four datasets:
 
+Social context (e.g., age, race/ethnicity, veteran status), economic context (e.g., income, unemployment rate), education, physical infrastructure (e.g, housing, crime, transportation), and healthcare context (e.g., health insurance). The files can be linked to other data by geography (county and zip code).
+
 * The Medical Expenditure Panel Survey (MEPS) - assists researchers and the general public in investigating access to care, health insurance coverage, healthcare utilization and expenditures, and quality of care. Two categories exist:
    - MEPS-HC - collects information on the health state of Americans, health insurance coverage, and the accessibility, utilization, and cost of health care to generate nationally representative estimates of medical problems, health status, usage of medical care services, charges and payments, access to care, care experience, health insurance coverage, income, and employment.
    - MEPS-IC - collects information on health insurance coverage offered by the business sector and State and local governments to its employees. 
