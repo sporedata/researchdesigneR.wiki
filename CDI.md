@@ -21,7 +21,7 @@ The Chronic Disease Indicators (CDI) is a set of surveillance indicators designe
 
 ## Data access
 
-To access CDI data, visit (https://www.cdc.gov/cdi/index.html).
+To access CDI data, visit (https://eig.org/distressed-communities/).
 
 
 ## SporeData data dictionaries
