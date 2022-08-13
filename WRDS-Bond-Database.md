@@ -22,7 +22,7 @@ The WRDS Bond Database allows researchers to easily and effectively access clean
 
 ## Data access
 
-[RHIhub](https://www.ruralhealthinfo.org/am-i-rural/help#classification)
+[WRDS-Bond](https://wrds-www.wharton.upenn.edu/pages/about/data-vendors/)
 
 ## SporeData data dictionaries
 
