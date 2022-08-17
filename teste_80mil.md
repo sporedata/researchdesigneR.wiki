@@ -6,7 +6,7 @@ Test:
     <img src="logo/LOGO_02.png" alt="Logo" width="300" height="150"> 
   </a>
 
-<h3 align="center">One to Map meta-data</h3>
+<h3 align="center"; color="green">One to Map meta-data</h3>
 
   <p align="center">
     Healhcare analytics through research
@@ -17,6 +17,22 @@ Test:
   </p>
 </div>
 
+<br />
+<div align="center">
+  <a href="https://github.com/onetomapanalytics/Meta_Data">
+    <img src="logo/LOGO_02.png" alt="Logo" width="300" height="150"> 
+  </a>
+
+<h3 align="center"; color="green">One to Map meta-data</h3>
+
+  <p align="center">
+    Healhcare analytics through research
+    <br />
+    <a href="https://github.com/onetomapanalytics/Meta_Data"><strong>Explore the docs »</strong></a>
+    <br />
+    <br />
+  </p>
+</div>
 
 <span style="color: white; font-size: xx-small;">findability</span>
 <span style="color: #FFFFFF; font-size: 10px">findability</span>
