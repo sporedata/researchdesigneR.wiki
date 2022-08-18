@@ -22,7 +22,7 @@ Utilizing information from the US Census, the Social Vulnerability Index calcula
 
 * [A Social Vulnerability Index (SVI) from the CDC](https://svi.cdc.gov/Documents/Publications/CDC_ATSDR_SVI_Materials/SVI_Poster_07032014_FINAL.pdf)
 
+* [CDC/ATSDR Social Vulnerability Index](https://www.atsdr.cdc.gov/placeandhealth/svi/at-a-glance_svi.html)
+
 
 ## SporeData data dictionaries
-
-* [CDC/ATSDR Social Vulnerability Index](https://www.atsdr.cdc.gov/placeandhealth/svi/at-a-glance_svi.html)
