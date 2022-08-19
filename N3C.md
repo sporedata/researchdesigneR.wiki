@@ -10,7 +10,7 @@
 
 
 * Video [Athena Search](https://www.youtube.com/watch?v=9Fw4ey4YBrU) 
-
+* [OHDSI for CDM](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:cdm:vocabulary) - Vocabulary table.
 
 ### Logic Liaison templates
 
