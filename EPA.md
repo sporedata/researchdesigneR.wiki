@@ -6,6 +6,11 @@ It contains the mass quantity data on dioxin and dioxin-like compounds reported 
 
 [EPA website](https://www.epa.gov/)
 
+The United States Environmental Protection Agency's Air Quality System (EPA-AQS) provides the foundation for credible decision-making to safeguard human health and ecosystems from environmental pollutants. It contains ambient air pollution data collected by EPA, state, local, and tribal air pollution control agencies from thousands of monitors.  AQS also contains meteorological data, descriptive information about each monitoring station (including its geographic location and its operator), and data quality assurance/quality control information.
+
+[EPA-AQS website](https://www.epa.gov/aqs)
+
+
 ### Factors to consider when using database (for research)
 
 
@@ -23,6 +28,7 @@ It contains the mass quantity data on dioxin and dioxin-like compounds reported 
 
 ## Related publications / Literature
 
+* [RAQSAPI)](https://cran.r-project.org/web/packages/RAQSAPI/vignettes/Intro.html)
 
 ## Data access
 
