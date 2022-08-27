@@ -42,6 +42,7 @@ CMS claims data can be used to:
 * Evaluate the effects of provider practices on the delivery of care and patient outcomes  - [Mixed Models](https://github.com/sporedata/researchdesigneR/wiki/01.Association04.Models-with-grouped-outcomes)
 * Examine the cost of care [[10]](#10), [[11]](#11), [[12]](#12), [[13]](#13), [[14]](#14)  - [Cost-effectiveness](https://github.com/sporedata/researchdesigneR/wiki/07.Health-economics01.Cost-utility-analysis), and 
 * Explore the effects of important Medicare policy changes on physician practices and patient outcomes [[15]](#15), [[16]](#16), [[17]](#17), [[18]](#18), [[19]](#19), [[20]](#20), [[21]](#21), [[22]](#22), [[23]](#23) - [Implementation Science](https://github.com/sporedata/researchdesigneR/wiki/13.Qualitative02.Implementation-science).
+* Can be linked to patient-level datasets using geographic information (zip codes, ZCTA, longitude/latitude.) and dates.
 
 <!-- 
 * Describe patterns of morbidity and mortality - https://github.com/sporedata/researchdesigneR/wiki/01.Association05.Time-to-event
