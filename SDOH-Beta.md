@@ -3,20 +3,20 @@
 The Social Determinants of Health Database (Beta Version) beta data files comprise data corresponding to five key domains of the social determinants of health (SDOH): education, economic context (e.g., income, unemployment rate), health care context (e.g., health insurance), physical infrastructure (e.g., housing, crime, transportation), and social context (e.g., age, race/ethnicity, veteran status).
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) --> 
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
@@ -24,8 +24,8 @@ The Social Determinants of Health Database (Beta Version) beta data files compri
 To access data, visit [Social Determinants of Health Database (Beta Version)](https://www.ahrq.gov/sdoh/data-analytics/sdoh-data.html).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
