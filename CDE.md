@@ -25,7 +25,7 @@ The CDE pages show estimated national and state data, crime statistics reported 
 
 ## Data access
 
-To access CDE data, visit (https://crime-data-explorer.app.cloud.gov/#).
+To access data, visit [CDE](https://crime-data-explorer.app.cloud.gov/#).
 
 
 <!-- ## SporeData data dictionaries -->
