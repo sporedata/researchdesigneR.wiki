@@ -5,29 +5,29 @@ The Area Health Resources Files (AHRF) comprises data on economics, environment,
 [AHRF](https://data.hrsa.gov/topics/health-workforce/ahrf)
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories  -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
 
-To access AHRF data, visit (https://data.hrsa.gov/data/download).
+To access data, visit [AHRF](https://data.hrsa.gov/data/download).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
