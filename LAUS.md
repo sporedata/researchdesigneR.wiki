@@ -21,7 +21,7 @@ The Local Area Unemployment Statistics (LAUS) Map displays data on unemployment 
 
 ## Data access
 
-To access LAUS data, visit (https://data.bls.gov/lausmap/showMap.jsp).
+To access data, visit [LAUS](https://data.bls.gov/lausmap/showMap.jsp).
 
 
 <!-- ## SporeData data dictionaries -->
