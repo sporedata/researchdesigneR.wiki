@@ -3,17 +3,17 @@
 The Social Vulnerability Index determines the social vulnerability of each census tract using Census data. It assesses social determinants of health (SDOH), scores each tract according to 15 socioeconomic variables, such as poverty, lack of automobile access, and overcrowding, and then divides them into four linked themes.  
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
 ## Related publications / Literature
@@ -33,8 +33,8 @@ The Social Vulnerability Index determines the social vulnerability of each censu
 
 To access SVI data, visit (https://www.atsdr.cdc.gov/placeandhealth/svi/data_documentation_download.html).
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
