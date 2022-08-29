@@ -7,29 +7,29 @@ CRE shows how vulnerable each community in the United States is to disasters, in
 [CRE](https://www.census.gov/programs-surveys/community-resilience-estimates.html)
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
 
-To access CRE data, visit (https://www.census.gov/programs-surveys/community-resilience-estimates/data.html).
+To access data, visit [CRE](https://www.census.gov/programs-surveys/community-resilience-estimates/data.html).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
