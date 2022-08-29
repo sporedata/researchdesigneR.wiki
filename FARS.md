@@ -3,29 +3,29 @@
 The Fatality Analysis Reporting System (FARS) is a national survey that collects information on fatal road collisions. It is one of many examples of datasets containing measures of social determinants of health (SDOH).
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
 
-To access FARS data, visit (https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars).
+To access data, visit [FARS](https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
