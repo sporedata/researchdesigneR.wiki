@@ -5,20 +5,20 @@ The American Association of Retired Persons (AARP)'s Livability Index assesses t
 Users can search the Index for livability rankings in seven categories for any neighborhood in the United States by entering an address, ZIP Code, city, or county. The Index offers a comprehensive approach to livability, taking into account the inhabitants' social determinants of health (SDOH), the quality of the built environment, their involvement, opportunity, and the natural environment.
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research)-->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods-->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
@@ -26,8 +26,8 @@ Users can search the Index for livability rankings in seven categories for any n
 To access AARP data, visit (https://livabilityindex.aarp.org/).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
