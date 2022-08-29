@@ -3,29 +3,29 @@
 The Location Affordability Index (LAI) estimates household housing and transportation costs at the neighborhood level, along with constituent data on the built environment and demographic characteristics. It is one of many examples of datasets containing measures of social determinants of health (SDOH).
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
 
-To access CDE data, visit (https://www.hudexchange.info/programs/location-affordability-index/).
+To access data, visit [CDE](https://www.hudexchange.info/programs/location-affordability-index/).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
