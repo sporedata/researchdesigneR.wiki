@@ -11,14 +11,14 @@ The United States Environmental Protection Agency's Air Quality System (EPA-AQS)
 [EPA-AQS website](https://www.epa.gov/aqs)
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
 ## Limitations
@@ -35,8 +35,8 @@ The United States Environmental Protection Agency's Air Quality System (EPA-AQS)
 To access EPA data, visit (https://www.epa.gov/toxics-release-inventory-tri-program/tri-dioxin-and-dioxin-compounds-and-teq-data-files-calendar?
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries-->
 
 
-## References
+<!-- ## References -->
 
