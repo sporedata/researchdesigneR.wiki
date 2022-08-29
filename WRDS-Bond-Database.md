@@ -1,22 +1,22 @@
 ## General description
 
-The WRDS Bond Database allows researchers to easily and effectively access cleaned datasets of corporate bond transactions, sourced from TRACE Standard and TRACE Enhanced datasets, along with a separate dataset for monthly price, return, coupon and yield information for all corporate bonds traded since July 2002. Includes a unique and essential mapping table that links all bond and equity issues for every firm and at each point time using information in TRACE and CRSP databases.
+The WRDS Bond Database allows researchers to easily and effectively access cleaned datasets of corporate bond transactions, sourced from TRACE Standard and TRACE Enhanced datasets, along with a separate dataset for monthly price, return, coupon, and yield information for all corporate bonds traded since July 2002. Includes a unique and essential mapping table that links all bond and equity issues for every firm at each point using the information in TRACE and CRSP databases.
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 
@@ -24,8 +24,8 @@ The WRDS Bond Database allows researchers to easily and effectively access clean
 
 [WRDS-Bond](https://wrds-www.wharton.upenn.edu/pages/about/data-vendors/)
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
