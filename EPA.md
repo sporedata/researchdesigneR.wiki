@@ -32,7 +32,7 @@ The United States Environmental Protection Agency's Air Quality System (EPA-AQS)
 
 ## Data access
 
-To access EPA data, visit (https://www.epa.gov/toxics-release-inventory-tri-program/tri-dioxin-and-dioxin-compounds-and-teq-data-files-calendar?
+To access EPA data, visit (https://www.epa.gov/toxics-release-inventory-tri-program/tri-dioxin-and-dioxin-compounds-and-teq-data-files-calendar)
 
 
 <!-- ## SporeData data dictionaries-->
