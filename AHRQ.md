@@ -25,10 +25,10 @@ Social context (e.g., age, race/ethnicity, veteran status), economic context (e.
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
 ## Related publications / Literature
@@ -49,8 +49,8 @@ Social context (e.g., age, race/ethnicity, veteran status), economic context (e.
 
 AHRQ data can  be accessed at (https://www.ahrq.gov/data/index.html)
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
