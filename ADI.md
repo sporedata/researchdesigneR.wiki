@@ -4,14 +4,14 @@ The Area Deprivation Index (ADI) ranks neighborhoods in a particular region acco
 
  The ADI provides national percentile rankings at the block group level from 1 to 100. The percentiles are constructed by ranking the ADI from low to high for the country. It is followed by grouping the block groups into bins corresponding to each 1% range of the ADI. Block groups with a ranking of 1 reflects least disadvantaged neighborhood conditions within the country while those with a ranking of 100 indicates the most disadvantaged.
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
 ## Limitations
@@ -40,8 +40,8 @@ The Area Deprivation Index (ADI) ranks neighborhoods in a particular region acco
 To access ADI data, visit (https://www.neighborhoodatlas.medicine.wisc.edu/).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries-->
 
 
-## References
+<!--## References-->
 
