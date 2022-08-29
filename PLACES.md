@@ -31,5 +31,5 @@ To access PLACES data, visit (https://chronicdata.cdc.gov/browse?category=500+Ci
 <!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
