@@ -22,7 +22,7 @@ The Social Security Administration keeps track of Social Security and Supplement
 
 ## Data access
 
-To access SSA data, visit (https://www.ssa.gov/policy/docs/statcomps/oasdi_zip/2020/fl.html).
+To access data, visit [SSA](https://www.ssa.gov/policy/docs/statcomps/oasdi_zip/2020/fl.html).
 
 
 <!-- ## SporeData data dictionaries -->
