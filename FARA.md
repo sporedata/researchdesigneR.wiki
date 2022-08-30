@@ -5,20 +5,20 @@ The Food Access Research Atlas creates food access indicators for low-income and
 FARA provides an overview of food access indices for low-income and other census tracts, information on food access for people living in census tracts, and several social determinants of health (SDOH). These can be used for community planning or research.
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods-->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
@@ -26,8 +26,8 @@ FARA provides an overview of food access indices for low-income and other census
 To access FARA data, visit (https://www.ers.usda.gov/data-products/food-access-research-atlas/).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries-->
 
 
-## References
+<!-- ## References -->
 

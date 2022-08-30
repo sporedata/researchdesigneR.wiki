@@ -7,20 +7,20 @@ PLACES provides small area estimates for chronic disease risk factors, health ou
 To access PLACES data, visit (https://www.cdc.gov/places/).
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
@@ -28,8 +28,8 @@ To access PLACES data, visit (https://www.cdc.gov/places/).
 To access PLACES data, visit (https://chronicdata.cdc.gov/browse?category=500+Cities+%26+Places).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 

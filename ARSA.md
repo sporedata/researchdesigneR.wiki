@@ -5,29 +5,29 @@ The Atlas of Rural and Small-Town America (ARSA) provides data by broad categori
 [Atlas of Rural and Small-Town America](https://www.ers.usda.gov/data-products/atlas-of-rural-and-small-town-america/)
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
 
-To access ARSA data, visit (https://www.ers.usda.gov/data-products/atlas-of-rural-and-small-town-america/download-the-data/).
+To access data, visit [ARSA](https://www.ers.usda.gov/data-products/atlas-of-rural-and-small-town-america/download-the-data/).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 

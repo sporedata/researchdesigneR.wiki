@@ -7,29 +7,29 @@ The CDE pages show estimated national and state data, crime statistics reported 
 [CDE](https://crime-data-explorer.app.cloud.gov/pages/home)
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
 
-To access CDE data, visit (https://crime-data-explorer.app.cloud.gov/#).
+To access data, visit [CDE](https://crime-data-explorer.app.cloud.gov/#).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 

@@ -8,15 +8,15 @@ The RAND Hospital Data tool aims to improve CMS HCRIS data so that a larger grou
 The RAND financial performance dataset can be linked to patient-level datasets using geographic information (zip codes, ZCTA, longitude/latitude.) and dates.
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Linkage to other datasets
+<!-- ## Linkage to other datasets -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
-## Related publications
+<!-- ## Related publications -->
 
 
 ## Website
@@ -24,5 +24,5 @@ The RAND financial performance dataset can be linked to patient-level datasets u
 * [RAND](https://www.rand.org/)
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 

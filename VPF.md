@@ -7,17 +7,17 @@ The VPF Tool provides maps and reports highlighting geographic locations with hi
 [Vulnerable Population Footprint (VPF)](https://www.communitycommons.org/collections/Maps-and-Data)
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research)-->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
 ## Related publications / Literature
@@ -26,11 +26,11 @@ The VPF Tool provides maps and reports highlighting geographic locations with hi
 * [Community health assessments: past, present, and future](https://books.google.com/books?hl=en&lr=&id=G4l2CgAAQBAJ&oi=fnd&pg=PA167&dq=%22Vulnerable+Populations+Footprint%22&ots=yRQnjjPd9M&sig=fmmkLyxhqQF66nJJvjjvjnf64sI)
 
 
-## Data access
+<!-- ## Data access -->
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 

@@ -5,14 +5,14 @@ The Corporate Data Warehouse (CDW) is a dataset of the Department of Veterans Af
 Construct: Housebound status, transportation needs, suicide risk, marital status, education, VA-specific codes for services to address a social need, income source, occupation, third-party insurance coverage, VA service connectedness (in percent), combat or agent orange or military sexual trauma exposures during the service, service-connected disability, and income source.
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research)-->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods-->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
 ## Limitations
@@ -49,11 +49,11 @@ Construct: Housebound status, transportation needs, suicide risk, marital status
 * [Centralized Interactive Phenomics Resource (CIPHER): Overview of the VA Phenomics Library](https://www.hsrd.research.va.gov/for_researchers/cyber_seminars/archives/video_archive.cfm?SessionID=4092&Seriesid=22)
 * [VINCI:Medications SOP, VINCI - VA Phenomics Library](https://vhacdwdwhweb100.vha.med.va.gov/phenotype/index.php/VINCI:Medications_SOP,_VINCI)
 
-## Data access
+<!-- ## Data access-->
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries-->
 
 
-## References
+<!--## References-->
 

@@ -4,17 +4,17 @@ The National Environmental Public Health Tracking Network (Tracking Network) com
 
 The Tracking Network has statistics and information on environments and risks, health effects, population health, and social determinants of health (SDOH).
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research)-->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
 ## Related publications / Literature
@@ -33,11 +33,11 @@ The Tracking Network has statistics and information on environments and risks, h
 
 ## Data access
 
-Downloadable datasets can be accessed at: (https://ephtracking.cdc.gov/download)
+Downloadable datasets can be accessed at [Tracking Network](https://ephtracking.cdc.gov/download)
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 

@@ -5,20 +5,20 @@ The American Community Survey (ACS) is a tool that helps local governments, comm
 ACS is the most comprehensive source of demographic and housing data for the United States.
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research)-->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
-## Related publications / Literature
+<!-- ## Related publications / Literature -->
 
 
 ## Data access
@@ -26,8 +26,8 @@ ACS is the most comprehensive source of demographic and housing data for the Uni
 To access ACS data, visit (https://www.census.gov/programs-surveys/acs).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 

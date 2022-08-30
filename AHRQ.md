@@ -18,17 +18,17 @@ Social context (e.g., age, race/ethnicity, veteran status), economic context (e.
 * The Consumer Assessment of Healthcare Providers and Systems (CAHPS®) program - collects Surveys of Patient Experience.
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
 ## Related publications / Literature
@@ -49,8 +49,8 @@ Social context (e.g., age, race/ethnicity, veteran status), economic context (e.
 
 AHRQ data can  be accessed at (https://www.ahrq.gov/data/index.html)
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 

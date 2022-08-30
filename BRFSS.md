@@ -7,17 +7,17 @@ Factors assessed by the BRFSS included health status, healthy days/health-relate
 [Behavioral Risk Factor Surveillance System: Overview](https://www.cdc.gov/brfss/annual_data/2019/pdf/overview-2019-508.pdf)
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research) -->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods -->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
 ## Related publications / Literature
@@ -40,9 +40,9 @@ Factors assessed by the BRFSS included health status, healthy days/health-relate
 * [Survey Data & Documentation](https://www.cdc.gov/brfss/data_documentation/index.htm)
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 
 

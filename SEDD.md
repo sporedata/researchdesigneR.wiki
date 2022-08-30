@@ -3,17 +3,17 @@
 The State Emergency Department Databases comprise a collection of longitudinal state-specific emergency department (ED) databases (in the HCUP family) and collect discharge information for all visits to the emergency department that do not result in admission. SEDD enables its users to get a glimpse of data on social determinants of health (SDOH). ED visits related to opioid use or drugs in general.
 
 
-### Factors to consider when using database (for research)
+<!-- ### Factors to consider when using database (for research)-->
 
 
-## Use cases and companion methods
+<!-- ## Use cases and companion methods-->
 <!-- Potential applications  -->
 
 
-## Variable categories 
+<!-- ## Variable categories -->
 
 
-## Limitations
+<!-- ## Limitations -->
 
 
 ## Related publications / Literature
@@ -35,8 +35,8 @@ The State Emergency Department Databases comprise a collection of longitudinal s
 To access SEDD data, visit (https://www.hcup-us.ahrq.gov/seddoverview.jsp).
 
 
-## SporeData data dictionaries
+<!-- ## SporeData data dictionaries -->
 
 
-## References
+<!-- ## References -->
 

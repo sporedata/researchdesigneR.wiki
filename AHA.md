@@ -3,8 +3,7 @@
 
 * Can be linked to patient-level datasets using geographic information (zip codes, ZCTA, longitude/latitude.) and dates.
 
-## Variable categories 
-
+<!-- ## Variable categories -->
 
 
 ## Linkage to other datasets
