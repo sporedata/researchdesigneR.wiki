@@ -26,7 +26,7 @@ As the sensors are unevenly distributed throughout the country, they should be c
 <!-- ## Related publications / Literature -->
 
 
-## Data access
+<!-- ## Data access -->
 
 <!-- @Ricardo, I couldn't find a website or anything. How did we get access to this database? -->
 
