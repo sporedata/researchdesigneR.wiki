@@ -16,7 +16,7 @@ Currently, IPUMS is available free, and it integrates microdata describing 1.4 b
 
 ## Linkage to other datasets
 
-* For the US census, linkages can be established for any dataset that might have a geolocation variable at the ZCT (ZIP Code Tabulation Areas) level or higher. 
+* For the US census, linkages can be established for any dataset that might have a geolocation variable at the ZCT (ZIP Code Tabulation Areas) level or higher. The US census is conducted every ten years to give an official count of the entire U.S. population.
 
 ## Limitations
 
