@@ -5,6 +5,9 @@ The Corporate Data Warehouse (CDW) is a dataset of the Department of Veterans Af
 Construct: Housebound status, transportation needs, suicide risk, marital status, education, VA-specific codes for services to address a social need, income source, occupation, third-party insurance coverage, VA service connectedness (in percent), combat or agent orange or military sexual trauma exposures during the service, service-connected disability, and income source.
 
 
+[NCHS Data Linkage Activities](https://www.cdc.gov/nchs/data-linkage/index.htm?utm_content=&utm_medium=email&utm_name=&utm_source=govdelivery&utm_term=) NCHS has developed a record linkage program designed to maximize the scientific value of the Center’s population-based surveys. Linked data files enable researchers to examine the factors that influence disability, chronic disease, health care utilization, morbidity, and mortality.
+
+
 <!-- ### Factors to consider when using database (for research)-->
 
 
