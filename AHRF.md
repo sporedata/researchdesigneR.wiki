@@ -1,4 +1,4 @@
-## General description
+## General Description
    
 The Area Health Resources Files (AHRF) comprises data on economics, environment, health care professions, health facilities, health professions training, hospital expenditures, hospital use, and population demographics. It is one of many examples of datasets containing measures of social determinants of health (SDOH).
 
