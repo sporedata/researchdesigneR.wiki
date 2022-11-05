@@ -50,6 +50,8 @@ Construct: Housebound status, transportation needs, suicide risk, marital status
 * [How to Use the Library - VA Phenomics Library](https://vhacdwdwhweb100.vha.med.va.gov/phenotype/index.php/How_to_Use_the_Library)
 * [Centralized Interactive Phenomics Resource (CIPHER): Overview of the VA Phenomics Library](https://www.hsrd.research.va.gov/for_researchers/cyber_seminars/archives/video_archive.cfm?SessionID=4092&Seriesid=22)
 * [VINCI:Medications SOP, VINCI - VA Phenomics Library](https://vhacdwdwhweb100.vha.med.va.gov/phenotype/index.php/VINCI:Medications_SOP,_VINCI)
+* [Social Security and the Death Master File](https://www.ssab.gov/wp-content/uploads/2019/06/2019-DMF-v10-2019-06-17-Accessible.pdf)
+* [Ascertaining Veterans’ Vital Status: VA Data Sources for Mortality Ascertainment and Cause of Death](https://www.hsrd.research.va.gov/for_researchers/cyber_seminars/archives/3544-notes.pdf)
 
 ## Data access
 
