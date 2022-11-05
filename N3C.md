@@ -68,6 +68,7 @@ The num_day_after_index is speaking to the number of days in which a hospitaliza
 * [Racial disparities in COVID-19 test positivity among people living with HIV in the United States](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935143/)
 * [Glycemic Control and Clinical Outcomes in U.S. Patients With COVID-19: Data From the National COVID Cohort Collaborative (N3C) Database](https://pubmed.ncbi.nlm.nih.gov/35202458/)
 * [Risk and Outcome of Breakthrough COVID-19 Infections in Vaccinated Patients With Cancer: Real-World Evidence From the National COVID Cohort Collaborative](https://pubmed.ncbi.nlm.nih.gov/35286152/)
+* [Facilitating phenotype transfer using a common data model](https://www.sciencedirect.com/science/article/pii/S1532046419301728?via%3Dihub)
 
 
 ## Data access
