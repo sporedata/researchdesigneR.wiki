@@ -25,6 +25,7 @@ The hospitalization timeframe can be adjusted using the template parameters in t
 The num_day_after_index is speaking to the number of days in which a hospitalization must start and the covid diagnosis must appear after the index event to qualify as a covid associated hospitalization only. The visits_of_interest node does not put a time limit for occurrence on any of the comorbidities as it is only looking at ED and hosp visits. Each flag for the comorbidity is created any time it is mentioned in the EHR and only split into occurrence before or post the covid index date.
 
 Considerations for Using Real-World Dates from LL Source Data:
+
 Dates are skewed by +/- 180 days when using de-identified L2 data. If using L2 data, be careful not to make any references in your reasoning to actual dates (such as "recent" occurrences, time series analysis, policy changes, the COVID-19 era, etc.). A few sites alter dates even in the limited dataset  L3 data. To locate sites that change dates in L3 data, you must consult the manifest table (stored with the OMOP tables), and then you must decide as a research team whether you need to remove those sites.
 
 ### Factors to consider when using database (for research)
