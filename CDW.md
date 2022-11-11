@@ -52,6 +52,7 @@ Construct: Housebound status, transportation needs, suicide risk, marital status
 * [VINCI:Medications SOP, VINCI - VA Phenomics Library](https://vhacdwdwhweb100.vha.med.va.gov/phenotype/index.php/VINCI:Medications_SOP,_VINCI)
 * [Social Security and the Death Master File](https://www.ssab.gov/wp-content/uploads/2019/06/2019-DMF-v10-2019-06-17-Accessible.pdf)
 * [Ascertaining Veterans’ Vital Status: VA Data Sources for Mortality Ascertainment and Cause of Death](https://www.hsrd.research.va.gov/for_researchers/cyber_seminars/archives/3544-notes.pdf)
+* [Medicare data in the OMOP Common Data Model](https://drive.google.com/file/d/1_zy7GgdhqIMKScFlsjR6P2CQRsOlm3hH/view?usp=sharing)
 
 ## Data access
 
