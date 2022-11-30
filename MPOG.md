@@ -27,6 +27,8 @@ MPOG uses health data to analyze the interplay between patient characteristics, 
 
 ## SporeData data dictionaries
 
+[MPOG Data Dictionary](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7467098/bin/NIHMS1620288-supplement-Appendix_2.pdf)
+
 
 ## References
 
