@@ -16,4 +16,4 @@ DZchatbot is a medical assistant chatbot with 2,150 general medicine-related que
 
 ## Data access
 
-[DZchatbot Dataset](https://www.kaggle.com/datasets/boulesnane/dzchatbot)
+[DZchatbot dataset](https://www.kaggle.com/datasets/boulesnane/dzchatbot)
