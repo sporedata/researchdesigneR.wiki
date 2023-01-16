@@ -18,4 +18,4 @@ The Medical Dataset for Abbreviation Disambiguation for Natural Language Underst
 ## Data access
 
 [MeDAL Dataset](https://www.kaggle.com/datasets/xhlulu/medal-emnlp)
-[MeDAL Dataset](https://github.com/McGill-NLP/medal)
+[MeDAL Dataset - GitHub](https://github.com/McGill-NLP/medal)

@@ -5,7 +5,7 @@
 
 * [03.ISNA-CoronaNews](https://github.com/sporedata/researchdesigneR/wiki/ISNA-CoronaNews)
 
-[04. MeDAL Dataset]
+* [04. MeDAL Dataset](https://github.com/sporedata/researchdesigneR/wiki/MeDAL)
 
 [[05. Resident Assessment Instrument/Minimum Data Set (RAI-MDS)]]
 
