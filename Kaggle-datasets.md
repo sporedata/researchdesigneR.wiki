@@ -7,13 +7,13 @@
 
 * [04. MeDAL Dataset](https://github.com/sporedata/researchdesigneR/wiki/MeDAL)
 
-[[05. Resident Assessment Instrument/Minimum Data Set (RAI-MDS)]]
+* [05. GENIA Bio-medical event dataset](https://github.com/sporedata/researchdesigneR/wiki/GENIA)
 
-[[06. The Healthcare Effectiveness Data and Information Set (HEDIS)]]
+* [06. CORD-19 (COVID-19 Open Research Dataset Challenge)]()
 
-[[07. Lung Cancer Screening Demonstration Project (LCSDP) Cohort]]
+* [07. Medical Transcriptions]()
 
-[[08. Veterans Health Administration (VHA) Surgery Program]]
+* [08. PubMed 200k RCT]()
 
 [[09. CART (Clinical Assessment Reporting and Tracking))]]
 
