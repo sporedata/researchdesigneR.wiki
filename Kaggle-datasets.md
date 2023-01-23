@@ -9,17 +9,17 @@
 
 * [05. GENIA Bio-medical event dataset](https://github.com/sporedata/researchdesigneR/wiki/GENIA)
 
-* [06. CORD-19 (COVID-19 Open Research Dataset Challenge)]()
+* [06. CORD-19 (COVID-19 Open Research Dataset Challenge)](https://github.com/sporedata/researchdesigneR/wiki/CORD-19)
 
-* [07. Medical Transcriptions]()
+* [07. Medical Transcriptions](https://github.com/sporedata/researchdesigneR/wiki/Medical_Transcriptions)
 
 * [08. PubMed 200k RCT]()
 
-[[09. CART (Clinical Assessment Reporting and Tracking))]]
+* [09. House MD Transcripts]()
 
-[[10. Defense Eligibility Enrollment Reporting System (DEERS)]]
+* [10. English_language_Sentences]()
 
-[[11. National Utilization Management Integration (NUMI)]]
+[11. COVID-19 Tweets India]()
 
 [[12. EHR (Electronic Health Record) (MHS)]]
 
@@ -40,7 +40,6 @@
 [[20. Standard Ambulatory Data Record (SADR)]]
 
 [[21. Theater Medical Data Store (TMDS)]]
-
 
 [[22. News Title Dataset CSV]]
 
@@ -67,4 +66,3 @@
 [[33. Mining CORD-19 corpus for biomedical associations Dataset]]
 
 [[34. Spanish Trans Law Twitter Dataset]]
-
