@@ -33,9 +33,9 @@
 
 * [17. Arabic News Articles Dataset]()
 
-* [18. Sentiment Analysis for Medical Drugs (SAMD)]()
+* [18. Sentiment Analysis for Medical Drugs (SAMD)](https://github.com/sporedata/researchdesigneR/wiki/SAMD)
 
-* [19. Disaster Response Messages]()
+* [19. Disaster Response Messages](https://github.com/sporedata/researchdesigneR/wiki/DRM)
 
 * [20. News Title Dataset CSV]()
 
