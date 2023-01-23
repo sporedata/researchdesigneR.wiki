@@ -15,11 +15,11 @@
 
 * [08. PubMed 200k RCT]()
 
-* [09. House MD Transcripts]()
+* [09. House MD Transcripts](https://github.com/sporedata/researchdesigneR/wiki/House_MD_Transcripts)
 
-* [10. English_language_Sentences]()
+* [10. English_language_Sentences](https://github.com/sporedata/researchdesigneR/wiki/English_Language_Sentences)
 
-[11. COVID-19 Tweets India]()
+[11. COVID-19 Tweets India](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets_India)
 
 [[12. EHR (Electronic Health Record) (MHS)]]
 
