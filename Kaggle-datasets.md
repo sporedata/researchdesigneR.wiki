@@ -13,7 +13,7 @@
 
 * [07. Medical Transcriptions](https://github.com/sporedata/researchdesigneR/wiki/Medical_Transcriptions)
 
-* [08. PubMed 200k RCT]()
+* [08. PubMed 200k RCT](https://github.com/sporedata/researchdesigneR/wiki/PubMed_200k_RCT)
 
 * [09. House MD Transcripts](https://github.com/sporedata/researchdesigneR/wiki/House_MD_Transcripts)
 
