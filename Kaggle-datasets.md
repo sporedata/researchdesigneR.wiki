@@ -19,29 +19,29 @@
 
 * [10. English_language_Sentences](https://github.com/sporedata/researchdesigneR/wiki/English_Language_Sentences)
 
-[11. COVID-19 Tweets India](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets_India)
+* [11. COVID-19 Tweets India](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets_India)
 
-[[12. EHR (Electronic Health Record) (MHS)]]
+* [12. SQuAD Translated To Persian]()
 
-[[13. Comprehensive Ambulatory/Professional Encounter Record (CAPER)]]
+* [13. COVID-19 Translations]()
 
-[[14. The Veterans Affairs Surgical Quality Improvement Program (VASQIP)]]
+* [14. COVID-19 Tweets]()
 
-[[15. Pharmacy Data Transaction Service (PDTS)]]
+* [15. BioBERT QA Model]()
 
-[[16. Standard Inpatient Data Record (SIDR)]]
+* [16. Spanish Trans Law Twitter Dataset]()
 
-[[17. Institutional purchased care data (TEDI)]]
+* [17. Arabic News Articles Dataset]()
 
-[[18. Non-institutional purchased care data (TEDNI)]]
+* [18. Sentiment Analysis for Medical Drugs (SAMD)]()
 
-[[19. Pharmacy Data Transaction Service (PDTS)]]
+* [19. Disaster Response Messages]()
 
-[[20. Standard Ambulatory Data Record (SADR)]]
+* [20. News Title Dataset CSV]()
 
-[[21. Theater Medical Data Store (TMDS)]]
+* [21. 2k clean medical articles (MedicalNewsToday)]()
 
-[[22. News Title Dataset CSV]]
+* [22. Bengali Medical Dataset]()
 
 [[23. BioBERT QA Model Dataset]]
 
