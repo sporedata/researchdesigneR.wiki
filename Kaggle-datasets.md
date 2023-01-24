@@ -29,9 +29,9 @@
 
 * [15. BioBERT QA Model]()
 
-* [16. Spanish Trans Law Twitter Dataset]()
+* [16. Trans Law or Spanish Trans Law Twitter Dataset]()
 
-* [17. Arabic News Articles Dataset]()
+* [17. SANAD]()
 
 * [18. Sentiment Analysis for Medical Drugs (SAMD)](https://github.com/sporedata/researchdesigneR/wiki/SAMD)
 
