@@ -23,15 +23,15 @@
 
 * [12. SQuAD Translated To Persian]()
 
-* [13. COVID-19 Translations]()
+* [13. COVID-19 Translations](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Translations)
 
-* [14. COVID-19 Tweets]()
+* [14. COVID-19 Tweets](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets)
 
 * [15. BioBERT QA Model]()
 
-* [16. Trans Law or Spanish Trans Law Twitter Dataset]()
+* [16. Trans Law or Spanish Trans Law Twitter Dataset](https://github.com/sporedata/researchdesigneR/wiki/Trans_Law)
 
-* [17. SANAD]()
+* [17. SANAD](https://github.com/sporedata/researchdesigneR/wiki/SANAD)
 
 * [18. Sentiment Analysis for Medical Drugs (SAMD)](https://github.com/sporedata/researchdesigneR/wiki/SAMD)
 
