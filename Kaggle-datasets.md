@@ -37,13 +37,13 @@
 
 * [19. Disaster Response Messages](https://github.com/sporedata/researchdesigneR/wiki/DRM)
 
-* [20. News Title Dataset CSV]()
+* [20. News Title Dataset CSV](https://github.com/sporedata/researchdesigneR/wiki/News_Title_Dataset_CSV)
 
-* [21. 2k clean medical articles (MedicalNewsToday)]()
+* [21. 2k clean medical articles (MedicalNewsToday)](https://github.com/sporedata/researchdesigneR/wiki/MedicalNewsToday)
 
 * [22. Bengali Medical Dataset]()
 
-[[23. BioBERT QA Model Dataset]]
+* [23. BioBERT QA Model Dataset](https://github.com/sporedata/researchdesigneR/wiki/BioBERT_QA_Model)
 
 [[24. Wikipedia Medical Question Answering Dataset]]
 
