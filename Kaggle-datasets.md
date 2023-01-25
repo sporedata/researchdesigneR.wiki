@@ -21,13 +21,13 @@
 
 * [11. COVID-19 Tweets India](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets_India)
 
-* [12. SQuAD Translated To Persian]()
+* [12. SQuAD Translated To Persian](https://github.com/sporedata/researchdesigneR/wiki/SQuAD_Translated_To_Persian)
 
 * [13. COVID-19 Translations](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Translations)
 
 * [14. COVID-19 Tweets](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets)
 
-* [15. BioBERT QA Model]()
+* [15. BioBERT QA Model](https://github.com/sporedata/researchdesigneR/wiki/BioBERT_QA_Model)
 
 * [16. Trans Law or Spanish Trans Law Twitter Dataset](https://github.com/sporedata/researchdesigneR/wiki/Trans_Law)
 
@@ -53,7 +53,7 @@
 
 [[27. COVID-19 Translations Dataset]]
 
-[[28. Disaster Response Messages Dataset]]
+* [28. NER_CRF_Medical_dataset](* Added NER_CRF_Medical_dataset to rdR -https://github.com/sporedata/researchdesigneR/wiki/NER_CRF_Medical)
 
 [[29. PubMed 200k RCT Dataset]]
 
