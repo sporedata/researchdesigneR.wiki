@@ -45,7 +45,7 @@
 
 * [23. NER_CRF_Medical_dataset](https://github.com/sporedata/researchdesigneR/wiki/NER_CRF_Medical)
 
-* [24. Bengali Medical Dataset]()
+* [24. Identifying Entities in HealthCare data](https://github.com/sporedata/researchdesigneR/wiki/ID_Entities_HealthCareData)
 
 * [25. 200000 Medical Research Paper Abstracts](https://github.com/sporedata/researchdesigneR/wiki/200ks_Med_ResPaper_Abstracts)
 
@@ -55,7 +55,7 @@
 
 * [28. Wikipedia Medical Question Answering]()
 
-* [29. Identifying Entities in HealthCare data](https://github.com/sporedata/researchdesigneR/wiki/ID_Entities_HealthCareData)
+* [29. Bengali Medical Dataset]()
 
 * [30. Mining CORD-19 corpus for biomedical associations]()
 
