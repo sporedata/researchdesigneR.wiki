@@ -47,7 +47,7 @@
 
 * [24. Bengali Medical Dataset]()
 
-* [25. 200000 Medical Research Paper Abstracts]()
+* [25. 200000 Medical Research Paper Abstracts](https://github.com/sporedata/researchdesigneR/wiki/200ks_Med_ResPaper_Abstracts)
 
 * [26. Hackathon Disease Extraction: Saving lives with AI]()
 
@@ -55,7 +55,7 @@
 
 * [28. Wikipedia Medical Question Answering]()
 
-* [29. Identifying Entities in HealthCare data]()
+* [29. Identifying Entities in HealthCare data](https://github.com/sporedata/researchdesigneR/wiki/ID_Entities_HealthCareData)
 
 * [30. Mining CORD-19 corpus for biomedical associations]()
 
