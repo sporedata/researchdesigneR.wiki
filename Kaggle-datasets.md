@@ -3,7 +3,7 @@
 
 * [02. SAVEE](https://github.com/sporedata/researchdesigneR/wiki/SAVEE)
 
-* [03.ISNA-CoronaNews](https://github.com/sporedata/researchdesigneR/wiki/ISNA-CoronaNews)
+* [03. ISNA-CoronaNews](https://github.com/sporedata/researchdesigneR/wiki/ISNA-CoronaNews)
 
 * [04. MeDAL Dataset](https://github.com/sporedata/researchdesigneR/wiki/MeDAL)
 
@@ -41,28 +41,28 @@
 
 * [21. 2k clean medical articles (MedicalNewsToday)](https://github.com/sporedata/researchdesigneR/wiki/MedicalNewsToday)
 
-* [22. Bengali Medical Dataset]()
+* [22. BioBERT QA Model Dataset](https://github.com/sporedata/researchdesigneR/wiki/BioBERT_QA_Model)
 
-* [23. BioBERT QA Model Dataset](https://github.com/sporedata/researchdesigneR/wiki/BioBERT_QA_Model)
+* [23. NER_CRF_Medical_dataset](https://github.com/sporedata/researchdesigneR/wiki/NER_CRF_Medical)
 
-[[24. Wikipedia Medical Question Answering Dataset]]
+* [24. Bengali Medical Dataset]()
 
-[[25. Spanish tweets suggesting depression Dataset]]
+* [25. 200000 Medical Research Paper Abstracts]()
 
-[[26. Covid-19 Graphs by fragments Dataset]]
+* [26. Hackathon Disease Extraction: Saving lives with AI]()
 
-[[27. COVID-19 Translations Dataset]]
+* [27. Domain-specific Reddit Data: Medical and Finance]()
 
-* [28. NER_CRF_Medical_dataset](* Added NER_CRF_Medical_dataset to rdR -https://github.com/sporedata/researchdesigneR/wiki/NER_CRF_Medical)
+* [28. Wikipedia Medical Question Answering]()
 
-[[29. PubMed 200k RCT Dataset]]
+* [29. Identifying Entities in HealthCare data]()
 
-[[30. Identifying Entities in HealthCare Dataset]]
+* [30. Mining CORD-19 corpus for biomedical associations]()
 
-[[31. SQuAD Translated To Persian Dataset]]
+* [31. Covid-19 Graphs by fragments]()
 
-[[32. English_language_Sentences Dataset]]
+* [32. Drugs, Side Effects and Medical Condition]()
 
-[[33. Mining CORD-19 corpus for biomedical associations Dataset]]
+* [33. Drugs Related to Medical Conditions]()
 
-[[34. Spanish Trans Law Twitter Dataset]]
+* [34. Spanish tweets suggesting depression]()
