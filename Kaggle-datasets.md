@@ -51,18 +51,18 @@
 
 * [26. Wikipedia Medical Question Answering](https://github.com/sporedata/researchdesigneR/wiki/WikiMed_Q-A)
 
-* [26. Hackathon Disease Extraction: Saving lives with AI]()
+* [27. Drugs, Side Effects and Medical Condition](https://github.com/sporedata/researchdesigneR/wiki/Drugs-SideEffects-MedConditions)
 
-* [27. Domain-specific Reddit Data: Medical and Finance]()
+* [28. Drugs Related to Medical Conditions](https://github.com/sporedata/researchdesigneR/wiki/Drugs-MedConditions)
 
-* [29. Bengali Medical Dataset]()
+* [29. Hackathon Disease Extraction: Saving lives with AI]()
 
-* [30. Mining CORD-19 corpus for biomedical associations]()
+* [30. Domain-specific Reddit Data: Medical and Finance]()
 
-* [31. Covid-19 Graphs by fragments]()
+* [31. Bengali Medical Dataset]()
 
-* [32. Drugs, Side Effects and Medical Condition]()
+* [32. Mining CORD-19 corpus for biomedical associations]()
 
-* [33. Drugs Related to Medical Conditions]()
+* [33. Covid-19 Graphs by fragments]()
 
 * [34. Spanish tweets suggesting depression]()
