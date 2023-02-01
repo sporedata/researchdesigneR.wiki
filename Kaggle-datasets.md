@@ -49,7 +49,7 @@
 
 * [25. 200000 Medical Research Paper Abstracts](https://github.com/sporedata/researchdesigneR/wiki/200ks_Med_ResPaper_Abstracts)
 
-* [26. Wikipedia Medical Question Answering]()
+* [26. Wikipedia Medical Question Answering](https://github.com/sporedata/researchdesigneR/wiki/WikiMed_Q-A)
 
 * [26. Hackathon Disease Extraction: Saving lives with AI]()
 
