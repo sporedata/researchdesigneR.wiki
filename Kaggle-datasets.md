@@ -4,21 +4,21 @@
 
  * [03. MeDAL Dataset](https://github.com/sporedata/researchdesigneR/wiki/MeDAL)
 
- * [04. PubMed 200k RCT](https://github.com/sporedata/researchdesigneR/wiki/PubMed_200k_RCT)
+ * [04. COVID-19 Tweets](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets)
 
- * [05. ISNA-CoronaNews](https://github.com/sporedata/researchdesigneR/wiki/ISNA-CoronaNews)
+ * [05. PubMed 200k RCT](https://github.com/sporedata/researchdesigneR/wiki/PubMed_200k_RCT)
 
- * [06. COVID-19 Tweets](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets)
+ * [06. ISNA-CoronaNews](https://github.com/sporedata/researchdesigneR/wiki/ISNA-CoronaNews)
 
  * [07. BioBERT QA Model](https://github.com/sporedata/researchdesigneR/wiki/BioBERT_QA_Model)
 
  * [08. House MD Transcripts](https://github.com/sporedata/researchdesigneR/wiki/House_MD_Transcripts)
 
- * [09. COVID-19 Translations](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Translations)
+ * [09. Medical Transcriptions](https://github.com/sporedata/researchdesigneR/wiki/Medical_Transcriptions)
 
- * [10. COVID-19 Tweets India](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets_India)
+ * [10. COVID-19 Translations](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Translations)
 
- * [11. Medical Transcriptions](https://github.com/sporedata/researchdesigneR/wiki/Medical_Transcriptions)
+ * [11. COVID-19 Tweets India](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Tweets_India)
 
  * [12. News Title Dataset CSV](https://github.com/sporedata/researchdesigneR/wiki/News_Title_Dataset_CSV)
 
@@ -42,8 +42,7 @@
 
  * [22. Wikipedia Medical Question Answering](https://github.com/sporedata/researchdesigneR/wiki/WikiMed_Q-A)
 
- * [23. Identifying Entities in HealthCare data](https://github.com/sporedata/researchdesigneR/wiki/
-ID_Entities_HealthCareData)
+ * [23. Identifying Entities in HealthCare data](https://github.com/sporedata/researchdesigneR/wiki/ID_Entities_HealthCareData)
 
  * [24. 200000 Medical Research Paper Abstracts](https://github.com/sporedata/researchdesigneR/wiki/200ks_Med_ResPaper_Abstracts)
 
@@ -55,11 +54,11 @@ ID_Entities_HealthCareData)
 
  * [28. Spanish Trans Law Twitter or Trans Law Dataset](https://github.com/sporedata/researchdesigneR/wiki/Trans_Law)
 
- * [29. Domain-specific Reddit Data: Medical and Finance]()
+ * [29. Hackathon Disease Extraction: Saving lives with AI]()
 
- * [30. Mining CORD-19 corpus for biomedical associations]()
+ * [30. Domain-specific Reddit Data: Medical and Finance]()
 
- * [31. Hackathon Disease Extraction: Saving lives with AI]()
+ * [31. Mining CORD-19 corpus for biomedical associations]()
 
  * [32. COVID-19 Open Research Dataset Challenge (CORD-19)](https://github.com/sporedata/researchdesigneR/wiki/CORD-19)
 
