@@ -30,7 +30,7 @@
 
 * [16. SQuAD Translated To Persian](https://github.com/sporedata/researchdesigneR/wiki/SQuAD_Translated_To_Persian)
 
-* [17. COVID-19 Graphs by fragments]()
+* [17. COVID-19 Graphs by fragments](https://github.com/sporedata/researchdesigneR/wiki/COVID-19_Graphs)
 
 * [18. Medical Entity Recognition_NER](https://github.com/sporedata/researchdesigneR/wiki/NER_CRF_Medical)
 
@@ -40,7 +40,7 @@
 
 * [21. Drugs Related to Medical Conditions](https://github.com/sporedata/researchdesigneR/wiki/Drugs-MedConditions)
 
-* [22. Spanish Tweets suggesting depression]()
+* [22. Spanish Tweets suggesting depression](https://github.com/sporedata/researchdesigneR/wiki/SpanishTweets_Depression)
 
 * [23. Wikipedia Medical Question Answering](https://github.com/sporedata/researchdesigneR/wiki/WikiMed_Q-A)
 
