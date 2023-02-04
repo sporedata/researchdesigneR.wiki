@@ -54,7 +54,7 @@
 
 * [28. Spanish Trans Law Twitter or Trans Law Dataset](https://github.com/sporedata/researchdesigneR/wiki/Trans_Law)
 
-* [29. Hackathon Disease Extraction: Saving lives with AI]()
+* [29. Hackathon Disease Extraction: Saving lives with AI](https://github.com/sporedata/researchdesigneR/wiki/HDE)
 
 * [30. Domain-specific Reddit Data: Medical and Finance](https://github.com/sporedata/researchdesigneR/wiki/RedditData)
 
