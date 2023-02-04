@@ -22,7 +22,7 @@
 
 * [12. News Title Dataset CSV](https://github.com/sporedata/researchdesigneR/wiki/News_Title_Dataset_CSV)
 
-* [13. Bengali Medical Dataset]()
+* [13. Bengali Medical Dataset](https://github.com/sporedata/researchdesigneR/wiki/Bengali_Medical_Dataset)
 
 * [14. Disaster Response Messages](https://github.com/sporedata/researchdesigneR/wiki/DRM)
 
