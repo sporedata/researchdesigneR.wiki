@@ -56,9 +56,9 @@
 
 * [29. Hackathon Disease Extraction: Saving lives with AI]()
 
-* [30. Domain-specific Reddit Data: Medical and Finance]()
+* [30. Domain-specific Reddit Data: Medical and Finance](https://github.com/sporedata/researchdesigneR/wiki/RedditData)
 
-* [31. Mining CORD-19 corpus for biomedical associations]()
+* [31. Mining CORD-19 corpus for biomedical associations](https://github.com/sporedata/researchdesigneR/wiki/CORD-19_corpus-Mining)
 
 * [32. COVID-19 Open Research Dataset Challenge (CORD-19)](https://github.com/sporedata/researchdesigneR/wiki/CORD-19)
 
