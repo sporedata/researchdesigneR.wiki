@@ -1,6 +1,10 @@
 ## General description
 
-The Bengali Medical dataset consists of about 200,000 abstracts of randomized controlled trials (RCTs), totaling 2.3 million sentences, each of which is labeled with its role in the abstract using specific classes - background, objective, method, result, or conclusion.
+The Bengali Medical dataset contains about 600 patient's primary statements in around eight thousand words. It is partitioned into two parts and manually annotated. 
+
+ - The first part is labeled with patient body fluids, body parts, blood, colors, adverbs, directions, effluents, times, values.
+ - The second part is labeled with specialists like cardiologist, dentist, gynecologist, medicine specialist, etc.
+
 
 <!--
 ## Variable categories 
