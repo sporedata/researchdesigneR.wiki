@@ -1,3 +1,7 @@
+## General description
+
+Comprises 34 NLP-related datasets.  - #Tabular and #FreeText
+
 * [01. SAVEE](https://github.com/sporedata/researchdesigneR/wiki/SAVEE)
 
 * [02. DZchatbot](https://github.com/sporedata/researchdesigneR/wiki/DZchatbot)
