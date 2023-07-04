@@ -1,6 +1,6 @@
 ## General description
 
-Comprises 34 NLP-related datasets.  - #Tabular and #FreeText
+Comprises 34 NLP-related datasets. - #Tabular and #FreeText
 
 * [01. SAVEE](https://github.com/sporedata/researchdesigneR/wiki/SAVEE)
 
