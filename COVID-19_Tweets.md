@@ -1,6 +1,6 @@
 ## General description
 
-The PubMed 200k RCT dataset costitutes Twitter-related variables associated with Coronavirus, like tweets and the accounts that tweeted them, the hashtags used, and the accounts' locations.
+The Covid_19 Tweets dataset costitutes Twitter-related variables associated with Coronavirus, like tweets and the accounts that tweeted them, the hashtags used, and the accounts' locations.
 
 <!--
 ## Variable categories 
