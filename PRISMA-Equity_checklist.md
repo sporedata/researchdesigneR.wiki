@@ -8,7 +8,7 @@ Mixed-methods systematic reviews, which incorporate both quantitative and qualit
 
 The characteristics of the PRISMA-Equity 2012 checklist (and PROGRESSplus framework) methodological guides are presented below:
 
-   ![](PRISMA.png) 
+![](PRISMA.png) 
 
 <!--
 ## Variable categories 

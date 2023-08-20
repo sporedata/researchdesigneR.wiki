@@ -6,7 +6,7 @@ The term PROGRESS refers to factors that are thought to affect health disparitie
 
 The characteristics of the PROGRESSplus framework methodological guide is presented below:
 
-   ![](PROGRESSplus-framework.png) 
+![](PROGRESSplus-framework.png) 
 
 
 ## Variable categories 
