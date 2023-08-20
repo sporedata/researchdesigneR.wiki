@@ -6,9 +6,10 @@ The PRISMA 2020 statement enables reviewers to transparently report what the aut
 
 Mixed-methods systematic reviews, which incorporate both quantitative and qualitative studies, should adhere to the PRISMA 2020 items, but reporting guidelines regarding the presentation and synthesis of qualitative data should also be examined [[2]](#2).
 
-The characteristics of the PRISMA-Equity 2012 checklist (and PROGRESSplus framework) methodological guides are presented below:
+The characteristics of the PRISMA-Equity 2012 checklist (and PROGRESSplus framework) methodological guides are presented below.
 
 ![](PRISMA.png) 
+
 
 <!--
 ## Variable categories 
