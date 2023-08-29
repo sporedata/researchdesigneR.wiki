@@ -1,7 +1,6 @@
 ## General description
 
 The MIMIC-III (Medical Information Mart for Intensive Care III) database is a freely-available relational database comprising comprehensive and de-identified clinical information on hospital stays for over 40,000 patients admitted to ICUs at a tertiary academic medical center (Beth Israel Deaconess Medical Center) in the US, between 2001 and 2012.
-It is a freely-available relational database
 
 
 ## Clinical areas of interest
