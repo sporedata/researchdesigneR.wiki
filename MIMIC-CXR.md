@@ -1,26 +1,15 @@
 ## General description
 
-The Medical Information Mart for Intensive Care (MIMIC)-IV database comprises comprehensive and de-identified clinical information on hospital stays for over 60,000 patients admitted to ICUs at a tertiary academic medical center in the US.
+The Medical Information Mart for Intensive Care (MIMIC) Chest X-ray (MIMIC-CXR) database is a large publicly-available database comprising a comprehensive and de-identified dataset of chest radiographs (in DICOM format) with free-text radiology reports. The MIMIC-CXR dataset contains approximately 377,110 images corresponding to 227,835 radiographic studies performed on over 60,000 patients presenting to the Beth Israel Deaconess Medical Center's (in Boston, MA) Emergency Department between 2011 - 2016. 
 
-## Clinical areas of interest
+The MIMIC-CXR dataset aims to support a wide body of research in medicine including decision support, image understanding, and natural language processing. As such, each imaging study may contain one or more images, usually a frontal view and a lateral view. Also, studies are made available with a semi-structured free-text radiology report describing the radiological findings of the images and written by a practicing radiologist contemporaneously during routine clinical care. 
 
-* Epidemiology
-* Predictive modeling (due to the effectiveness of modeling approaches on large datasets).
-
-## Variable categories 
-
-* Patient tracking information - patient demographics, a record for each hospitalization, and a record for each ward stay within a hospitalization.
-* Intravenous and fluid inputs, patient outputs, procedures, information documented as a date/time, and other charted information. 
-* Outpatient laboratory tests, laboratory measurements, microbiology cultures, provider orders, medication administration, medication prescription, hospital billing information, and service-related information.
-
-### Unique variables 
-
-#### Vital-sign circadian rhythms. See - [Vital-sign circadian rhythms in patients prior to discharge from an ICU: a retrospective observational analysis of routinely recorded physiological data](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7189546/)
 
 ## Linkage to other datasets
 
-MIMIC-IV is an update to MIMIC-III, incorporates contemporary data, and improves on and carries on the success of numerous aspects of MIMIC-III.
+The CXR module allows the analysis of patient chest x-rays to be linked with the clinical data from other MIMIC-IV modules.
+
 
 ## Related publications
 
-* [MIMIC-IV](https://physionet.org/content/mimiciv/1.0/)
+* [MIMIC-CXR](https://mimic.mit.edu/docs/iv/modules/cxr/)
