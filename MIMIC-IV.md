@@ -21,6 +21,7 @@ The Medical Information Mart for Intensive Care (MIMIC)-IV database comprises co
 
 MIMIC-IV is an update to MIMIC-III, incorporates contemporary data, and improves on and carries on the success of numerous aspects of MIMIC-III.
 
-## Related publications
+
+## Data access
 
 * [MIMIC-IV](https://physionet.org/content/mimiciv/1.0/)

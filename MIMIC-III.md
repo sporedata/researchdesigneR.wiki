@@ -21,6 +21,6 @@ The MIMIC-III (Medical Information Mart for Intensive Care III) database is a fr
 MIMIC-III database has been updated to MIMIC-IV which incorporates contemporary data, and improves and carries on the success of numerous aspects of MIMIC-III.
 
 
-## Related publications
+## Data access
 
 * [MIMIC-III](https://mimic.mit.edu/docs/iii/)

@@ -10,6 +10,6 @@ The MIMIC-CXR dataset aims to support a wide body of research in medicine includ
 The CXR module allows the analysis of patient chest x-rays to be linked with the clinical data from other MIMIC-IV modules.
 
 
-## Related publications
+## Data access
 
 * [MIMIC-CXR](https://mimic.mit.edu/docs/iv/modules/cxr/)
