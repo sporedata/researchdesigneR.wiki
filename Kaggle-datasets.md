@@ -1,6 +1,6 @@
 ## General description
 
-Comprises 34 NLP-related datasets. - #Tabular and #FreeText
+Comprises 42 NLP-related datasets. - #Tabular and #FreeText
 
 * [01. SAVEE](https://github.com/sporedata/researchdesigneR/wiki/SAVEE)
 
@@ -20,7 +20,7 @@ Comprises 34 NLP-related datasets. - #Tabular and #FreeText
 
 * [09. ISNA-CoronaNews](https://github.com/sporedata/researchdesigneR/wiki/ISNA-CoronaNews)
 
-* [10. Symptom2Disease)](https://github.com/sporedata/researchdesigneR/wiki/Symptom2Disease)
+* [10. Symptom2Disease](https://github.com/sporedata/researchdesigneR/wiki/Symptom2Disease)
 
 * [11. BioBERT QA Model](https://github.com/sporedata/researchdesigneR/wiki/BioBERT_QA_Model)
 
@@ -84,6 +84,4 @@ Comprises 34 NLP-related datasets. - #Tabular and #FreeText
 
 * [41. Drugs, Side Effects and Medical Condition](https://github.com/sporedata/researchdesigneR/wiki/Drugs-SideEffects-MedConditions)
 
-* [42. Early News Articles on HIV/AIDS 1987-1997 (Ru))](https://github.com/sporedata/researchdesigneR/wiki/Ru_EarlyNewsArticles-HIV/AIDS)
-
-* [43. Arabic News Articles Dataset (Single-Label Arabic News Articles Dataset - SANAD)](https://github.com/sporedata/researchdesigneR/wiki/SANAD)
+* [42. Arabic News Articles Dataset (Single-Label Arabic News Articles Dataset - SANAD)](https://github.com/sporedata/researchdesigneR/wiki/SANAD)

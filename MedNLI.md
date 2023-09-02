@@ -14,6 +14,8 @@ MedNLI is annotated by doctors, grounded in the medical history of patients, and
 
 ## Data access
 
+To download MedNLI, you first need to get access to MIMIC-III.
+
 * [MedNLI](https://jgc128.github.io/mednli/)
 
 * [MedNLI](https://github.com/jgc128/mednli)

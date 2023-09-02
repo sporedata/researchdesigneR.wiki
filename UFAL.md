@@ -1,6 +1,7 @@
 ## General description
 
-The MIMIC-III (Medical Information Mart for Intensive Care III) database is a freely-available relational database comprising comprehensive and de-identified clinical information on hospital stays for over 40,000 patients admitted to ICUs at a tertiary academic medical center (Beth Israel Deaconess Medical Center) in the US, between 2001 and 2012.
+UFAL Medical Corpus is a collection of parallel corpora. It contains parallel sentences including Czech, German, Spanish, French, Hungarian, Polish, Romanian and Swedish. Each language is paired with English.
+
 
 
 ## Clinical areas of interest
@@ -23,4 +24,4 @@ MIMIC-III database has been updated to MIMIC-IV which incorporates contemporary 
 
 ## Related publications
 
-* [UFAL](https://ufal.mff.cuni.cz/ufal_medical_corpus)
+* [UFAL](UFAL_Medical_Corpus1.0_for_WMT17.tar.gz)
