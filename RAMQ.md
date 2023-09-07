@@ -7,11 +7,12 @@ The RAMQ's Prescription Drug Insurance Plan database contains information on dis
 
 
 ## Limitations
-* high specificity but lower sensitivity for the administrative data
+* High specificity but lower sensitivity for the administrative data
 
 
 
 ## Related publications
+
 * [Validity of perinatal pharmacoepidemiologic studies using data from the RAMQ administrative database.](https://pubmed.ncbi.nlm.nih.gov/19553702/)
 * [Medication adherence and persistence in the treatment of Canadian ulcerative colitis patients: analyses with the RAMQ database.](https://pubmed.ncbi.nlm.nih.gov/23363459/)
 * [Choices, persistence and adherence to antihypertensive agents: evidence from RAMQ data.](https://pubmed.ncbi.nlm.nih.gov/18401466/)
