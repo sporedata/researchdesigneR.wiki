@@ -7,6 +7,6 @@ The SRA archive accepts data from all branches of life as well as environmental 
 
 ## Data access
 
-More information about SRA can be found accessed at https://www.ncbi.nlm.nih.gov/sra
+More information about SRA can be found at https://www.ncbi.nlm.nih.gov/sra
 
 To access SRA data, visit https://dbgap.ncbi.nlm.nih.gov/aa/wga.cgi?page=login
