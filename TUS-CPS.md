@@ -1,10 +1,8 @@
 ## General description
 
-Since 1992–1993, the NCI has sponsored the Tobacco Use Supplement to the Current Population Survey (TUS–CPS), a tobacco use survey conducted as part of the Current Population Survey by the U.S. Census Bureau roughly every three to four years. Data from the 2018-2019 TUS-CPS (July 2018, January 2019, and May 2019) are the latest to be made publically available.
+Since 1992–1993, the NCI has sponsored the Tobacco Use Supplement to the Current Population Survey (TUS–CPS), a tobacco use survey conducted as part of the Current Population Survey by the U.S. Census Bureau roughly every three to four years.
 
-TUS data sets can be used to analyze trends in tobacco control initiatives, including attitudes regarding smoke-free regulations, formal and informal home smoking bans, and medical, dental, or other professional help to quit smoking.
-
-Analysis can be done at the national or state level and, in some cases, for areas smaller than states due to the huge sample size for most survey items.
+TUS data sets can be used to analyze trends in tobacco control initiatives, including attitudes regarding smoke-free regulations, formal and informal home smoking bans, and medical, dental, or other professional help to quit smoking. Analysis can be done at the national or state level and, in some cases, for areas smaller than states due to the huge sample size for most survey items.
 
 
 ## Linkages
