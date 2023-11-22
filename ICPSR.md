@@ -9,10 +9,13 @@ Furthermore, ICPSR advances and expands social and behavioral research, making i
 
 <!-- 
 ## Variable categories
-
 ## Related publications
 -->
 
 ## Data access
 
-More information about ICPSR data can be found at https://www.icpsr.umich.edu/web/pages/ICPSR/index.html
+More information about ICPSR data can be found at: 
+ - [Find Data](https://www.icpsr.umich.edu/web/pages/ICPSR/index.html)
+ - [Data Access and Dissemination](https://www.icpsr.umich.edu/web/pages/datamanagement/lifecycle/access.html)
+ - [Data Management & Curation](https://www.icpsr.umich.edu/web/pages/datamanagement/index.html)
+
