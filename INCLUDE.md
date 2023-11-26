@@ -6,7 +6,7 @@ INCLUDE-DCC was launched in 2020 to overcome the challenge of studying the root 
 
 <!-- 
 ## Variable categories
- -->
+-->
 
 ## Related publications
 
