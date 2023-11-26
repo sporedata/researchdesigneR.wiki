@@ -12,57 +12,53 @@ The HDRP constitutes multiple other datasets, including:
 
 1. SEER-Linked Datasets
 
-* SEER-Medicaid Linked Data Resource
-Provides population-based data that gives information about Medicaid beneficiaries with cancer.
+* [SEER-MHOS](https://github.com/sporedata/researchdesigneR/wiki/SEER-MHOS)
 
-* [SEER-Medicare](https://github.com/sporedata/researchdesigneR/wiki/SEER-Medicare).
+* [SEER-CAHPS](https://github.com/sporedata/researchdesigneR/wiki/SEER-CAHPS)
 
-* SEER–Medicare Health Outcomes Survey (SEER-MHOS)
-Designed to improve understanding of the health-related quality of life of cancer patients and survivors enrolled in Medicare Advantage Organizations.
+* [SEER-Medicaid](https://github.com/sporedata/researchdesigneR/wiki/SEER-Medicaid)
 
-* SEER-Consumer Assessment of Healthcare Providers and Systems (SEER-CAHPS)
-Provides data on Medicare beneficiaries' experiences with their care at various stages of the cancer care continuum.
+* [SEER-Medicare](https://github.com/sporedata/researchdesigneR/wiki/SEER-Medicare)
 
 
 2. Survey Data 
 
-* [Medical Expenditure Panel Survey: Experiences with Cancer Survivorship Supplement (MEPS](https://github.com/sporedata/researchdesigneR/wiki/MEPS).
+* [MEPS](https://github.com/sporedata/researchdesigneR/wiki/MEPS)
 
-* National Health Interview Survey Cancer Control Supplement (NHIS CCS)
-Nationally representative survey used to assess knowledge, attitudes, and practices in cancer-related health behaviors, screening, and risk assessment.
+* [NHIS-CCS](https://github.com/sporedata/researchdesigneR/wiki/NHIS-CCS)
 
 * Physician Surveys
+* [MEPS](https://github.com/sporedata/researchdesigneR/wiki/MEPS)
 Designed to assess physicians' use of screening modalities, therapies, new technologies, and other factors that may influence the cancer burden nationally.
 
 
 3. Measurement Tools
 
-* HealthMeasures
-Provides an integrated platform to assess health outcomes via self-report or performance measures.
+* [PRO-CTCAE](https://github.com/sporedata/researchdesigneR/wiki/PRO-CTCAE)
 
-* Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE®)
-Used in clinical trials as a companion to the CTCAE to capture symptomatic treatment side effects from the patient perspective.
+* [HealthMeasures](https://github.com/sporedata/researchdesigneR/wiki/HealthMeasures)
 
 
 4. Other Research Initiatives
 
-* [Patterns of Care](https://github.com/sporedata/researchdesigneR/wiki/POC) Studies.
+* [HEROiC](https://github.com/sporedata/researchdesigneR/wiki/HEROiC)
 
-* Interagency Consortium to Promote Health Economics Research on Cancer (HEROiC)
-Aims at reducing the economic burden of cancer and cost-related barriers to care for cancer survivors in the United States.
+* [POC](https://github.com/sporedata/researchdesigneR/wiki/POC) Studies
 
 * HPV Vaccine Uptake
+* [MEPS](https://github.com/sporedata/researchdesigneR/wiki/MEPS)
 Brings together NCI cancer centers, CDC programs, state/local health departments, and immunization programs to increase HPV vaccination uptake.
 
 * Adolescent & Young Adult Health Outcomes & Patient Experience Study (AYA HOPE)
+* [MEPS](https://github.com/sporedata/researchdesigneR/wiki/MEPS)
 Addresses the impact of cancer, health-related quality of life, healthcare delivery practice patterns, decisions about clinical trial involvement, demographic, socioeconomic, and supportive care characteristics.
 
 
 5. Research Resources
 
-* [Social Determinants of Health (SDOH)](https://github.com/sporedata/researchdesigneR/wiki/SDOH).
+* [SDOH](https://github.com/sporedata/researchdesigneR/wiki/SDOH)
 
-* [Population-based Research to Optimize the Screening PRocess (PROSPR)](https://github.com/sporedata/researchdesigneR/wiki/PROSPR) DataShare.
+* [PROSPR](https://github.com/sporedata/researchdesigneR/wiki/PROSPR) DataShare
 
 <!-- 
 ## Variable categories
