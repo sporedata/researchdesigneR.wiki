@@ -26,4 +26,4 @@ THIN aims to use real-world data to advance patient care and clinical outcomes b
 
 ## Data access
 
-More information about THIN can be found at https://www.the-health-improvement-network.com/
+More information about THIN can be found at https://www.the-health-improvement-network.com/it/#thin-research-italian
