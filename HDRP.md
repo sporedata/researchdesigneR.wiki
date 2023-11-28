@@ -45,13 +45,11 @@ Designed to assess physicians' use of screening modalities, therapies, new techn
 
 * [POC](https://github.com/sporedata/researchdesigneR/wiki/POC) Studies
 
+* [AYA-HOPE](https://github.com/sporedata/researchdesigneR/wiki/AYA-HOPE)
+
 * HPV Vaccine Uptake
 * [MEPS](https://github.com/sporedata/researchdesigneR/wiki/MEPS)
 Brings together NCI cancer centers, CDC programs, state/local health departments, and immunization programs to increase HPV vaccination uptake.
-
-* Adolescent & Young Adult Health Outcomes & Patient Experience Study (AYA HOPE)
-* [MEPS](https://github.com/sporedata/researchdesigneR/wiki/MEPS)
-Addresses the impact of cancer, health-related quality of life, healthcare delivery practice patterns, decisions about clinical trial involvement, demographic, socioeconomic, and supportive care characteristics.
 
 
 5. Research Resources
