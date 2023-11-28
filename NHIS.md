@@ -5,12 +5,6 @@ The National Health Interview Survey (NHIS) is one of the major data collection 
 NHIS is unique for its ability to categorize health characteristics by a variety of demographic and socioeconomic characteristics and its data are widely used to monitor trends in disability and illness and for epidemiologic and policy analysis of timely issues as characterizing those with various health problems, and determining barriers to accessing and using appropriate health care.
 
 
-<!-- 
-## Variable categories
-
-## Related publications
- -->
-
 ## Linkages
 
 * [National Center for Health Statistics (NCHS) Linked Resources](https://www.cdc.gov/nchs/data-linkage/index.htm?CDC_AA_refVal=https%3A%2F%2Fwww.cdc.gov%2Fnchs%2Fdata_access%2Fdata_linkage_activities.htm)

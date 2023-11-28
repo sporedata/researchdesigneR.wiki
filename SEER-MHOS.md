@@ -9,7 +9,7 @@ This dataset is instrumental in enhancing our comprehension of HRQOL among both 
 
 ## Linkages
 
-* The NCI and CMS have established linkages between SEER clinical data, Medicare Part D claims, and MHOS survey data
+* The NCI and CMS have established linkages between SEER clinical data, Medicare Part D claims, and MHOS survey data.
 
 
 ## Related publications

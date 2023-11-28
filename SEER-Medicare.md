@@ -11,6 +11,11 @@ This dataset can be used to conduct studies on care patterns for persons with ca
 
 * SEER-Medicare has clinical, demographic, and cause of death information for persons with cancer.
 
+## Linkages
+
+* The NCI and CMS have established linkages between SEER clinical data, Medicare claims, and CAHPS survey data, as well as between SEER clinical data, Medicare Part D claims, and MHOS survey data.
+
+
 ### Unique variables 
 
 * Longitude Position in a Time Zone as a marker of circadian disruption. See - [Longitude Position in a Time Zone and Cancer Risk in the United States](https://cebp.aacrjournals.org/content/26/8/1306)
