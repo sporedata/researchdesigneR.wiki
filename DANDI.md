@@ -6,12 +6,6 @@ DANDI stores cellular neurophysiology data in Dandisets, and each Dandiset has a
 
 The DANDI platform is backed by the BRAIN Initiative archive for publishing, sharing, and processing neurophysiology data, including behavioral time series, electrophysiology, images, and optophysiology from immunostaining experiments.
 
-<!-- ## Variable categories
-
-## Limitations
-
-* Available health outcomes
--->
 
 ## Related publications
 
