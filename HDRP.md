@@ -13,33 +13,33 @@ The HDRP constitutes multiple other datasets, including:
 * [SEER-MHOS](https://github.com/sporedata/researchdesigneR/wiki/SEER-MHOS)
 * [SEER-CAHPS](https://github.com/sporedata/researchdesigneR/wiki/SEER-CAHPS)
 * [SEER-Medicaid](https://github.com/sporedata/researchdesigneR/wiki/SEER-Medicaid)
-* [SEER-Medicare](https://github.com/sporedata/researchdesigneR/wiki/SEER-Medicare)
+* [SEER-Medicare](https://github.com/sporedata/researchdesigneR/wiki/SEER-Medicare)   
 
 
 2. Survey Data 
 
 * [PS](https://github.com/sporedata/researchdesigneR/wiki/PS)
 * [MEPS](https://github.com/sporedata/researchdesigneR/wiki/MEPS)
-* [NHIS-CCS](https://github.com/sporedata/researchdesigneR/wiki/NHIS-CCS)
+* [NHIS-CCS](https://github.com/sporedata/researchdesigneR/wiki/NHIS-CCS)    
 
 
 3. Measurement Tools
 
-* [PRO-CTCAE](https://github.com/sporedata/researchdesigneR/wiki/PRO-CTCAE)
-* [HealthMeasures](https://github.com/sporedata/researchdesigneR/wiki/HealthMeasures): 
+* [PRO-CTCAE](https://github.com/sporedata/researchdesigneR/wiki/PRO-CTCAE)   
+* [HealthMeasures](https://github.com/sporedata/researchdesigneR/wiki/HealthMeasures):   
 
    - [PS](https://github.com/sporedata/researchdesigneR/wiki/PS)
    - [PROMIS](https://github.com/sporedata/researchdesigneR/wiki/PROMIS)
-   - [ASCQ-M](https://github.com/sporedata/researchdesigneR/wiki/ASCQ-M)
-   - [NIH Toolbox](https://github.com/sporedata/researchdesigneR/wiki/NIH_Toolbox)
+   - [ASCQ-Me](https://github.com/sporedata/researchdesigneR/wiki/ASCQ-Me)
+   - [NIH Toolbox](https://github.com/sporedata/researchdesigneR/wiki/NIH_Toolbox)   
 
 
 4. Other Research Initiatives
 
-* [HEROiC](https://github.com/sporedata/researchdesigneR/wiki/HEROiC)
-* [POC](https://github.com/sporedata/researchdesigneR/wiki/POC) Studies
-* [AYA-HOPE](https://github.com/sporedata/researchdesigneR/wiki/AYA-HOPE)
 * [HPV-VU](https://github.com/sporedata/researchdesigneR/wiki/HPV-VU)
+* [HEROiC](https://github.com/sporedata/researchdesigneR/wiki/HEROiC)
+* [AYA-HOPE](https://github.com/sporedata/researchdesigneR/wiki/AYA-HOPE)
+* [POC](https://github.com/sporedata/researchdesigneR/wiki/POC) Studies
 
 
 5. Research Resources
