@@ -40,8 +40,8 @@ HealthMeasures serves as PROMIS's primary source and distribution hub,  created 
 
 * [Foot and Ankle Outcome Instruments: Missing the Target](https://pubmed.ncbi.nlm.nih.gov/37014606/)
 * [Social Determinants of Health and Symptom Burden During Cancer Treatment](https://pubmed.ncbi.nlm.nih.gov/36729777/)
-* [Radiological hip shape and patient-reported outcome measures in healed Perthes' disease](https://pubmed.ncbi.nlm.nih.gov/37257855/)
 * [Predictors of performance and perceived fatigability in people with multiple sclerosis](https://pubmed.ncbi.nlm.nih.gov/37655601/)
+* [Radiological hip shape and patient-reported outcome measures in healed Perthes' disease](https://pubmed.ncbi.nlm.nih.gov/37257855/)
 * [Patterns of Change in Pain-related Physical, Mental, and Social Health Outcomes in a Military Population](https://pubmed.ncbi.nlm.nih.gov/36746698/)
 * [Corticosteroid Injections for Symptomatic Treatment of Osteoarthritis of the Knee: A Pilot Blinded Randomized Trial](https://pubmed.ncbi.nlm.nih.gov/37740448/)
 * [Breast sensorisexual function: a novel patient-reported outcome measure of sexual sensory functions of the breast](https://pubmed.ncbi.nlm.nih.gov/36897194/)
@@ -49,12 +49,12 @@ HealthMeasures serves as PROMIS's primary source and distribution hub,  created 
 * [Patient interpretations vary for questions in the Patient-Reported Outcomes Measurement Information System Upper Extremity](https://pubmed.ncbi.nlm.nih.gov/37005736/)
 * [Association of Grit With Postoperative Knee Outcomes and Physical Function After ACL Reconstruction in Adolescent Athletes](https://pubmed.ncbi.nlm.nih.gov/37525482/)
 * [Expanding the use of patient-reported outcomes (PROs): Screening youth with type 1 diabetes from underrepresented populations](https://pubmed.ncbi.nlm.nih.gov/37263033/)
-* [Crossing the cervicothoracic junction: an evaluation of radiographic alignment, functional outcomes, and patient-reported outcomes](https://pubmed.ncbi.nlm.nih.gov/36883622/)
 * [Predictors of Pain Management Strategies in Adults with Low-Back Pain: A Secondary Analysis of Amazon Mechanical Turk Survey Data](https://pubmed.ncbi.nlm.nih.gov/37646759/)
-* [Post-traumatic stress disorder symptoms are frequent among inflammatory bowel disease patients of South Asian descent-A case-control study](https://pubmed.ncbi.nlm.nih.gov/37823984/)
-* [Prevalence and Burden of Illness of Rome IV Irritable Bowel Syndrome in the United States: Results From a Nationwide Cross-Sectional Study](https://pubmed.ncbi.nlm.nih.gov/37595647/)
-* [Medication Cost Concerns and Disparities in Patient-Reported Outcomes Among a Multiethnic Cohort of Patients With Systemic Lupus Erythematosus](https://pubmed.ncbi.nlm.nih.gov/37321640/)
 * [Analysis of patient factors associated with selection of corticosteroid injection in the freezing phase of idiopathic adhesive capsulitis](https://pubmed.ncbi.nlm.nih.gov/36736652/)
+* [Crossing the cervicothoracic junction: an evaluation of radiographic alignment, functional outcomes, and patient-reported outcomes](https://pubmed.ncbi.nlm.nih.gov/36883622/)
+* [Prevalence and Burden of Illness of Rome IV Irritable Bowel Syndrome in the United States: Results From a Nationwide Cross-Sectional Study](https://pubmed.ncbi.nlm.nih.gov/37595647/)
+* [Post-traumatic stress disorder symptoms are frequent among inflammatory bowel disease patients of South Asian descent-A case-control study](https://pubmed.ncbi.nlm.nih.gov/37823984/)
+* [Medication Cost Concerns and Disparities in Patient-Reported Outcomes Among a Multiethnic Cohort of Patients With Systemic Lupus Erythematosus](https://pubmed.ncbi.nlm.nih.gov/37321640/)
 * [Effect of Insurance Reimbursement Status on Pre- and Postoperative Patient-Reported Outcomes Measurement Information System (PROMIS) Scores After Arthroscopic Rotator Cuff Repair](https://pubmed.ncbi.nlm.nih.gov/37463114/)
 
 
