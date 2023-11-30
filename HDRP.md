@@ -38,8 +38,8 @@ The HDRP constitutes multiple other datasets, including:
 
 * [HPV-VU](https://github.com/sporedata/researchdesigneR/wiki/HPV-VU)
 * [HEROiC](https://github.com/sporedata/researchdesigneR/wiki/HEROiC)
-* [AYA-HOPE](https://github.com/sporedata/researchdesigneR/wiki/AYA-HOPE)
 * [POC](https://github.com/sporedata/researchdesigneR/wiki/POC) Studies
+* [AYA-HOPE](https://github.com/sporedata/researchdesigneR/wiki/AYA-HOPE)
 
 
 5. Research Resources
