@@ -15,9 +15,6 @@ ASCQ-Me offers three types of instruments:
 
 ![](ASCQ-Me_Domain_Framework.jpg)
 
-<!-- 
-## Variable categories
--->
 
 ## Related publications
 

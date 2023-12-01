@@ -16,12 +16,13 @@ PROMIS developed self-report pediatric measures (available in Spanish and many o
 ![](PROMIS_Pediatric_framework.png)
 
 
-PROMIS offers multiple types of measures, all available for free and can be administered in various ways.
+PROMIS offers three types of measures, all free, in multiple languages, and can be administered in various ways.
 
 * _Short Forms:_ fixed set of 4-10 items or questions selected from an Item bank per domain. 
 * _Computer Adaptive Tests (CATs):_ items are dynamically selected for administration from an item bank based upon the respondent's previous answers. Usually, there are 4-12 items with high measurement precision.
 * _Profiles:_  fixed collection of short forms or CATs from multiple domains.
 * _Scales:_  fixed set of items for one domain. Items are not from an item bank.
+
 
 However, two types of measures, _Item banks (calibrated using IRT and so any subset of items can produce a T-score) and item pools (are not calibrated and so do not produce T-scores)_, are collections of items for a single domain and are not intended to be administered in their entirety to respondents.
 
@@ -32,9 +33,6 @@ However, two types of measures, _Item banks (calibrated using IRT and so any sub
 
 HealthMeasures serves as PROMIS's primary source and distribution hub,  created and assessed using the National Institutes of Health (NIH) funding. HealthMeasures strives to enhance health outcomes research and promote PROMIS's adoption in research and clinical settings in partnership with the PROMIS Health Organization (PHO), a non-profit entity. The PHO provides comprehensive training for new and seasoned PROMIS users and is committed to incorporating patient perspectives in healthcare. Its diverse membership includes researchers, healthcare professionals, students, and industry representatives, all dedicated to elevating patient voices in medical discourse.
 
-<!-- 
-## Variable categories
--->
 
 ## Related publications
 
