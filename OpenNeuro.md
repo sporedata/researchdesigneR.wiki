@@ -5,6 +5,6 @@ OpenNeuro is a complimentary and open-access platform dedicated to the validatio
 
 ## Data access
 
-More information about NSRR can be found at https://openneuro.org/   
+More information about OpenNeuro can be found at https://openneuro.org/   
 
-To access NSRR data, visit https://openneuro.org/search     
+To access OpenNeuro data, visit https://openneuro.org/search     
