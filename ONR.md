@@ -34,13 +34,11 @@ The Office of Nutrition Research (ONR) is dedicated to enhancing nutrition scien
 
 2. ONR comprises multiple *Data Analysis Tools and Resources*, amongst which are: 
 
-The Researcher Workbench platform and its suite of custom tools are available to approved researchers. The Researcher Workbench provides access to Registered Tier data.  Its powerful tools support data analysis and collaboration. The workbench also provides integrated help and educational resources through the Workbench User Support Hub.
-
- The Metabolomics Workbench serves as a national and international repository for metabolomics data and metadata and provides analysis tools and access to metabolite standards, protocols, tutorials, training, and more.
-
  * [COMETS Analytics](https://github.com/sporedata/researchdesigneR/wiki/COMETS)  
 
- * [Metabolomics Workbench]()
+ * [Researcher Workbench](https://github.com/sporedata/researchdesigneR/wiki/RW) 
+
+ * [Metabolomics Workbench](https://github.com/sporedata/researchdesigneR/wiki/MW)
 
  * [All of Us Researcher Workbench](https://github.com/sporedata/researchdesigneR/wiki/AllOfUs)
 
