@@ -1,5 +1,7 @@
 ## General description
 
+04.-Health-Economics-Resource-Center-(HERC)
+
 HERC Average Cost assists researchers in approximating the cost of all VA healthcare encounters (inpatient and outpatient care) by assessing cost-effectiveness and evaluating the efficiency of VA programs and providers.
 
 
