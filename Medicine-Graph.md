@@ -1,8 +1,8 @@
 ## General description
 
-The Medicine Graph dataset offers a special collection of co-occurrence matrices that quantify the pairwise mentions of 3 million terms mapped onto 1 million clinical concepts. These co-occurrence matrices are derived from the raw text of 20 million clinical notes collected over a period of 19 years.
+Electronic Health Records (EHR) are a valuable yet underutilized resource for understanding the actual dynamics of clinical practice and for measuring how closely related various medical elements such as medications, illnesses, procedures, and instruments are. 
 
-As such, this dataset can be leveraged for a variety of clinical, epidemiological, and financial applications to objectively examine comorbidity, drug-disease, and drug-drug patterns.
+The Medicine Graph is an extensive dataset that offers a method to quantitatively analyze patterns of comorbidity, drug interactions, and medication-disease relationships, which can be useful for various clinical, epidemiological, and financial purposes. It is a novel collection of co-occurrence matrices that measure the frequency of pairings between 3 million terms linked to 1 million clinical concepts. These measurements are derived from the unprocessed text of 20 million clinical documents, covering 19 years of data. 
 
 
 ## Clinical areas of interest
@@ -15,9 +15,11 @@ As such, this dataset can be leveraged for a variety of clinical, epidemiologica
 
 ## Related publications
 
-* [Building the graph of medicine from millions of clinical narratives](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4322575/pdf/sdata201432.pdf)
+* [Building the graph of medicine from millions of clinical narratives](https://pubmed.ncbi.nlm.nih.gov/25977789/)
 
 
 ## Data access
 
-* [Medicine Graph](https://datadryad.org/stash/dataset/doi:10.5061/dryad.jp917)
+More information about _Medicine Graph_ can be found at https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4322575/pdf/sdata201432.pdf    
+
+To access _Medicine Graph_ data, visit https://datadryad.org/stash/dataset/doi:10.5061/dryad.jp917 
