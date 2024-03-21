@@ -10,6 +10,6 @@ The Global Burden of Disease Study 2019 (GBD 2019) integrates a vast array of da
 
 ## Data access
 
-More information about GBD can be found at https://ghdx.healthdata.org/gbd-2019/data-input-sources
+More information about GBD can be found at https://ghdx.healthdata.org/gbd-2019/data-input-sources OR https://ghdx.healthdata.org/record/ihme-data/gbd-2019-risk-factors-attributable-cancer-burden-estimates
 
 To access GBD data, visit https://ghdx.healthdata.org/ihme_data
