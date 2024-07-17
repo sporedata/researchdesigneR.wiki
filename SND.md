@@ -6,6 +6,7 @@ The Swedish National Database of Research and Development (SND) is a comprehensi
 ## Benefit and categories
 
 ### Benefits
+
 - **Data Preservation:** Ensures long-term preservation and accessibility of research data.
 - **Comprehensive Coverage:** The SND includes data from diverse research fields, enabling interdisciplinary studies.
 - **Support for Researchers:** Provides extensive support for data management, including ethical reviews and legal compliance.

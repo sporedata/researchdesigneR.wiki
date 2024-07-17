@@ -37,8 +37,6 @@ Cancer Prevention Statistics in Lithuania provides crucial data on cancer incide
 
 ## Data access
 
-Data from Cancer Prevention Statistics in Lithuania is available to researchers upon request. Detailed information on how to access the data can be found on the Lithuanian Cancer Registry website:
-
-* [Lithuanian Cancer Prevention Statistics website](https://www.nvi.lt/en/)
+Data from Cancer Prevention Statistics in Lithuania is available to researchers upon request. Detailed information on how to access the data can be found on the [Lithuanian Cancer Prevention Statistics Registry Website](https://www.nvi.lt/en/)
 
 * [Data Access](https://osp.stat.gov.lt/EN/statistiniu-rodikliu-analize?hash=4300a21c-a5c9-4fa7-bc51-7246fb1e51c4#/)

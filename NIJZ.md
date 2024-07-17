@@ -1,6 +1,6 @@
 ## General description
 
-The NIJZ data portal, managed by the National Institute of Public Health (NIJZ) in Slovenia, provides access to a wide range of health data collected through various national health surveys and registries. This portal aims to support public health research and policy-making by offering comprehensive datasets on health status, health behaviors, and healthcare utilization among the Slovenian population. The data available through the NIJZ portal is crucial for understanding public health trends and improving health outcomes in Slovenia.
+The NIJZ (Nacionalni inštitut za javno zdravje) data portal, managed by the National Institute of Public Health (NIJZ) in Slovenia, provides access to a wide range of health data collected through various national health surveys and registries. This portal aims to support public health research and policy-making by offering comprehensive datasets on health status, health behaviors, and healthcare utilization among the Slovenian population. The data available through the NIJZ portal is crucial for understanding public health trends and improving health outcomes in Slovenia.
 
 
 ## Benefit and categories
