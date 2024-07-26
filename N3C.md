@@ -12,6 +12,7 @@
 * Video [Athena Search](https://www.youtube.com/watch?v=9Fw4ey4YBrU) 
 * [OHDSI for CDM](https://www.ohdsi.org/web/wiki/doku.php?id=documentation:cdm:vocabulary) - Vocabulary table.
 
+
 ### Logic Liaison templates
 
 ECMO_during_covid_hospitalization_indicator, integer: Value of 1 if patient had observation, procedure, device_exposure, or condition related to "Kostka - ECMO" between [first_COVID_hospitalization_start_date and first_COVID_hospitalization_end_date](https://nam04.safelinks.protection.outlook.com/?url=https%3A%2F%2Funite.nih.gov%2Fworkspace%2Fmodule%2Fview%2Flatest%2Fri.workshop.main.module.452c6c44-36d0-49d5-b96f-b8bcefab9d67%3Fview%3Dfocus%26id%3Df98b477c-5729-490f-878e-9d318097ff04&data=05%7C01%7Cjeffrey.ammons%40hsc.wvu.edu%7C75921a36afbb47d0459008da6e7d0cbc%7Ca2d1f95f851044248ae15c596bdbd578%7C0%7C0%7C637943780625808445%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&sdata=kKKffbOcU6mYEm6LxDw8JdB6VASd9erJG%2FR%2BgUp4Y4c%3D&reserved=0)
@@ -24,14 +25,12 @@ The hospitalization timeframe can be adjusted using the template parameters in t
 
 The num_day_after_index is speaking to the number of days in which a hospitalization must start and the covid diagnosis must appear after the index event to qualify as a covid associated hospitalization only. The visits_of_interest node does not put a time limit for occurrence on any of the comorbidities as it is only looking at ED and hosp visits. Each flag for the comorbidity is created any time it is mentioned in the EHR and only split into occurrence before or post the covid index date.
 
+
 ### Factors to consider when using database (for research)
 
 Considerations for Using Real-World Dates from LL Source Data:
 
 Dates are skewed by +/- 180 days when using de-identified L2 data. If using L2 data, be careful not to make any references in your reasoning to actual dates (such as "recent" occurrences, time series analysis, policy changes, the COVID-19 era, etc.). A few sites alter dates even in the limited dataset  L3 data. To locate sites that change dates in L3 data, you must consult the manifest table (stored with the OMOP tables), and then you must decide as a research team whether you need to remove those sites.
-
-## Use cases and companion methods
-<!-- Potential applications  -->
 
 
 ## Variable categories 
@@ -52,10 +51,9 @@ Dates are skewed by +/- 180 days when using de-identified L2 data. If using L2 d
    - Visit occurrence
    - Observation period
    - Condition occurrence
-
-
+<!-- 
 ## Limitations
-
+-->
 
 ## Related publications / Literature
 
@@ -78,7 +76,6 @@ Dates are skewed by +/- 180 days when using de-identified L2 data. If using L2 d
 
 An Institutional Data Use Agreement (DUA) with the National Center for Advancing Translational Sciences (NCATS) is required to get institutional access to N3C data [<https://ncats.nih.gov/files/NCATS_N3C_Data_Use_Agreement.pdf>]. Of importance, DUAs need to be signed by Authorized Institutional Officials who have the authority to bind all users at their institution to the terms of the DUA. 
 
-
 ### Researchers
 
 For researchers to request access to N3C data, their home institutions must have an Institutional Data Use Agreement (DUA) in place with the National Center for Advancing Translational Sciences (NCATS) [See <https://covid.cd2h.org/duas> for the list of institutions with active DUAs]. Once a DUA is in place, researchers must register with N3C [<https://labs.cd2h.org/registration/>]. Of importance, researchers must register using the same email address used for their DUA. Upon approval, researchers will receive an email with directions for signing into their N3C Data Enclave account.
@@ -87,9 +84,9 @@ To access N3C data, researchers will need to complete the required training, inc
 
 For more information, visit <https://ncats.nih.gov/n3c> or <https://covid.cd2h.org/>
 
-
+<!-- 
 ## SporeData data dictionaries
-
+-->
 
 ## References
 
