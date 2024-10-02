@@ -14,6 +14,6 @@ The dataset supports medical image segmentation research and is used to benchmar
 
 ## Data access
 
-For more information on the BKAI-IGH NeoPolyp-Small dataset, visit https://bkai.ai/research/bkai-igh-neopolyp-small-a-dataset-for-fine-grained-polyp-segmentation/?fbclid=IwAR0x-wOB-74KOPW9G2jNtSCcfM4ybiLNZZuPTbDCCxE4MZHRCXR7-GoAo94
+For more information on the BKAI-IGH NeoPolyp-Small dataset, visit https://bkai.ai/research/bkai-igh-neopolyp-small-a-dataset-for-fine-grained-polyp-segmentation/?fbclid=IwAR0x-wOB-74KOPW9G2jNtSCcfM4ybiLNZZuPTbDCCxE4MZHRCXR7-GoAo94 OR https://paperswithcode.com/dataset/bkai-igh-neopolyp-small
 
-[Download BKAI-IGH NeoPolyp-Small dataset](https://paperswithcode.com/dataset/bkai-igh-neopolyp-small)
+[Download BKAI-IGH NeoPolyp-Small dataset](https://www.kaggle.com/c/bkai-igh-neopolyp/data) 
