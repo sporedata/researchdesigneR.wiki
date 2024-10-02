@@ -42,7 +42,8 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [20. HamlynCentreEndoscopicVid](https://github.com/sporedata/researchdesigneR/wiki/HamlynCentreEndoscopicVid)
 
-* [21. BKAI-IGH NeoPolyp-Small: Saving lives with AI](https://github.com/sporedata/researchdesigneR/wiki/BKAI-IGH NeoPolyp-Small)
+* [21. BKAI-IGH NeoPolyp-Small: Saving lives with AI](https://github.com/sporedata/researchdesigneR/wiki/BKAI-IGHNeoPolyp-Small)
+
 <!--
 * [22. Wikipedia Medical Question Answering](https://github.com/sporedata/researchdesigneR/wiki/WikiMed_Q-A)
 -->
