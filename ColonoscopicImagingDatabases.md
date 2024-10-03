@@ -14,7 +14,7 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [06. PolypGen](https://github.com/sporedata/researchdesigneR/wiki/PolypGen)
 
-* [07. ISIT-UMR](https://github.com/sporedata/researchdesigneR/wiki/ISIT%E2%80%90UMR)
+* [07. ISIT-UMR](https://github.com/sporedata/researchdesigneR/wiki/ISIT-UMR)
 
 * [08. HyperKvasir](https://github.com/sporedata/researchdesigneR/wiki/HyperKvasir)
 
