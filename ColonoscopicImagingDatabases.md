@@ -24,13 +24,13 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [11. CP-CHILD-B](https://github.com/sporedata/researchdesigneR/wiki/CP-CHILD-B)
 
-* [12. LDPolypVideo](https://github.com/sporedata/researchdesigneR/wiki/LDPolypVideo)
+* [12. LDPolypVideo Benchmark](https://github.com/sporedata/researchdesigneR/wiki/LDPolypVideo)
 
 * [13. CVC-PolypHD](https://github.com/sporedata/researchdesigneR/wiki/CVC-PolypHD)
 
-* [14. NBIPolyp-Ucdb](https://github.com/sporedata/researchdesigneR/wiki/NBIPolyp-UCDB)
+* [14. NBIPolyp-UCDB](https://github.com/sporedata/researchdesigneR/wiki/NBIPolyp-UCDB)
 
-* [15. WLPolyp-UCdb](https://github.com/sporedata/researchdesigneR/wiki/WLPolyp-UCDB)
+* [15. WLPolyp-UCDB](https://github.com/sporedata/researchdesigneR/wiki/WLPolyp-UCDB)
 
 * [16. CVC-HDClassif](https://github.com/sporedata/researchdesigneR/wiki/CVC-HDClassif)
 
