@@ -14,7 +14,7 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [06. PolypGen](https://github.com/sporedata/researchdesigneR/wiki/PolypGen)
 
-* [07. PICCOLO](https://github.com/sporedata/researchdesigneR/wiki/PICCOLO)
+* [07. PICCOLO Widefield](https://github.com/sporedata/researchdesigneR/wiki/PICCOLO)
 
 * [08. ISIT-UMR](https://github.com/sporedata/researchdesigneR/wiki/ISIT-UMR)
 
