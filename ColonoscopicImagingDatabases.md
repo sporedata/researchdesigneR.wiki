@@ -14,35 +14,36 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [06. PolypGen](https://github.com/sporedata/researchdesigneR/wiki/PolypGen)
 
-* [08. ISIT-UMR](https://github.com/sporedata/researchdesigneR/wiki/ISIT-UMR)
+* [07. ISIT-UMR](https://github.com/sporedata/researchdesigneR/wiki/ISIT-UMR)
 
-* [09. HyperKvasir](https://github.com/sporedata/researchdesigneR/wiki/HyperKvasir)
+* [08. HyperKvasir](https://github.com/sporedata/researchdesigneR/wiki/HyperKvasir)
 
-* [10. CP-CHILD-A](https://github.com/sporedata/researchdesigneR/wiki/CP-CHILD-A)
+* [09. CP-CHILD-A](https://github.com/sporedata/researchdesigneR/wiki/CP-CHILD-A)
 
-* [11. CP-CHILD-B](https://github.com/sporedata/researchdesigneR/wiki/CP-CHILD-B)
+* [10. CP-CHILD-B](https://github.com/sporedata/researchdesigneR/wiki/CP-CHILD-B)
 
-* [13. CVC-PolypHD](https://github.com/sporedata/researchdesigneR/wiki/CVC-PolypHD)
+* [11. CVC-PolypHD](https://github.com/sporedata/researchdesigneR/wiki/CVC-PolypHD)
 
-* [16. CVC-HDClassif](https://github.com/sporedata/researchdesigneR/wiki/CVC-HDClassif)
+* [12. CVC-HDClassif](https://github.com/sporedata/researchdesigneR/wiki/CVC-HDClassif)
 
-* [14. NBIPolyp-UCDB](https://github.com/sporedata/researchdesigneR/wiki/NBIPolyp-UCDB)
+* [13. NBIPolyp-UCDB](https://github.com/sporedata/researchdesigneR/wiki/NBIPolyp-UCDB)
 
-* [15. WLPolyp-UCDB](https://github.com/sporedata/researchdesigneR/wiki/WLPolyp-UCDB)
+* [14. WLPolyp-UCDB](https://github.com/sporedata/researchdesigneR/wiki/WLPolyp-UCDB)
 
-* [17. SUNColonoscopy](https://github.com/sporedata/researchdesigneR/wiki/SUNColonoscopy)
+* [15. PICCOLO Widefield](https://github.com/sporedata/researchdesigneR/wiki/PICCOLO)
 
-* [18. CVC-ClinicVideoDB](https://github.com/sporedata/researchdesigneR/wiki/CVC-ClinicVideoDB)
+* [16. SUNColonoscopy](https://github.com/sporedata/researchdesigneR/wiki/SUNColonoscopy)
 
-* [19. CVC-EndoSceneStill](https://github.com/sporedata/researchdesigneR/wiki/CVC-EndoSceneStill)
+* [17. CVC-ClinicVideoDB](https://github.com/sporedata/researchdesigneR/wiki/CVC-ClinicVideoDB)
+
+* [18. CVC-EndoSceneStill](https://github.com/sporedata/researchdesigneR/wiki/CVC-EndoSceneStill)
+
+* [19. LDPolypVideo Benchmark](https://github.com/sporedata/researchdesigneR/wiki/LDPolypVideo)
 
 * [20. HamlynCentreEndoscopicVid](https://github.com/sporedata/researchdesigneR/wiki/HamlynCentreEndoscopicVid)
 
 * [21. BKAI-IGH_NeoPolyp-Small](https://github.com/sporedata/researchdesigneR/wiki/BKAI-IGHNeoPolyp-Small)
 
-* [07. PICCOLO Widefield](https://github.com/sporedata/researchdesigneR/wiki/PICCOLO)
-
-* [12. LDPolypVideo Benchmark](https://github.com/sporedata/researchdesigneR/wiki/LDPolypVideo)
 
 <!--
 * [22. Wikipedia Medical Question Answering](https://github.com/sporedata/researchdesigneR/wiki/WikiMed_Q-A)
