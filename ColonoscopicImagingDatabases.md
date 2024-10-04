@@ -30,7 +30,7 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [14. WLPolyp-UCDB](https://github.com/sporedata/researchdesigneR/wiki/WLPolyp-UCDB)
 
-* [15. SUNColonoscopy](https://github.com/sporedata/researchdesigneR/wiki/SUNColonoscopy)
+* [15. SUNColonoscopy](https://github.com/sporedata/researchdesigneR/wiki/SUNColonoscopyVid)
 
 * [16. PICCOLO Widefield](https://github.com/sporedata/researchdesigneR/wiki/PICCOLO)
 
