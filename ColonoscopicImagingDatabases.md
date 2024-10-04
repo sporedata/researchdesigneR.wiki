@@ -8,9 +8,9 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [03. POLAR](https://github.com/sporedata/researchdesigneR/wiki/POLAR)
 
-* [04. EDD2020](https://github.com/sporedata/researchdesigneR/wiki/EDD2020)
+* [04. Nerthus](https://github.com/sporedata/researchdesigneR/wiki/Nerthus)
 
-* [05. Nerthus](https://github.com/sporedata/researchdesigneR/wiki/Nerthus)
+* [05. EDD2020](https://github.com/sporedata/researchdesigneR/wiki/EDD2020)
 
 * [06. PolypGen](https://github.com/sporedata/researchdesigneR/wiki/PolypGen)
 
