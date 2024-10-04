@@ -36,7 +36,7 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [17. CVC-ClinicVideoDB](https://github.com/sporedata/researchdesigneR/wiki/CVC-ClinicVideoDB)
 
-* [18. CVC-EndoSceneStill](https://github.com/sporedata/researchdesigneR/wiki/CVC-EndoSceneStill)
+* [18. CVC-EndoSceneStill](https://github.com/sporedata/researchdesigneR/wiki/CVC%E2%80%90EndoSceneStill)
 
 * [19. LDPolypVideo Benchmark](https://github.com/sporedata/researchdesigneR/wiki/LDPolypVideo)
 
