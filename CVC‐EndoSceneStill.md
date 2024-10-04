@@ -7,7 +7,7 @@ The CVC-EndoSceneStill database is a publicly available dataset that has been sp
 
 1. **Data Imbalance**: Similar to other medical imaging datasets, there can be an imbalance in the number of polyp versus non-polyp images, which can affect the model’s ability to learn effectively.
 
-2. **Complexity of Annotations**: The manual annotation of polyps, especially the segmentation masks, is a time-consuming process that requires experts. The quality of these annotations is crucial for the development of accurate AI models.
+2. **Complexity of Annotations**: Manually annotating polyps, especially the segmentation masks, is a time-consuming process that requires experts. The quality of these annotations is crucial for the development of accurate AI models.
 
 
 ## Related publications
