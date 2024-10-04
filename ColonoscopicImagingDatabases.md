@@ -40,9 +40,10 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [19. LDPolypVideo Benchmark](https://github.com/sporedata/researchdesigneR/wiki/LDPolypVideo)
 
-* [20. HamlynCentreEndoscopicVid](https://github.com/sporedata/researchdesigneR/wiki/HamlynCentreEndoscopicVid)
+* [20. BKAI-IGH_NeoPolyp-Small](https://github.com/sporedata/researchdesigneR/wiki/BKAI-IGHNeoPolyp-Small)
 
-* [21. BKAI-IGH_NeoPolyp-Small](https://github.com/sporedata/researchdesigneR/wiki/BKAI-IGHNeoPolyp-Small)
+* [21. HamlynCentreEndoscopicVid](https://github.com/sporedata/researchdesigneR/wiki/HamlynCentreEndoscopicVid)
+
 
 
 <!--
