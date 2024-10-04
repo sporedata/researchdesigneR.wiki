@@ -4,11 +4,11 @@ Comprises 22 open-access publicly available colonoscopic imaging databases for a
 
 * [01. ERS](https://github.com/sporedata/researchdesigneR/wiki/ERS)
 
-* [02. EDD](https://github.com/sporedata/researchdesigneR/wiki/EDD)
+* [02. KUMC](https://github.com/sporedata/researchdesigneR/wiki/KUMC)
 
-* [03. KUMC](https://github.com/sporedata/researchdesigneR/wiki/KUMC)
+* [03. POLAR](https://github.com/sporedata/researchdesigneR/wiki/POLAR)
 
-* [04. POLAR](https://github.com/sporedata/researchdesigneR/wiki/POLAR)
+* [04. EDD2020](https://github.com/sporedata/researchdesigneR/wiki/EDD2020)
 
 * [05. Nerthus](https://github.com/sporedata/researchdesigneR/wiki/Nerthus)
 
