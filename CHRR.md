@@ -1,6 +1,6 @@
 ## General description
 
-The County Health Rankings and Roadmaps dataset measures important social determinants of health (SDOH) (health characteristics such as access to nutritious foods, high school graduation rates, income, obesity, smoking, teen births, the quality of air and water, and unemployment in nearly every county in the United States, annually.
+The County Health Rankings and Roadmaps (CHRR) dataset measures important social determinants of health (SDoH) (health characteristics such as access to nutritious foods, high school graduation rates, income, obesity, smoking, teen births, the quality of air and water, and unemployment in nearly every county in the United States, annually.
 
 <!-- ### Factors to consider when using database (for research)-->
 
