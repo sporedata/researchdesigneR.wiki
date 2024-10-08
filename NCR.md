@@ -14,7 +14,13 @@ For thirty years, IKNL has monitored cancer patient care nationally through the 
 
 Through scientific research conducted in collaboration with healthcare professionals, we utilize NKR data to its fullest potential. We also supplement registry data with information from other sources wherever possible, facilitating broader access to data to expedite solutions for cancer patients. By sharing knowledge and insights, we equip healthcare professionals with tools to enhance their practice, foster discussions within the healthcare community, and advocate for the continual improvement of prevention and treatment strategies utilizing NKR and other available data.
 
+## Related publications / Literature
+
+* [Improved survival of older patients with advanced breast cancer due to an increase in systemic treatments: a population-based study] (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6790206)
+
 
 ## Data access
 
-More information about IKNL can be found at https://iknl.nl/over-iknl
+More information about NCR can be found at https://iknl.nl/over-iknl
+
+NCR data can be accessed at (https://iknl.nl/nkr/cijfers-op-maat/gegevensaanvraag) 
