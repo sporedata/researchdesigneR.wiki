@@ -9,4 +9,4 @@ The main goal of the WTSs is to showcase how income and tax revenue from employm
 
 ## Data access
 
-Data access is public and can be accessed at [WTS](https://www.statistik.at/statistiken/volkswirtschaft-und-oeffentliche-finanzen/oeffentliche-finanzen/steuerstatistiken/lohnsteuerstatistik).
+Data access is public and can be accessed at [WTSs](https://www.statistik.at/statistiken/volkswirtschaft-und-oeffentliche-finanzen/oeffentliche-finanzen/steuerstatistiken/lohnsteuerstatistik).
