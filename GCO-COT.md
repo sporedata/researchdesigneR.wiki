@@ -5,7 +5,7 @@ The Global Cancer Observatory (GCO) is a web-based platform developed by the Int
 The "Cancer Over Time" subsite offers interactive visualizations of cancer-specific incidence and mortality trends over the past 65 years across 60 countries. It includes analytical tools for age–period–cohort analysis and aims to enable registries to submit timely aggregated data.
 
 
-## Benefit and categories
+## Benefits and categories
 
 ### Benefits
 
