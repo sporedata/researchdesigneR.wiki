@@ -1,11 +1,11 @@
 ## General description
 
-* The Lithuanian Cancer Registry (Nacionalinio Vėžio Instituto - NVI) is a comprehensive national database established to collect, store, and analyze data on cancer incidence, survival, and mortality in Lithuania. Founded in 1957, NVI has since provided valuable insights into the epidemiology of cancer in the country. 
+The Lithuanian Cancer Registry (Nacionalinio Vėžio Instituto—NVI) is a comprehensive national database established in 1957 to collect, store, and analyze data on cancer incidence, survival, and mortality in Lithuania. Since then, NVI has provided valuable insights into the epidemiology of cancer in the country. 
 
-* The data collected includes detailed information on cancer cases diagnosed in the Lithuanian population, contributing to cancer research, prevention, and control programs.
+The data collected includes detailed information on cancer cases diagnosed in the Lithuanian population, contributing to cancer research, prevention, and control programs.
 
 
-## Benefit and categories
+## Benefits and categories
 
 ### Benefits
 
