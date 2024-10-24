@@ -19,5 +19,6 @@ The systems competing in SemEval-2015 Task 6 were evaluated based on their perfo
 
 ## Related publications
 
+* [Clinical Text Data in Machine Learning: Systematic Review](https://pubmed.ncbi.nlm.nih.gov/32229465/)
 * [Semeval-2015 task 6: Clinical tempeval](https://aclanthology.org/S15-2136.pdf)
 * [Multilayered temporal modeling for the clinical domain](https://pubmed.ncbi.nlm.nih.gov/26521301/)
