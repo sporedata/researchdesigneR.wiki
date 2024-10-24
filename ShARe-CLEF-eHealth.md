@@ -19,4 +19,5 @@ Unstructured Text: Clinical narratives are often unstructured and written inform
 
 ## Related publications
 
+* [Clinical Text Data in Machine Learning: Systematic Review](https://pubmed.ncbi.nlm.nih.gov/32229465/)
 * [Overview of the ShARe/CLEF eHealth evaluation lab 2013](https://link.springer.com/chapter/10.1007/978-3-642-40802-1_24)
