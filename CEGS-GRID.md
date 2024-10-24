@@ -20,5 +20,6 @@ Overall, the CEGS N-GRID dataset remains a valuable resource for researchers wor
 
 ## Related publications
 
+* [Clinical Text Data in Machine Learning: Systematic Review](https://pubmed.ncbi.nlm.nih.gov/32229465/)
 * [Symptom severity prediction from neuropsychiatric clinical records: Overview of 2016 CEGS N-GRID Shared Tasks Track 2](https://pubmed.ncbi.nlm.nih.gov/28455151/)
 * [De-identification of psychiatric intake records: Overview of 2016 CEGS N-GRID shared tasks Track 1](https://pubmed.ncbi.nlm.nih.gov/28614702/)
