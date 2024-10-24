@@ -22,5 +22,6 @@ The dataset consists of clinical discharge summaries and medical progress notes 
 
 ## Related publications
 
+* [Clinical Text Data in Machine Learning: Systematic Review](https://pubmed.ncbi.nlm.nih.gov/32229465/)
 * [Annotating risk factors for heart disease in clinical narratives for diabetic patients](https://pubmed.ncbi.nlm.nih.gov/26004790/)
 * [Annotating longitudinal clinical narratives for de-identification: the 2014 i2b2/UTHealth corpus](https://pubmed.ncbi.nlm.nih.gov/26319540/)
